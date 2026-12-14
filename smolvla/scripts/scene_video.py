@@ -3,8 +3,9 @@
 mode camera:  two policies (wrist only vs wrist + external) with the true command, the human's next 1.7 s,
               each plan's place point (where its gripper opens) and the logged place point; live place error.
 mode command: one policy, the three commands with the same start noise, before the grasp; object positions.
-Paths are the table-plane projection of the gripper (robot xy -> pixel by the table homography of object_xy.py,
-~5 cm error); height is not drawn. Frames are brightened for display only.
+Paths are drawn in 3D: the gripper position from the learned kinematics is projected with a pinhole camera fitted per
+camera position on hand-marked gripper pixels (calib_fit.py, mean error 5 to 8 px in the 448 x 252 frame), so a plan
+starts at the gripper. Object markers sit at the detected colour blobs. Frames are brightened for display only.
 usage: DATASET_ROOT=... venv/bin/python scripts/scene_video.py --mode camera --eps 53,9 --out viz/vid_camera.mp4
 """
 import argparse, json, os, sys
@@ -49,6 +50,8 @@ def main():
     ap.add_argument("--runs", default="core_wrist_b40,core_2cam"); ap.add_argument("--run", default="core_2cam")
     ap.add_argument("--stride", type=int, default=2); ap.add_argument("--fps", type=float, default=15)
     ap.add_argument("--seed", type=int, default=0); ap.add_argument("--max_frames", type=int, default=0)
+    ap.add_argument("--cams", required=True, help="episode:camera pairs from viz/calib/cams.json, e.g. 53:A,9:A")
+    ap.add_argument("--obj_px", default="", help="manual blob centres where the colour detector failed, e.g. 126:fish:330:178")
     a = ap.parse_args()
     from lerobot.datasets.lerobot_dataset import LeRobotDataset
     from policy_io import load_policy
@@ -65,9 +68,23 @@ def main():
     start = {e: int(ds.meta.episodes[e]["dataset_from_index"]) for e in rep}
     fk = load_fk()
 
-    def proj(xy):  # robot xy (mm) -> canvas pixels
-        p = cv2.perspectiveTransform(np.asarray(xy, np.float32)[:, None, :2], Hinv)[:, 0]
-        return p * S + np.array([EX, EY])
+    cams = json.load(open("/storage/fish_vla/viz/calib/cams.json"))
+    cam_of = {int(k): v for k, v in (x.split(":") for x in a.cams.split(","))}
+    CAM = {}
+
+    def proj(xyz):  # robot xyz (mm) -> canvas pixels, through the camera of the current episode
+        c = CAM["c"]
+        p, _ = cv2.projectPoints(np.asarray(xyz, np.float64).reshape(-1, 3), np.array(c["rvec"]), np.array(c["tvec"]),
+                                 np.array(c["K"]), None)
+        return p[:, 0] * S + np.array([EX, EY])
+
+    def unproj(px, z0):  # pixel (448 x 252 frame) -> robot xy on the horizontal plane z = z0 (mm), same camera
+        c = CAM["c"]; R, _ = cv2.Rodrigues(np.array(c["rvec"])); t = np.array(c["tvec"]); K = np.array(c["K"])
+        C = -R.T @ t; d = R.T @ np.linalg.inv(K) @ np.array([px[0], px[1], 1.0]); s_ = (z0 - C[2]) / d[2]
+        return (C + s_ * d)[:2]
+    fix_px = {}
+    for x in [x for x in a.obj_px.split(",") if x]:
+        e_, k_, u_, v_ = x.split(":"); fix_px[(int(e_), k_)] = [float(u_), float(v_)]
 
     def plan(pol, it, task, noise):
         policy, pre, post = pol
@@ -82,7 +99,7 @@ def main():
     def place_of(p):  # as in eval_core: first plan step where the gripper opens past 30 mm, else the last step
         k = np.where(p[:, 6] > GRIP_OPEN_MM)[0]
         k = int(k[0]) if len(k) else len(p) - 1
-        return fk(p[k, :6])[:2], k
+        return fk(p[k, :6]), k
     score = {r_: {e_["ep"]: float(np.mean(e_["err_policy"])) for e_ in json.load(open(f"/storage/fish_vla/runs/{r_}/core_val_t0.json"))["B"]["episodes"]
                   if e_.get("err_policy")} for r_ in runs} if a.mode == "camera" else {}
 
@@ -108,9 +125,13 @@ def main():
     for e in [int(x) for x in a.eps.split(",")]:
         r = rep[e]; g = torch.Generator().manual_seed(a.seed * 7919 + e)
         noise = torch.randn(1, Hc, D, generator=g)  # one start noise per episode, shared by all plans
-        place_true = np.array(r["place_xyz_mm"][:2])
+        place_true = np.array(r["place_xyz_mm"][:3]); CAM["c"] = cams[cam_of[e]]
         T = r["frames"] if a.mode == "camera" else min(r["frames"], r["grasp_tick"] + 12)
         o = oxy.get(r["name"])
+        if a.mode == "command" and o:  # object positions for this video: blob centre -> table plane at the grasp height, same camera
+            zg = float(fk(ds[start[e] + r["grasp_tick"]]["observation.state"][:6].numpy()[None])[0, 2])
+            px = {k_: fix_px.get((e, k_), o["px"].get(k_)) for k_ in OBJS}
+            o = {"px": px, "xy": {k_: (unproj(px[k_], zg).tolist() if px[k_] is not None else None) for k_ in OBJS}}
         for t in range(0, T, a.stride):
             it = ds[start[e] + t]
             can = Image.new("RGB", (W, H_), BG)
@@ -119,8 +140,8 @@ def main():
             wr = Image.fromarray(img(it["observation.images.wrist"], 0.45)).resize((WRW, int(WRW * 252 / 448)), Image.BICUBIC)
             can.paste(wr, (RX, EY + 44))
             ov = Image.new("RGBA", (W, H_), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
-            now = fk(it["observation.state"][:6].numpy()[None])[0, :2]
-            demo = fk(it["action"][:, :6].numpy())[:, :2]
+            now = fk(it["observation.state"][:6].numpy()[None])[0]
+            demo = fk(it["action"][:, :6].numpy())
             path(d, proj(np.r_[now[None], demo]), DEMO, 12, 150, end=False)
             txt = ImageDraw.Draw(can)
             t_s = t / 30
@@ -132,11 +153,11 @@ def main():
                     pt = proj(place_true[None])[0]; cross(d, pt, DEMO)
                 for pol, run, col in zip(pols, runs, (C_WR, C_2C)):
                     p = plan(pol, it, tmpl.format(r["object"]), noise)
-                    path(d, proj(np.r_[now[None], fk(p[:, :6])[:, :2]]), col, 9)
+                    path(d, proj(np.r_[now[None], fk(p[:, :6])]), col, 9)
                     pl, k = place_of(p)
                     err = None
                     if r["grasp_tick"] is not None and t >= r["grasp_tick"]:
-                        ring(d, proj(pl[None])[0], col); err = float(np.linalg.norm(pl - place_true))
+                        ring(d, proj(pl[None])[0], col); err = float(np.linalg.norm(pl[:2] - place_true[:2]))
                     sc = score.get(run, {}).get(e)
                     cards.append((col, "wrist only" if "wrist" in run else "wrist + external",
                                   f"{err:.0f} mm" if err is not None else "—",
@@ -144,19 +165,18 @@ def main():
             else:
                 objs = {k_: o["xy"][k_] for k_ in OBJS} if o else {}
                 for k_, xy in objs.items():
-                    if xy is None: continue
-                    q = proj(np.array([xy]))[0]; ring(d, q, OCOL[k_], 24, 6)
+                    if xy is None or o["px"].get(k_) is None: continue
+                    q = np.array(o["px"][k_]) * S + np.array([EX, EY]); ring(d, q, OCOL[k_], 24, 6)
                     d.text((q[0], q[1] + 32), RU[k_], font=font(36, True), fill=OCOL[k_] + (255,), anchor="mt",
                            stroke_width=4, stroke_fill=(20, 20, 20, 255))
                 ends = {}
                 for k_ in OBJS:
-                    p = plan(pols[0], it, tmpl.format(k_), noise); xy = fk(p[:, :6])[:, :2]
-                    path(d, proj(np.r_[now[None], xy]), OCOL[k_], 9); ends[k_] = xy
+                    p = plan(pols[0], it, tmpl.format(k_), noise); xyz = fk(p[:, :6])
+                    path(d, proj(np.r_[now[None], xyz]), OCOL[k_], 9); ends[k_] = xyz[:, :2]
                 if o and all(o["xy"][k_] is not None for k_ in OBJS):
                     for k_ in OBJS:
                         ch = choose(ends[k_], [o["xy"][q] for q in OBJS])
                         cards.append((OCOL[k_], f"command \"{RU[k_]}\"", "→ " + (RU[OBJS[ch]] if ch >= 0 else "no move"), ""))
-            # no marker for the current gripper position: it is drawn on the table plane, so it sits below the real gripper
             can = Image.alpha_composite(can.convert("RGBA"), ov).convert("RGB"); txt = ImageDraw.Draw(can)
             # header
             title = ("Where does the plan take the object? With and without the external camera" if a.mode == "camera"
