@@ -6,8 +6,8 @@ B = lambda h: f"/_blob/{h}"
 IMG = dict(abl="38f0d023df9c8fa2336f8886ce7c6117", abl0="f53f6e0c53635518d9a54bc149a62f24", paired="c7713573f7d358bfc19215daf352f36c",
            groups="81b1f6c0eabd08ce47319dfb810b9fd0", swap="57d7fbb287768be4e7bcf3aebcb72617", leak="a5e44e6400eee8c3a52211903a34c90b",
            cacc="21b9a8f8622841d61637820ca8aa64f3", shift="4131e768dc19be5f6fb066217873ae48", cwhere="920eda3ecbb349ec6b552497fd7d41be", text="21ab37a81d2ba71282edd56941951f41",
-           cam_still="7e0c8c9862d719c8ae68d78f46afe9cc", cam_vid="388bce49f2383520e2ae510200b1cf72", proto_still="54d3be35c6fe7a30c39b89096fc8e2ca",
-           cmd_still="54c63e20afd96ba20c10a16dbe5244d0", cmd_vid="8d5a3e531360b3d738d9440604eac870",
+           cam_still="19139bf88de090095d559d3d01d0fd6d", cam_vid="6b22278134d2a960ffc27a64749ea41c", proto_still="7024a9c693588b76acb7ba04305a6019",
+           cmd_still="fdb1af5dd783cd367fc59df4276f14d7", cmd_vid="afbbceb5a4708f45b02cbea468817062",
            raw_still="b987f01b3d863bef0e6e7bd43971869a", raw_vid="0f4adf44c8f19827bdc15750551a5da5", paired2="0430a8ead6a0c1286792d7ec3c53b0af", groups2="7ebba5ebd7e9f06e2654701ea61ede40", text2="9e3d1d23ddb39331703fa90962bb8547", synth="753affd386a389a55abf5a14268e53d9")
 SECS = ["1 Task and data", "2 Models and scoring", "3 What the policy looks at", "4 Does it follow the command?", "5 Conclusions"]
 FOOT = "Imitation learning on a robot arm · Planning Algorithms in AI · Skoltech 2026"
@@ -169,7 +169,7 @@ S("models", 1, """
 S("protocol", 1, f"""
 <h2>How a plan is scored: where would the policy put the object?</h2>
 <div class="split">
-<div class="figbox"><img class="fig" src="{B(IMG['proto_still'])}" alt="External camera view of a fish scene with two plans drawn from the gripper and the operator's release point marked" style="transform:translate(0, 2px)">
+<div class="figbox"><img class="fig" src="{B(IMG['proto_still'])}" alt="External camera view of a fish scene with two plans drawn on the table and the operator's release point marked" style="transform:translate(0, 2px)">
 <p class="figcap">One frame of a fish-scene validation episode, inside the scoring window. Ring: each plan's place point. Large number: error of the plan made at this frame. Episode score: mean error of the plans made in the scoring window.</p>
 <div class="tl">
 <div class="tl-axis"></div>
@@ -181,7 +181,7 @@ S("protocol", 1, f"""
 <p class="tl-lab" style="left:0;top:26px;width:60px">0 s</p>
 </div></div>
 <div class="side">
-{blk("1. Plan", "From one recorded frame (two images, joint angles, command) the policy predicts the next 50 actions, 1.7 s: one plan. A small network fitted on the robot's pose logs turns joint angles into the gripper position. Pictures and videos draw this path in 3D, through a camera model fitted on hand-marked gripper positions (typically 2 to 4 cm off). The scores are computed in robot coordinates, not from the picture.")}
+{blk("1. Plan", "From one recorded frame (two images, joint angles, command) the policy predicts the next 50 actions, 1.7 s: one plan. A small network fitted on the robot's pose logs turns joint angles into the gripper position. Pictures and videos draw this path on the table, under the gripper, through a camera model fitted on hand-marked gripper positions (typically 2 to 4 cm off). The scores are computed in robot coordinates, not from the picture.")}
 {blk("2. Place error, the main metric", "Scoring window: the frames 1.0 to 1.5 s before the operator opens the gripper: the object is already held, and a 1.7 s plan includes the release. The plan's place point is where it opens the gripper. Place error is the distance on the table from this point to where the operator released the object, averaged over these frames.")}
 {blk("3. Baseline", "Hold still: the error of a policy that does nothing, 73 mm on validation and 66 mm on test. A policy with a larger error has learned nothing useful about placing.")}
 {blk("4. Statistics", "Each condition is the per-episode mean of two training seeds. Sign test: count the episodes where one policy is better; with no real difference this behaves like coin flips. Intervals: bootstrap over episodes; too narrow, since episodes of one session are alike.")}
@@ -221,14 +221,14 @@ figslide("groups", 2, "The camera helps when the fish is taken, in validation an
 S("camvideo", 2, f"""
 <h2>Two validation episodes: the two-camera plan goes where the operator puts the fish</h2>
 <div class="split">
-<div class="figbox vbox"><img class="vid" src="{B(IMG['cam_still'])}" data-video="{B(IMG['cam_vid'])}" alt="Video: external camera view of a fish scene with a plain plate and a cross plate; the two-camera plan in blue ends near the plate the operator uses, the wrist-only plan in orange ends near the other plate" style="width:1200px;height:600px"></div>
+<div class="figbox vbox"><img class="vid" src="{B(IMG['cam_still'])}" data-video="{B(IMG['cam_vid'])}" alt="Video: external camera view of a fish scene with a plain plate and a cross plate; the two-camera plan in blue ends near the plate the operator uses, the wrist-only plan in orange ends near the other plate" style="width:1200px;height:600px;transform:translate(0, 1px)"></div>
 <div class="side">
 {blk("Videos", "Two fish-scene validation episodes in real time, external camera, seed 1. At every frame both policies plan the next 1.7 s from the same start noise.")}
 {blk("Legend", "Colours, X and rings as on slide 7. Cards: error of the current plan and the episode score.")}
 {blk("Result", "Episode scores: wrist-only 100 and 125 mm, two-camera 16 and 51 mm. The blue badge marks the scoring window.")}
 </div></div>
-<div class="take">Plans are drawn in 3D from the gripper with a camera model fitted on hand-marked frames, typically 2 to 4 cm off. The mm numbers are computed in robot coordinates.</div>""",
-  "Paths: the gripper position from the learned kinematics, projected with a pinhole camera fitted per camera position on hand-marked gripper pixels (mean error 5 to 8 px of 448). The X is the operator's release point, at its height; a ring marks where a plan opens the gripper, a dot where it ends.")
+<div class="take">Plans are drawn on the table under the gripper; the gripper itself is higher, so it appears above the start of its line. Drawing error typically 2 to 4 cm; the mm numbers are computed in robot coordinates.</div>""",
+  "Paths: the gripper position from the learned kinematics, projected with a pinhole camera fitted per camera position on hand-marked gripper pixels (mean error 5 to 8 px of 448). Heights are set to the table level (the gripper height at the grasp). The X is the operator's release point; a ring marks where a plan opens the gripper, a dot where it ends.")
 
 # ---------------------------------------------------------------- 8 ablation
 figslide("abl", 2, "Input ablation: placing depends on both images, not on the command text", "abl",
@@ -281,11 +281,11 @@ S("cmdvideo", 3, f"""
 <div class="figbox vbox"><img class="vid" src="{B(IMG['cmd_still'])}" data-video="{B(IMG['cmd_vid'])}" alt="Video: external camera view of a three-object scene with the plans for the commands fish, pig and corn drawn on the table; the plans bunch together regardless of the command" style="width:1200px;height:600px"></div>
 <div class="side">
 {blk("Videos", "Two-camera policy, seed 1. Two validation episodes at half speed, from the start to just after the grasp: in the first the operator takes the pig, in the second the fish.")}
-{blk("Legend", "Coloured lines: the plan for each command, all from the same start noise, drawn in 3D from the gripper. White line: what the operator did next. Cards: the object each plan heads to.")}
+{blk("Legend", "Coloured lines: the plan for each command, all from the same start noise, drawn on the table under the gripper. White line: what the operator did next. Cards: the object each plan heads to.")}
 {blk("Result", "At 0.3 s in the first episode all three plans head to the corn, while the operator takes the pig. The three plans stay close together.")}
 </div></div>
 <div class="take">Not hand-picked: the first validation episode of the pig and of the fish group.</div>""",
-  "Paths are drawn in 3D with the fitted camera model (typically 2 to 4 cm off). Object rings sit at the detected colour blobs (the fish in the second episode was placed by hand: the detector missed it); the cards use these positions on the table, so they can differ slightly from the command test of slide 14, which uses the table homography. All three plans share one start noise per frame, so the differences between them come from the command alone.")
+  "Paths are drawn on the table plane with the fitted camera model (typically 2 to 4 cm off). Object rings sit at the detected colour blobs (the fish in the second episode was placed by hand: the detector missed it); the cards use these positions on the table, so they can differ slightly from the command test of slide 14, which uses the table homography. All three plans share one start noise per frame, so the differences between them come from the command alone.")
 
 # ---------------------------------------------------------------- 17 text
 figslide("text", 3, "The command text changes the plan, but not towards the named object", "text2",

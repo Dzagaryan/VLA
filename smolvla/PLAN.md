@@ -178,3 +178,4 @@ split 79 / 10 / 10 (train / val / test) in `splits.json`. One GPU (physical GPU 
 - scene_video.py now draws plans in 3D with --cams; command-mode object positions = colour blob → table plane at the grasp height through the same camera (the fish blob of ep 126 set by hand: 330, 178). The scores (place error, command test) are unchanged: they are computed in robot coordinates with the old object positions.
 - A camera-vs-joint lag check (sync_check.py) found no consistent offset (best lags −22 to +5 ticks, weak correlations).
 - Deck v6 published (version 1797288410-a82e).
+- Deck v7 (2026-12-15 morning, version 1797318091-0eec): by the user's choice the plans are drawn on the table under the gripper again (scene_video.py --flat: height replaced by the gripper height at the grasp), but through the calibrated camera, so the lateral offset is gone. Videos vid_camera_v7, vid_command_v7.

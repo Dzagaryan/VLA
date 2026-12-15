@@ -51,6 +51,7 @@ def main():
     ap.add_argument("--stride", type=int, default=2); ap.add_argument("--fps", type=float, default=15)
     ap.add_argument("--seed", type=int, default=0); ap.add_argument("--max_frames", type=int, default=0)
     ap.add_argument("--cams", required=True, help="episode:camera pairs from viz/calib/cams.json, e.g. 53:A,9:A")
+    ap.add_argument("--flat", action="store_true", help="draw paths on the table plane (height of the gripper at the grasp)")
     ap.add_argument("--obj_px", default="", help="manual blob centres where the colour detector failed, e.g. 126:fish:330:178")
     a = ap.parse_args()
     from lerobot.datasets.lerobot_dataset import LeRobotDataset
@@ -72,9 +73,11 @@ def main():
     cam_of = {int(k): v for k, v in (x.split(":") for x in a.cams.split(","))}
     CAM = {}
 
-    def proj(xyz):  # robot xyz (mm) -> canvas pixels, through the camera of the current episode
-        c = CAM["c"]
-        p, _ = cv2.projectPoints(np.asarray(xyz, np.float64).reshape(-1, 3), np.array(c["rvec"]), np.array(c["tvec"]),
+    def proj(xyz):  # robot xyz (mm) -> canvas pixels, through the camera of the current episode; with --flat the
+        c = CAM["c"]  # height is replaced by the table level, so the path is drawn on the table under the gripper
+        xyz = np.array(xyz, np.float64).reshape(-1, 3)
+        if a.flat: xyz[:, 2] = CAM["z_table"]
+        p, _ = cv2.projectPoints(xyz, np.array(c["rvec"]), np.array(c["tvec"]),
                                  np.array(c["K"]), None)
         return p[:, 0] * S + np.array([EX, EY])
 
@@ -126,6 +129,7 @@ def main():
         r = rep[e]; g = torch.Generator().manual_seed(a.seed * 7919 + e)
         noise = torch.randn(1, Hc, D, generator=g)  # one start noise per episode, shared by all plans
         place_true = np.array(r["place_xyz_mm"][:3]); CAM["c"] = cams[cam_of[e]]
+        CAM["z_table"] = float(fk(ds[start[e] + r["grasp_tick"]]["observation.state"][:6].numpy()[None])[0, 2])
         T = r["frames"] if a.mode == "camera" else min(r["frames"], r["grasp_tick"] + 12)
         o = oxy.get(r["name"])
         if a.mode == "command" and o:  # object positions for this video: blob centre -> table plane at the grasp height, same camera
