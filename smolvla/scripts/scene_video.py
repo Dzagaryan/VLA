@@ -73,10 +73,10 @@ def main():
     cam_of = {int(k): v for k, v in (x.split(":") for x in a.cams.split(","))}
     CAM = {}
 
-    def proj(xyz):  # robot xyz (mm) -> canvas pixels, through the camera of the current episode; with --flat the
-        c = CAM["c"]  # height is replaced by the table level, so the path is drawn on the table under the gripper
+    def proj(xyz, flat=None):  # robot xyz (mm) -> canvas pixels, through the camera of the current episode; with --flat
+        c = CAM["c"]  # the height is replaced by the table level, so the path is drawn on the table under the gripper
         xyz = np.array(xyz, np.float64).reshape(-1, 3)
-        if a.flat: xyz[:, 2] = CAM["z_table"]
+        if (a.flat if flat is None else flat): xyz[:, 2] = CAM["z_table"]
         p, _ = cv2.projectPoints(xyz, np.array(c["rvec"]), np.array(c["tvec"]),
                                  np.array(c["K"]), None)
         return p[:, 0] * S + np.array([EX, EY])
@@ -119,6 +119,13 @@ def main():
 
     def ring(d, xy, col, r=20, w=6):
         x, y = xy; d.ellipse([x - r, y - r, x + r, y + r], outline=col, width=w)
+
+    def drop(d, top, bot, r=9):  # tracked gripper point (FK point at its real height) and a dashed line down to the table
+        top, bot = np.array(top, float), np.array(bot, float); L = np.linalg.norm(bot - top); n = max(int(L // 16), 1)
+        for i in range(0, n, 2):
+            a0, a1 = top + (bot - top) * i / n, top + (bot - top) * min(i + 1, n) / n
+            d.line([tuple(a0), tuple(a1)], fill=(20, 20, 20, 255), width=7); d.line([tuple(a0), tuple(a1)], fill=(255, 255, 255, 255), width=3)
+        x, y = top; d.ellipse([x - r, y - r, x + r, y + r], fill=(255, 255, 255, 255), outline=(20, 20, 20, 255), width=3)
 
     def cross(d, xy, col, r=20, w=7):
         x, y = xy; d.line([(x - r, y - r), (x + r, y + r)], fill=col, width=w); d.line([(x - r, y + r), (x + r, y - r)], fill=col, width=w)
@@ -181,6 +188,7 @@ def main():
                     for k_ in OBJS:
                         ch = choose(ends[k_], [o["xy"][q] for q in OBJS])
                         cards.append((OCOL[k_], f"command \"{RU[k_]}\"", "→ " + (RU[OBJS[ch]] if ch >= 0 else "no move"), ""))
+            if a.flat: drop(d, proj(now[None], flat=False)[0], proj(now[None])[0])
             can = Image.alpha_composite(can.convert("RGBA"), ov).convert("RGB"); txt = ImageDraw.Draw(can)
             # header
             title = ("Where does the plan take the object? With and without the external camera" if a.mode == "camera"
@@ -212,12 +220,18 @@ def main():
             items = ([(DEMO, "line", "operator, next 1.7 s"), (C_WR, "line", "wrist only"),
                       (C_2C, "line", "wrist + external"), (DEMO, "x", "operator released")] if a.mode == "camera" else
                      [(DEMO, "line", "operator, next 1.7 s")] + [(OCOL[k_], "line", f"\"{RU[k_]}\"") for k_ in OBJS])
+            if a.flat: items = items + [(None, "drop", "gripper point")]
+            sw, gap = 36, 22  # legend sample width and gap between items
             for col, kind, lab in items:
                 if kind == "line":
-                    if col == DEMO: txt.line([(lx, ly + 18), (lx + 48, ly + 18)], fill=(140, 140, 140), width=12)
-                    txt.line([(lx, ly + 18), (lx + 48, ly + 18)], fill=col, width=8)
-                elif kind == "x": cross(txt, (lx + 24, ly + 18), (60, 60, 60), 14, 5)
-                txt.text((lx + 58, ly), lab, font=font(30), fill=INK2); lx += 58 + int(txt.textlength(lab, font=font(30))) + 34
+                    if col == DEMO: txt.line([(lx, ly + 18), (lx + sw, ly + 18)], fill=(140, 140, 140), width=12)
+                    txt.line([(lx, ly + 18), (lx + sw, ly + 18)], fill=col, width=8)
+                elif kind == "x": cross(txt, (lx + sw // 2, ly + 18), (60, 60, 60), 14, 5)
+                elif kind == "drop":
+                    cx = lx + sw // 2
+                    for yy in range(ly - 4, ly + 40, 10): txt.line([(cx, yy), (cx, yy + 5)], fill=(60, 60, 60), width=3)
+                    txt.ellipse([cx - 8, ly - 10, cx + 8, ly + 6], fill=(255, 255, 255), outline=(20, 20, 20), width=3)
+                txt.text((lx + sw + 10, ly), lab, font=font(30), fill=INK2); lx += sw + 10 + int(txt.textlength(lab, font=font(30))) + gap
             fr = np.asarray(can)
             for pk in stream.encode(__import__("av").VideoFrame.from_ndarray(fr, format="rgb24")):
                 out.mux(pk)

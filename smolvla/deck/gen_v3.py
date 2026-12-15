@@ -6,8 +6,8 @@ B = lambda h: f"/_blob/{h}"
 IMG = dict(abl="38f0d023df9c8fa2336f8886ce7c6117", abl0="f53f6e0c53635518d9a54bc149a62f24", paired="c7713573f7d358bfc19215daf352f36c",
            groups="81b1f6c0eabd08ce47319dfb810b9fd0", swap="57d7fbb287768be4e7bcf3aebcb72617", leak="a5e44e6400eee8c3a52211903a34c90b",
            cacc="21b9a8f8622841d61637820ca8aa64f3", shift="4131e768dc19be5f6fb066217873ae48", cwhere="920eda3ecbb349ec6b552497fd7d41be", text="21ab37a81d2ba71282edd56941951f41",
-           cam_still="19139bf88de090095d559d3d01d0fd6d", cam_vid="6b22278134d2a960ffc27a64749ea41c", proto_still="7024a9c693588b76acb7ba04305a6019",
-           cmd_still="fdb1af5dd783cd367fc59df4276f14d7", cmd_vid="afbbceb5a4708f45b02cbea468817062",
+           cam_still="4763e77f6ac7d99f4a9e4c53a5dbff90", cam_vid="0edbba704d3a21c63e4a5cc18360ba92", proto_still="ca0d23c6830a51f69cfcfd5e97d85aff",
+           cmd_still="c6cc76d5ec95bf555e6b17cdd65a092d", cmd_vid="90add11589c4bf4d08e4670d185c0e1b",
            raw_still="b987f01b3d863bef0e6e7bd43971869a", raw_vid="0f4adf44c8f19827bdc15750551a5da5", paired2="0430a8ead6a0c1286792d7ec3c53b0af", groups2="7ebba5ebd7e9f06e2654701ea61ede40", text2="9e3d1d23ddb39331703fa90962bb8547", synth="753affd386a389a55abf5a14268e53d9")
 SECS = ["1 Task and data", "2 Models and scoring", "3 What the policy looks at", "4 Does it follow the command?", "5 Conclusions"]
 FOOT = "Imitation learning on a robot arm · Planning Algorithms in AI · Skoltech 2026"
@@ -227,7 +227,7 @@ S("camvideo", 2, f"""
 {blk("Legend", "Colours, X and rings as on slide 7. Cards: error of the current plan and the episode score.")}
 {blk("Result", "Episode scores: wrist-only 100 and 125 mm, two-camera 16 and 51 mm. The blue badge marks the scoring window.")}
 </div></div>
-<div class="take">Plans are drawn on the table under the gripper; the gripper itself is higher, so it appears above the start of its line. Drawing error typically 2 to 4 cm; the mm numbers are computed in robot coordinates.</div>""",
+<div class="take">Plans are drawn on the table under the gripper. The white dot is the gripper point the plans are computed for; the dashed line drops it to the table, where the lines start. Drawing error typically 2 to 4 cm; the mm numbers are computed in robot coordinates.</div>""",
   "Paths: the gripper position from the learned kinematics, projected with a pinhole camera fitted per camera position on hand-marked gripper pixels (mean error 5 to 8 px of 448). Heights are set to the table level (the gripper height at the grasp). The X is the operator's release point; a ring marks where a plan opens the gripper, a dot where it ends.")
 
 # ---------------------------------------------------------------- 8 ablation
@@ -281,7 +281,7 @@ S("cmdvideo", 3, f"""
 <div class="figbox vbox"><img class="vid" src="{B(IMG['cmd_still'])}" data-video="{B(IMG['cmd_vid'])}" alt="Video: external camera view of a three-object scene with the plans for the commands fish, pig and corn drawn on the table; the plans bunch together regardless of the command" style="width:1200px;height:600px"></div>
 <div class="side">
 {blk("Videos", "Two-camera policy, seed 1. Two validation episodes at half speed, from the start to just after the grasp: in the first the operator takes the pig, in the second the fish.")}
-{blk("Legend", "Coloured lines: the plan for each command, all from the same start noise, drawn on the table under the gripper. White line: what the operator did next. Cards: the object each plan heads to.")}
+{blk("Legend", "Coloured lines: the plan for each command, all from the same start noise, drawn on the table under the gripper (white dot, dashed line down to the table). White line: what the operator did next. Cards: the object each plan heads to.")}
 {blk("Result", "At 0.3 s in the first episode all three plans head to the corn, while the operator takes the pig. The three plans stay close together.")}
 </div></div>
 <div class="take">Not hand-picked: the first validation episode of the pig and of the fish group.</div>""",
