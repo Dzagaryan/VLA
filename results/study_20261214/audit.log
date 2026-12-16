@@ -1,0 +1,10 @@
+VERIFIED old-wrist [572, 1144, 1716] selected 572
+VERIFIED paired-both [263, 526, 789] selected 263
+VERIFIED paired-wrist [263, 526, 789] selected 263
+VERIFIED holdout-fish [184, 368, 552] selected 184
+VERIFIED holdout-pig [176, 352, 528] selected 176
+VERIFIED holdout-corn [204, 408, 612] selected 204
+VERIFIED all-objects [282, 564, 846] selected 282
+/home/a-shangin/vla/OpenVla/study_20261214/results/study/epochs.csv
+SERIES_AUDIT_OK
+REPORT_COMPLETE 2026-12-14T12:52:32+00:00

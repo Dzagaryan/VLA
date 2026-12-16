@@ -1,0 +1,27 @@
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /home/a-shangin/miniconda3/envs/turbovla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+DEMONSTRATION 1 1000 True
+DEMONSTRATION 1 1020 False
+DEMONSTRATION 1 1040 False
+DEMONSTRATION 1 1060 False
+DEMONSTRATION 1 1080 False
+DEMONSTRATION 1 1100 False
+DEMONSTRATION 1 1120 False
+DEMONSTRATION 1 1140 False
+DEMONSTRATION 1 1160 False
+DEMONSTRATION 1 1180 False
+DEMONSTRATION 1 1200 False
+DEMONSTRATION 1 1220 False
+DEMONSTRATION 1 1240 True
+DEMONSTRATION 1 1260 False
+DEMONSTRATION 1 1280 False
+DEMONSTRATION 1 1300 False
+DEMONSTRATION 1 1320 False
+DEMONSTRATION 1 4000 False
+DEMONSTRATION 1 4020 False
+DEMONSTRATION 1 4040 False
+DATA_COMPLETE 1

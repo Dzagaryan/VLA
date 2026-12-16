@@ -1,0 +1,23 @@
+{
+  "data": "/home/a-shangin/vla/OpenVla/data/arm-d405-100ms",
+  "out": "/home/a-shangin/vla/OpenVla/runs/arm-openvla-bench",
+  "model": "openvla/openvla-7b",
+  "batch_size": 2,
+  "accumulation": 8,
+  "epochs": 5,
+  "max_steps": 30,
+  "lr": 0.0002,
+  "logging_steps": 1,
+  "workers": 4,
+  "resume": null,
+  "train_samples": 17514,
+  "val_samples": 2137,
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "revision": "47a0ec7fc4ec123775a391911046cf33cf9ed83f",
+  "seed": 42,
+  "bf16": true,
+  "lora_rank": 16,
+  "lora_alpha": 16,
+  "start_step": 0,
+  "planned_steps": 30
+}

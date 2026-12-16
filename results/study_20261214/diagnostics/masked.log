@@ -1,0 +1,1254 @@
+/home/a-shangin/vla/OpenVla/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  7.00it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 10.33it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  9.86it/s]
+trainable params: 55,414,144 || all params: 7,596,651,328 || trainable%: 0.7295
+{'loss': 9.9995, 'grad_norm': 8.625, 'learning_rate': 0.00019974651457541192, 'epoch': 0.0038022813688212928}
+{'loss': 10.0045, 'grad_norm': 11.0625, 'learning_rate': 0.00019949302915082384, 'epoch': 0.0076045627376425855}
+EXCLUDED 2 at update 3
+{'loss': 9.1785, 'grad_norm': 15.4375, 'learning_rate': 0.00019923954372623576, 'epoch': 0.011406844106463879}
+{'loss': 6.7564, 'grad_norm': 7.0625, 'learning_rate': 0.00019898605830164767, 'epoch': 0.015209125475285171}
+EXCLUDED 1 at update 5
+{'loss': 6.1016, 'grad_norm': 4.59375, 'learning_rate': 0.00019873257287705959, 'epoch': 0.019011406844106463}
+{'loss': 5.5194, 'grad_norm': 3.21875, 'learning_rate': 0.0001984790874524715, 'epoch': 0.022813688212927757}
+EXCLUDED 1 at update 7
+{'loss': 5.177, 'grad_norm': 2.859375, 'learning_rate': 0.00019822560202788342, 'epoch': 0.026615969581749048}
+{'loss': 4.7355, 'grad_norm': 2.609375, 'learning_rate': 0.0001979721166032953, 'epoch': 0.030418250950570342}
+EXCLUDED 1 at update 9
+{'loss': 4.3786, 'grad_norm': 2.640625, 'learning_rate': 0.00019771863117870725, 'epoch': 0.034220532319391636}
+EXCLUDED 1 at update 10
+{'loss': 3.9802, 'grad_norm': 1.953125, 'learning_rate': 0.00019746514575411914, 'epoch': 0.03802281368821293}
+{'loss': 4.1871, 'grad_norm': 2.203125, 'learning_rate': 0.00019721166032953108, 'epoch': 0.04182509505703422}
+EXCLUDED 1 at update 12
+{'loss': 3.9788, 'grad_norm': 1.78125, 'learning_rate': 0.00019695817490494297, 'epoch': 0.045627376425855515}
+EXCLUDED 1 at update 13
+{'loss': 4.1281, 'grad_norm': 1.8046875, 'learning_rate': 0.0001967046894803549, 'epoch': 0.049429657794676805}
+EXCLUDED 1 at update 14
+{'loss': 3.93, 'grad_norm': 1.84375, 'learning_rate': 0.0001964512040557668, 'epoch': 0.053231939163498096}
+{'loss': 4.1043, 'grad_norm': 1.5859375, 'learning_rate': 0.0001961977186311787, 'epoch': 0.057034220532319393}
+{'loss': 4.1598, 'grad_norm': 1.3046875, 'learning_rate': 0.00019594423320659063, 'epoch': 0.060836501901140684}
+EXCLUDED 1 at update 17
+{'loss': 3.775, 'grad_norm': 1.8125, 'learning_rate': 0.00019569074778200254, 'epoch': 0.06463878326996197}
+EXCLUDED 1 at update 18
+{'loss': 3.7341, 'grad_norm': 1.8515625, 'learning_rate': 0.00019543726235741446, 'epoch': 0.06844106463878327}
+{'loss': 3.7439, 'grad_norm': 1.8515625, 'learning_rate': 0.00019518377693282637, 'epoch': 0.07224334600760456}
+{'loss': 3.542, 'grad_norm': 2.34375, 'learning_rate': 0.0001949302915082383, 'epoch': 0.07604562737642585}
+{'loss': 3.7725, 'grad_norm': 1.6171875, 'learning_rate': 0.0001946768060836502, 'epoch': 0.07984790874524715}
+{'loss': 3.492, 'grad_norm': 1.421875, 'learning_rate': 0.0001944233206590621, 'epoch': 0.08365019011406843}
+{'loss': 3.5723, 'grad_norm': 1.578125, 'learning_rate': 0.00019416983523447404, 'epoch': 0.08745247148288973}
+EXCLUDED 3 at update 24
+{'loss': 3.4177, 'grad_norm': 1.65625, 'learning_rate': 0.00019391634980988592, 'epoch': 0.09125475285171103}
+EXCLUDED 1 at update 25
+{'loss': 3.5254, 'grad_norm': 1.40625, 'learning_rate': 0.00019366286438529787, 'epoch': 0.09505703422053231}
+EXCLUDED 1 at update 26
+{'loss': 3.4037, 'grad_norm': 1.5, 'learning_rate': 0.00019340937896070975, 'epoch': 0.09885931558935361}
+{'loss': 3.5033, 'grad_norm': 1.6015625, 'learning_rate': 0.0001931558935361217, 'epoch': 0.10266159695817491}
+EXCLUDED 2 at update 28
+{'loss': 3.6154, 'grad_norm': 1.65625, 'learning_rate': 0.00019290240811153359, 'epoch': 0.10646387832699619}
+{'loss': 3.4523, 'grad_norm': 1.6640625, 'learning_rate': 0.0001926489226869455, 'epoch': 0.11026615969581749}
+{'loss': 3.4545, 'grad_norm': 1.671875, 'learning_rate': 0.00019239543726235742, 'epoch': 0.11406844106463879}
+EXCLUDED 1 at update 31
+{'loss': 3.0524, 'grad_norm': 1.671875, 'learning_rate': 0.00019214195183776933, 'epoch': 0.11787072243346007}
+{'loss': 3.1946, 'grad_norm': 1.71875, 'learning_rate': 0.00019188846641318125, 'epoch': 0.12167300380228137}
+{'loss': 2.9879, 'grad_norm': 1.9296875, 'learning_rate': 0.00019163498098859316, 'epoch': 0.12547528517110265}
+{'loss': 3.5797, 'grad_norm': 2.109375, 'learning_rate': 0.00019138149556400508, 'epoch': 0.12927756653992395}
+EXCLUDED 1 at update 35
+{'loss': 3.3179, 'grad_norm': 1.8984375, 'learning_rate': 0.000191128010139417, 'epoch': 0.13307984790874525}
+EXCLUDED 1 at update 36
+{'loss': 3.7135, 'grad_norm': 2.3125, 'learning_rate': 0.0001908745247148289, 'epoch': 0.13688212927756654}
+{'loss': 2.9478, 'grad_norm': 1.9765625, 'learning_rate': 0.00019062103929024082, 'epoch': 0.14068441064638784}
+EXCLUDED 2 at update 38
+{'loss': 3.0983, 'grad_norm': 2.046875, 'learning_rate': 0.00019036755386565274, 'epoch': 0.1444866920152091}
+{'loss': 3.4426, 'grad_norm': 2.546875, 'learning_rate': 0.00019011406844106465, 'epoch': 0.1482889733840304}
+{'loss': 3.0119, 'grad_norm': 1.984375, 'learning_rate': 0.00018986058301647657, 'epoch': 0.1520912547528517}
+EXCLUDED 1 at update 41
+{'loss': 3.2406, 'grad_norm': 2.171875, 'learning_rate': 0.00018960709759188848, 'epoch': 0.155893536121673}
+EXCLUDED 1 at update 42
+{'loss': 3.3345, 'grad_norm': 2.09375, 'learning_rate': 0.0001893536121673004, 'epoch': 0.1596958174904943}
+{'loss': 2.8231, 'grad_norm': 2.03125, 'learning_rate': 0.00018910012674271232, 'epoch': 0.1634980988593156}
+{'loss': 3.2891, 'grad_norm': 2.25, 'learning_rate': 0.00018884664131812423, 'epoch': 0.16730038022813687}
+EXCLUDED 2 at update 45
+{'loss': 3.5139, 'grad_norm': 2.625, 'learning_rate': 0.00018859315589353612, 'epoch': 0.17110266159695817}
+EXCLUDED 1 at update 46
+{'loss': 3.2801, 'grad_norm': 2.125, 'learning_rate': 0.00018833967046894806, 'epoch': 0.17490494296577946}
+{'loss': 2.9673, 'grad_norm': 1.9609375, 'learning_rate': 0.00018808618504435995, 'epoch': 0.17870722433460076}
+{'loss': 2.824, 'grad_norm': 1.796875, 'learning_rate': 0.0001878326996197719, 'epoch': 0.18250950570342206}
+EXCLUDED 1 at update 49
+{'loss': 2.8443, 'grad_norm': 2.0625, 'learning_rate': 0.00018757921419518378, 'epoch': 0.18631178707224336}
+{'loss': 3.0871, 'grad_norm': 1.734375, 'learning_rate': 0.00018732572877059572, 'epoch': 0.19011406844106463}
+EXCLUDED 1 at update 51
+{'loss': 3.3075, 'grad_norm': 2.0, 'learning_rate': 0.0001870722433460076, 'epoch': 0.19391634980988592}
+{'loss': 3.0865, 'grad_norm': 1.921875, 'learning_rate': 0.00018681875792141953, 'epoch': 0.19771863117870722}
+EXCLUDED 1 at update 53
+{'loss': 2.9682, 'grad_norm': 2.1875, 'learning_rate': 0.00018656527249683144, 'epoch': 0.20152091254752852}
+EXCLUDED 1 at update 54
+{'loss': 3.1964, 'grad_norm': 2.25, 'learning_rate': 0.00018631178707224336, 'epoch': 0.20532319391634982}
+{'loss': 3.1098, 'grad_norm': 2.03125, 'learning_rate': 0.00018605830164765527, 'epoch': 0.20912547528517111}
+{'loss': 2.8036, 'grad_norm': 1.90625, 'learning_rate': 0.0001858048162230672, 'epoch': 0.21292775665399238}
+EXCLUDED 2 at update 57
+{'loss': 2.8365, 'grad_norm': 2.125, 'learning_rate': 0.0001855513307984791, 'epoch': 0.21673003802281368}
+EXCLUDED 1 at update 58
+{'loss': 2.947, 'grad_norm': 2.296875, 'learning_rate': 0.00018529784537389102, 'epoch': 0.22053231939163498}
+EXCLUDED 3 at update 59
+{'loss': 2.9804, 'grad_norm': 2.578125, 'learning_rate': 0.0001850443599493029, 'epoch': 0.22433460076045628}
+EXCLUDED 1 at update 60
+{'loss': 2.9764, 'grad_norm': 2.03125, 'learning_rate': 0.00018479087452471485, 'epoch': 0.22813688212927757}
+{'loss': 3.3144, 'grad_norm': 2.09375, 'learning_rate': 0.00018453738910012674, 'epoch': 0.23193916349809887}
+{'loss': 3.0694, 'grad_norm': 2.0625, 'learning_rate': 0.00018428390367553868, 'epoch': 0.23574144486692014}
+{'loss': 2.6464, 'grad_norm': 2.375, 'learning_rate': 0.00018403041825095057, 'epoch': 0.23954372623574144}
+{'loss': 3.0109, 'grad_norm': 2.015625, 'learning_rate': 0.0001837769328263625, 'epoch': 0.24334600760456274}
+{'loss': 2.6511, 'grad_norm': 2.125, 'learning_rate': 0.0001835234474017744, 'epoch': 0.24714828897338403}
+{'loss': 3.055, 'grad_norm': 2.28125, 'learning_rate': 0.00018326996197718631, 'epoch': 0.2509505703422053}
+{'loss': 3.2643, 'grad_norm': 2.4375, 'learning_rate': 0.00018301647655259823, 'epoch': 0.25475285171102663}
+EXCLUDED 1 at update 68
+{'loss': 2.7463, 'grad_norm': 2.15625, 'learning_rate': 0.00018276299112801014, 'epoch': 0.2585551330798479}
+EXCLUDED 1 at update 69
+{'loss': 2.916, 'grad_norm': 2.4375, 'learning_rate': 0.00018250950570342206, 'epoch': 0.2623574144486692}
+{'loss': 2.7391, 'grad_norm': 2.03125, 'learning_rate': 0.00018225602027883398, 'epoch': 0.2661596958174905}
+EXCLUDED 2 at update 71
+{'loss': 2.8857, 'grad_norm': 2.375, 'learning_rate': 0.0001820025348542459, 'epoch': 0.26996197718631176}
+{'loss': 2.8992, 'grad_norm': 1.8671875, 'learning_rate': 0.0001817490494296578, 'epoch': 0.2737642585551331}
+{'loss': 2.7127, 'grad_norm': 1.78125, 'learning_rate': 0.0001814955640050697, 'epoch': 0.27756653992395436}
+{'loss': 2.6986, 'grad_norm': 1.875, 'learning_rate': 0.00018124207858048164, 'epoch': 0.2813688212927757}
+EXCLUDED 1 at update 75
+{'loss': 2.9, 'grad_norm': 2.140625, 'learning_rate': 0.00018098859315589353, 'epoch': 0.28517110266159695}
+{'loss': 2.8141, 'grad_norm': 2.234375, 'learning_rate': 0.00018073510773130547, 'epoch': 0.2889733840304182}
+EXCLUDED 1 at update 77
+{'loss': 2.7475, 'grad_norm': 1.828125, 'learning_rate': 0.00018048162230671736, 'epoch': 0.29277566539923955}
+{'loss': 3.0169, 'grad_norm': 2.296875, 'learning_rate': 0.0001802281368821293, 'epoch': 0.2965779467680608}
+EXCLUDED 1 at update 79
+{'loss': 2.9174, 'grad_norm': 2.265625, 'learning_rate': 0.0001799746514575412, 'epoch': 0.30038022813688214}
+{'loss': 3.1753, 'grad_norm': 2.296875, 'learning_rate': 0.0001797211660329531, 'epoch': 0.3041825095057034}
+EXCLUDED 2 at update 81
+{'loss': 2.8221, 'grad_norm': 2.359375, 'learning_rate': 0.00017946768060836502, 'epoch': 0.30798479087452474}
+{'loss': 2.9595, 'grad_norm': 2.203125, 'learning_rate': 0.00017921419518377693, 'epoch': 0.311787072243346}
+{'loss': 2.9895, 'grad_norm': 2.046875, 'learning_rate': 0.00017896070975918885, 'epoch': 0.3155893536121673}
+EXCLUDED 1 at update 84
+{'loss': 2.9125, 'grad_norm': 2.1875, 'learning_rate': 0.00017870722433460076, 'epoch': 0.3193916349809886}
+EXCLUDED 1 at update 85
+{'loss': 2.9262, 'grad_norm': 2.1875, 'learning_rate': 0.00017845373891001268, 'epoch': 0.3231939163498099}
+EXCLUDED 1 at update 86
+{'loss': 2.6045, 'grad_norm': 1.90625, 'learning_rate': 0.0001782002534854246, 'epoch': 0.3269961977186312}
+EXCLUDED 1 at update 87
+{'loss': 3.1558, 'grad_norm': 2.21875, 'learning_rate': 0.0001779467680608365, 'epoch': 0.33079847908745247}
+{'loss': 3.1135, 'grad_norm': 2.234375, 'learning_rate': 0.00017769328263624842, 'epoch': 0.33460076045627374}
+{'loss': 2.8481, 'grad_norm': 2.109375, 'learning_rate': 0.00017743979721166034, 'epoch': 0.33840304182509506}
+EXCLUDED 1 at update 90
+{'loss': 2.8111, 'grad_norm': 2.0, 'learning_rate': 0.00017718631178707226, 'epoch': 0.34220532319391633}
+{'loss': 2.6926, 'grad_norm': 2.09375, 'learning_rate': 0.00017693282636248417, 'epoch': 0.34600760456273766}
+EXCLUDED 1 at update 92
+{'loss': 2.3741, 'grad_norm': 1.9765625, 'learning_rate': 0.00017667934093789609, 'epoch': 0.34980988593155893}
+EXCLUDED 1 at update 93
+{'loss': 2.8408, 'grad_norm': 2.203125, 'learning_rate': 0.000176425855513308, 'epoch': 0.35361216730038025}
+EXCLUDED 1 at update 94
+{'loss': 2.7422, 'grad_norm': 2.0625, 'learning_rate': 0.00017617237008871992, 'epoch': 0.3574144486692015}
+EXCLUDED 2 at update 95
+{'loss': 2.6838, 'grad_norm': 2.625, 'learning_rate': 0.00017591888466413183, 'epoch': 0.3612167300380228}
+EXCLUDED 1 at update 96
+{'loss': 2.6805, 'grad_norm': 2.375, 'learning_rate': 0.00017566539923954372, 'epoch': 0.3650190114068441}
+EXCLUDED 2 at update 97
+{'loss': 2.9249, 'grad_norm': 2.625, 'learning_rate': 0.00017541191381495566, 'epoch': 0.3688212927756654}
+{'loss': 3.1364, 'grad_norm': 2.28125, 'learning_rate': 0.00017515842839036755, 'epoch': 0.3726235741444867}
+EXCLUDED 1 at update 99
+{'loss': 2.8768, 'grad_norm': 2.28125, 'learning_rate': 0.0001749049429657795, 'epoch': 0.376425855513308}
+{'loss': 2.9188, 'grad_norm': 2.484375, 'learning_rate': 0.00017465145754119138, 'epoch': 0.38022813688212925}
+{'loss': 2.5981, 'grad_norm': 2.234375, 'learning_rate': 0.00017439797211660332, 'epoch': 0.3840304182509506}
+EXCLUDED 1 at update 102
+{'loss': 2.7858, 'grad_norm': 2.28125, 'learning_rate': 0.0001741444866920152, 'epoch': 0.38783269961977185}
+EXCLUDED 1 at update 103
+{'loss': 2.7877, 'grad_norm': 2.109375, 'learning_rate': 0.00017389100126742713, 'epoch': 0.3916349809885932}
+EXCLUDED 1 at update 104
+{'loss': 3.0718, 'grad_norm': 2.671875, 'learning_rate': 0.00017363751584283904, 'epoch': 0.39543726235741444}
+EXCLUDED 1 at update 105
+{'loss': 2.6865, 'grad_norm': 2.3125, 'learning_rate': 0.00017338403041825096, 'epoch': 0.39923954372623577}
+EXCLUDED 2 at update 106
+{'loss': 2.5737, 'grad_norm': 2.1875, 'learning_rate': 0.00017313054499366287, 'epoch': 0.40304182509505704}
+EXCLUDED 1 at update 107
+{'loss': 2.6902, 'grad_norm': 2.109375, 'learning_rate': 0.0001728770595690748, 'epoch': 0.4068441064638783}
+{'loss': 2.4367, 'grad_norm': 2.09375, 'learning_rate': 0.0001726235741444867, 'epoch': 0.41064638783269963}
+{'loss': 2.535, 'grad_norm': 2.359375, 'learning_rate': 0.00017237008871989862, 'epoch': 0.4144486692015209}
+EXCLUDED 1 at update 110
+{'loss': 2.26, 'grad_norm': 1.96875, 'learning_rate': 0.0001721166032953105, 'epoch': 0.41825095057034223}
+EXCLUDED 1 at update 111
+{'loss': 2.6379, 'grad_norm': 2.421875, 'learning_rate': 0.00017186311787072245, 'epoch': 0.4220532319391635}
+{'loss': 2.1891, 'grad_norm': 2.28125, 'learning_rate': 0.00017160963244613434, 'epoch': 0.42585551330798477}
+{'loss': 2.8857, 'grad_norm': 2.46875, 'learning_rate': 0.00017135614702154628, 'epoch': 0.4296577946768061}
+{'loss': 2.4049, 'grad_norm': 2.234375, 'learning_rate': 0.00017110266159695817, 'epoch': 0.43346007604562736}
+EXCLUDED 1 at update 115
+{'loss': 2.785, 'grad_norm': 2.390625, 'learning_rate': 0.0001708491761723701, 'epoch': 0.4372623574144487}
+EXCLUDED 3 at update 116
+{'loss': 2.7542, 'grad_norm': 2.578125, 'learning_rate': 0.000170595690747782, 'epoch': 0.44106463878326996}
+{'loss': 2.5245, 'grad_norm': 2.1875, 'learning_rate': 0.00017034220532319392, 'epoch': 0.4448669201520912}
+{'loss': 2.6315, 'grad_norm': 2.015625, 'learning_rate': 0.00017008871989860583, 'epoch': 0.44866920152091255}
+{'loss': 2.5522, 'grad_norm': 2.234375, 'learning_rate': 0.00016983523447401775, 'epoch': 0.4524714828897338}
+EXCLUDED 1 at update 120
+{'loss': 2.5218, 'grad_norm': 2.3125, 'learning_rate': 0.00016958174904942966, 'epoch': 0.45627376425855515}
+{'loss': 2.2591, 'grad_norm': 1.8984375, 'learning_rate': 0.00016932826362484158, 'epoch': 0.4600760456273764}
+EXCLUDED 3 at update 122
+{'loss': 2.5104, 'grad_norm': 2.359375, 'learning_rate': 0.0001690747782002535, 'epoch': 0.46387832699619774}
+{'loss': 2.646, 'grad_norm': 2.4375, 'learning_rate': 0.0001688212927756654, 'epoch': 0.467680608365019}
+EXCLUDED 1 at update 124
+{'loss': 2.4759, 'grad_norm': 2.671875, 'learning_rate': 0.00016856780735107732, 'epoch': 0.4714828897338403}
+EXCLUDED 3 at update 125
+{'loss': 2.6597, 'grad_norm': 3.125, 'learning_rate': 0.00016831432192648924, 'epoch': 0.4752851711026616}
+EXCLUDED 4 at update 126
+{'loss': 2.3007, 'grad_norm': 3.15625, 'learning_rate': 0.00016806083650190115, 'epoch': 0.4790874524714829}
+EXCLUDED 3 at update 127
+{'loss': 2.8979, 'grad_norm': 3.296875, 'learning_rate': 0.00016780735107731307, 'epoch': 0.4828897338403042}
+{'loss': 2.4889, 'grad_norm': 2.8125, 'learning_rate': 0.00016755386565272498, 'epoch': 0.4866920152091255}
+EXCLUDED 2 at update 129
+{'loss': 2.4252, 'grad_norm': 2.421875, 'learning_rate': 0.0001673003802281369, 'epoch': 0.49049429657794674}
+EXCLUDED 3 at update 130
+{'loss': 3.0638, 'grad_norm': 3.5, 'learning_rate': 0.00016704689480354882, 'epoch': 0.49429657794676807}
+EXCLUDED 1 at update 131
+{'loss': 2.7418, 'grad_norm': 2.578125, 'learning_rate': 0.0001667934093789607, 'epoch': 0.49809885931558934}
+EXCLUDED 1 at update 132
+{'loss': 2.7829, 'grad_norm': 2.421875, 'learning_rate': 0.00016653992395437265, 'epoch': 0.5019011406844106}
+EXCLUDED 1 at update 133
+{'loss': 2.4719, 'grad_norm': 2.265625, 'learning_rate': 0.00016628643852978453, 'epoch': 0.5057034220532319}
+EXCLUDED 1 at update 134
+{'loss': 2.7845, 'grad_norm': 2.328125, 'learning_rate': 0.00016603295310519648, 'epoch': 0.5095057034220533}
+{'loss': 2.7428, 'grad_norm': 2.203125, 'learning_rate': 0.00016577946768060836, 'epoch': 0.5133079847908745}
+{'loss': 2.3933, 'grad_norm': 1.8125, 'learning_rate': 0.0001655259822560203, 'epoch': 0.5171102661596958}
+EXCLUDED 2 at update 137
+{'loss': 2.6651, 'grad_norm': 2.34375, 'learning_rate': 0.0001652724968314322, 'epoch': 0.5209125475285171}
+EXCLUDED 1 at update 138
+{'loss': 2.6188, 'grad_norm': 1.9296875, 'learning_rate': 0.0001650190114068441, 'epoch': 0.5247148288973384}
+EXCLUDED 1 at update 139
+{'loss': 2.7111, 'grad_norm': 2.265625, 'learning_rate': 0.00016476552598225603, 'epoch': 0.5285171102661597}
+{'loss': 2.7573, 'grad_norm': 2.34375, 'learning_rate': 0.00016451204055766794, 'epoch': 0.532319391634981}
+EXCLUDED 2 at update 141
+{'loss': 2.4777, 'grad_norm': 2.265625, 'learning_rate': 0.00016425855513307986, 'epoch': 0.5361216730038023}
+{'loss': 2.3646, 'grad_norm': 2.34375, 'learning_rate': 0.00016400506970849177, 'epoch': 0.5399239543726235}
+EXCLUDED 1 at update 143
+{'loss': 2.2871, 'grad_norm': 2.078125, 'learning_rate': 0.0001637515842839037, 'epoch': 0.5437262357414449}
+{'loss': 2.4132, 'grad_norm': 2.1875, 'learning_rate': 0.0001634980988593156, 'epoch': 0.5475285171102662}
+{'loss': 2.5127, 'grad_norm': 2.171875, 'learning_rate': 0.0001632446134347275, 'epoch': 0.5513307984790875}
+EXCLUDED 1 at update 146
+{'loss': 2.3971, 'grad_norm': 2.171875, 'learning_rate': 0.00016299112801013943, 'epoch': 0.5551330798479087}
+EXCLUDED 1 at update 147
+{'loss': 2.9227, 'grad_norm': 3.078125, 'learning_rate': 0.00016273764258555132, 'epoch': 0.55893536121673}
+{'loss': 2.1149, 'grad_norm': 2.09375, 'learning_rate': 0.00016248415716096326, 'epoch': 0.5627376425855514}
+EXCLUDED 2 at update 149
+{'loss': 2.5119, 'grad_norm': 2.609375, 'learning_rate': 0.00016223067173637515, 'epoch': 0.5665399239543726}
+EXCLUDED 1 at update 150
+{'loss': 2.4123, 'grad_norm': 2.25, 'learning_rate': 0.0001619771863117871, 'epoch': 0.5703422053231939}
+{'loss': 2.8061, 'grad_norm': 2.59375, 'learning_rate': 0.00016172370088719898, 'epoch': 0.5741444866920152}
+EXCLUDED 2 at update 152
+{'loss': 2.4144, 'grad_norm': 2.46875, 'learning_rate': 0.00016147021546261093, 'epoch': 0.5779467680608364}
+{'loss': 2.4896, 'grad_norm': 2.421875, 'learning_rate': 0.00016121673003802281, 'epoch': 0.5817490494296578}
+{'loss': 2.7742, 'grad_norm': 2.59375, 'learning_rate': 0.00016096324461343473, 'epoch': 0.5855513307984791}
+{'loss': 2.6315, 'grad_norm': 2.453125, 'learning_rate': 0.00016070975918884664, 'epoch': 0.5893536121673004}
+EXCLUDED 1 at update 156
+{'loss': 2.3606, 'grad_norm': 2.46875, 'learning_rate': 0.00016045627376425856, 'epoch': 0.5931558935361216}
+EXCLUDED 1 at update 157
+{'loss': 2.237, 'grad_norm': 2.09375, 'learning_rate': 0.00016020278833967048, 'epoch': 0.596958174904943}
+EXCLUDED 1 at update 158
+{'loss': 2.3718, 'grad_norm': 2.375, 'learning_rate': 0.0001599493029150824, 'epoch': 0.6007604562737643}
+EXCLUDED 1 at update 159
+{'loss': 2.676, 'grad_norm': 2.40625, 'learning_rate': 0.0001596958174904943, 'epoch': 0.6045627376425855}
+{'loss': 2.2924, 'grad_norm': 2.25, 'learning_rate': 0.00015944233206590622, 'epoch': 0.6083650190114068}
+EXCLUDED 2 at update 161
+{'loss': 2.047, 'grad_norm': 2.203125, 'learning_rate': 0.00015918884664131814, 'epoch': 0.6121673003802282}
+{'loss': 2.3197, 'grad_norm': 2.140625, 'learning_rate': 0.00015893536121673005, 'epoch': 0.6159695817490495}
+EXCLUDED 1 at update 163
+{'loss': 2.3324, 'grad_norm': 2.203125, 'learning_rate': 0.00015868187579214197, 'epoch': 0.6197718631178707}
+EXCLUDED 2 at update 164
+{'loss': 2.5479, 'grad_norm': 2.734375, 'learning_rate': 0.00015842839036755388, 'epoch': 0.623574144486692}
+{'loss': 2.2976, 'grad_norm': 2.296875, 'learning_rate': 0.0001581749049429658, 'epoch': 0.6273764258555133}
+{'loss': 2.2878, 'grad_norm': 2.265625, 'learning_rate': 0.0001579214195183777, 'epoch': 0.6311787072243346}
+{'loss': 2.6348, 'grad_norm': 2.71875, 'learning_rate': 0.00015766793409378963, 'epoch': 0.6349809885931559}
+{'loss': 2.4489, 'grad_norm': 2.28125, 'learning_rate': 0.00015741444866920152, 'epoch': 0.6387832699619772}
+{'loss': 2.4313, 'grad_norm': 2.203125, 'learning_rate': 0.00015716096324461346, 'epoch': 0.6425855513307985}
+{'loss': 2.1338, 'grad_norm': 2.3125, 'learning_rate': 0.00015690747782002535, 'epoch': 0.6463878326996197}
+{'loss': 2.5828, 'grad_norm': 2.703125, 'learning_rate': 0.0001566539923954373, 'epoch': 0.6501901140684411}
+{'loss': 2.8186, 'grad_norm': 2.546875, 'learning_rate': 0.00015640050697084918, 'epoch': 0.6539923954372624}
+EXCLUDED 1 at update 173
+{'loss': 2.2131, 'grad_norm': 2.90625, 'learning_rate': 0.00015614702154626112, 'epoch': 0.6577946768060836}
+{'loss': 2.4376, 'grad_norm': 2.328125, 'learning_rate': 0.000155893536121673, 'epoch': 0.6615969581749049}
+EXCLUDED 1 at update 175
+{'loss': 2.4358, 'grad_norm': 2.421875, 'learning_rate': 0.00015564005069708492, 'epoch': 0.6653992395437263}
+EXCLUDED 3 at update 176
+{'loss': 2.557, 'grad_norm': 2.875, 'learning_rate': 0.00015538656527249684, 'epoch': 0.6692015209125475}
+EXCLUDED 1 at update 177
+{'loss': 2.2798, 'grad_norm': 2.515625, 'learning_rate': 0.00015513307984790876, 'epoch': 0.6730038022813688}
+{'loss': 2.5633, 'grad_norm': 2.5625, 'learning_rate': 0.00015487959442332067, 'epoch': 0.6768060836501901}
+{'loss': 2.6952, 'grad_norm': 2.703125, 'learning_rate': 0.00015462610899873259, 'epoch': 0.6806083650190115}
+EXCLUDED 1 at update 180
+{'loss': 2.1502, 'grad_norm': 2.296875, 'learning_rate': 0.0001543726235741445, 'epoch': 0.6844106463878327}
+EXCLUDED 2 at update 181
+{'loss': 2.3347, 'grad_norm': 2.5625, 'learning_rate': 0.00015411913814955642, 'epoch': 0.688212927756654}
+{'loss': 2.462, 'grad_norm': 2.28125, 'learning_rate': 0.0001538656527249683, 'epoch': 0.6920152091254753}
+EXCLUDED 2 at update 183
+{'loss': 2.8717, 'grad_norm': 2.625, 'learning_rate': 0.00015361216730038025, 'epoch': 0.6958174904942965}
+{'loss': 2.766, 'grad_norm': 2.390625, 'learning_rate': 0.00015335868187579214, 'epoch': 0.6996197718631179}
+EXCLUDED 1 at update 185
+{'loss': 2.305, 'grad_norm': 2.40625, 'learning_rate': 0.00015310519645120408, 'epoch': 0.7034220532319392}
+EXCLUDED 2 at update 186
+{'loss': 2.7965, 'grad_norm': 2.71875, 'learning_rate': 0.00015285171102661597, 'epoch': 0.7072243346007605}
+EXCLUDED 2 at update 187
+{'loss': 2.4819, 'grad_norm': 2.609375, 'learning_rate': 0.0001525982256020279, 'epoch': 0.7110266159695817}
+{'loss': 2.2353, 'grad_norm': 2.1875, 'learning_rate': 0.0001523447401774398, 'epoch': 0.714828897338403}
+{'loss': 2.2891, 'grad_norm': 2.171875, 'learning_rate': 0.0001520912547528517, 'epoch': 0.7186311787072244}
+EXCLUDED 2 at update 190
+{'loss': 2.6659, 'grad_norm': 2.421875, 'learning_rate': 0.00015183776932826363, 'epoch': 0.7224334600760456}
+EXCLUDED 2 at update 191
+{'loss': 2.4806, 'grad_norm': 2.625, 'learning_rate': 0.00015158428390367554, 'epoch': 0.7262357414448669}
+EXCLUDED 2 at update 192
+{'loss': 2.4468, 'grad_norm': 2.578125, 'learning_rate': 0.00015133079847908746, 'epoch': 0.7300380228136882}
+EXCLUDED 1 at update 193
+{'loss': 2.6438, 'grad_norm': 2.71875, 'learning_rate': 0.00015107731305449937, 'epoch': 0.7338403041825095}
+EXCLUDED 1 at update 194
+{'loss': 2.3724, 'grad_norm': 2.421875, 'learning_rate': 0.0001508238276299113, 'epoch': 0.7376425855513308}
+EXCLUDED 1 at update 195
+{'loss': 2.5424, 'grad_norm': 2.578125, 'learning_rate': 0.0001505703422053232, 'epoch': 0.7414448669201521}
+{'loss': 2.1256, 'grad_norm': 2.265625, 'learning_rate': 0.0001503168567807351, 'epoch': 0.7452471482889734}
+EXCLUDED 2 at update 197
+{'loss': 2.5141, 'grad_norm': 2.84375, 'learning_rate': 0.00015006337135614704, 'epoch': 0.7490494296577946}
+EXCLUDED 1 at update 198
+{'loss': 2.3238, 'grad_norm': 2.453125, 'learning_rate': 0.00014980988593155892, 'epoch': 0.752851711026616}
+{'loss': 2.2521, 'grad_norm': 2.25, 'learning_rate': 0.00014955640050697087, 'epoch': 0.7566539923954373}
+EXCLUDED 1 at update 200
+{'loss': 2.194, 'grad_norm': 2.5625, 'learning_rate': 0.00014930291508238275, 'epoch': 0.7604562737642585}
+EXCLUDED 1 at update 201
+{'loss': 2.302, 'grad_norm': 2.46875, 'learning_rate': 0.0001490494296577947, 'epoch': 0.7642585551330798}
+EXCLUDED 1 at update 202
+{'loss': 2.4513, 'grad_norm': 2.65625, 'learning_rate': 0.00014879594423320658, 'epoch': 0.7680608365019012}
+{'loss': 2.2371, 'grad_norm': 2.390625, 'learning_rate': 0.0001485424588086185, 'epoch': 0.7718631178707225}
+EXCLUDED 2 at update 204
+{'loss': 2.5525, 'grad_norm': 2.765625, 'learning_rate': 0.00014828897338403042, 'epoch': 0.7756653992395437}
+EXCLUDED 1 at update 205
+{'loss': 2.1132, 'grad_norm': 2.515625, 'learning_rate': 0.00014803548795944233, 'epoch': 0.779467680608365}
+EXCLUDED 2 at update 206
+{'loss': 2.8441, 'grad_norm': 3.0, 'learning_rate': 0.00014778200253485425, 'epoch': 0.7832699619771863}
+EXCLUDED 2 at update 207
+{'loss': 2.3405, 'grad_norm': 2.609375, 'learning_rate': 0.00014752851711026616, 'epoch': 0.7870722433460076}
+EXCLUDED 1 at update 208
+{'loss': 2.2985, 'grad_norm': 2.296875, 'learning_rate': 0.00014727503168567808, 'epoch': 0.7908745247148289}
+EXCLUDED 2 at update 209
+{'loss': 2.2475, 'grad_norm': 2.640625, 'learning_rate': 0.00014702154626109, 'epoch': 0.7946768060836502}
+{'loss': 2.3563, 'grad_norm': 2.5, 'learning_rate': 0.0001467680608365019, 'epoch': 0.7984790874524715}
+EXCLUDED 2 at update 211
+{'loss': 2.6891, 'grad_norm': 2.71875, 'learning_rate': 0.00014651457541191382, 'epoch': 0.8022813688212928}
+EXCLUDED 2 at update 212
+{'loss': 2.4991, 'grad_norm': 2.609375, 'learning_rate': 0.00014626108998732574, 'epoch': 0.8060836501901141}
+{'loss': 2.2027, 'grad_norm': 2.3125, 'learning_rate': 0.00014600760456273765, 'epoch': 0.8098859315589354}
+{'loss': 2.2404, 'grad_norm': 2.328125, 'learning_rate': 0.00014575411913814957, 'epoch': 0.8136882129277566}
+EXCLUDED 1 at update 215
+{'loss': 2.434, 'grad_norm': 2.796875, 'learning_rate': 0.00014550063371356148, 'epoch': 0.8174904942965779}
+{'loss': 2.547, 'grad_norm': 2.671875, 'learning_rate': 0.0001452471482889734, 'epoch': 0.8212927756653993}
+{'loss': 2.3024, 'grad_norm': 2.34375, 'learning_rate': 0.00014499366286438531, 'epoch': 0.8250950570342205}
+EXCLUDED 2 at update 218
+{'loss': 2.5668, 'grad_norm': 2.546875, 'learning_rate': 0.00014474017743979723, 'epoch': 0.8288973384030418}
+EXCLUDED 1 at update 219
+{'loss': 2.3833, 'grad_norm': 2.53125, 'learning_rate': 0.00014448669201520912, 'epoch': 0.8326996197718631}
+{'loss': 2.2268, 'grad_norm': 2.109375, 'learning_rate': 0.00014423320659062106, 'epoch': 0.8365019011406845}
+EXCLUDED 1 at update 221
+{'loss': 2.0233, 'grad_norm': 2.453125, 'learning_rate': 0.00014397972116603295, 'epoch': 0.8403041825095057}
+EXCLUDED 2 at update 222
+{'loss': 2.1804, 'grad_norm': 2.40625, 'learning_rate': 0.0001437262357414449, 'epoch': 0.844106463878327}
+EXCLUDED 2 at update 223
+{'loss': 2.1084, 'grad_norm': 2.296875, 'learning_rate': 0.00014347275031685678, 'epoch': 0.8479087452471483}
+EXCLUDED 2 at update 224
+{'loss': 2.0343, 'grad_norm': 2.28125, 'learning_rate': 0.00014321926489226872, 'epoch': 0.8517110266159695}
+{'loss': 2.2931, 'grad_norm': 2.34375, 'learning_rate': 0.0001429657794676806, 'epoch': 0.8555133079847909}
+EXCLUDED 1 at update 226
+{'loss': 2.3063, 'grad_norm': 3.078125, 'learning_rate': 0.00014271229404309253, 'epoch': 0.8593155893536122}
+EXCLUDED 1 at update 227
+{'loss': 2.4072, 'grad_norm': 2.609375, 'learning_rate': 0.00014245880861850444, 'epoch': 0.8631178707224335}
+{'loss': 2.5598, 'grad_norm': 2.859375, 'learning_rate': 0.00014220532319391636, 'epoch': 0.8669201520912547}
+{'loss': 2.2806, 'grad_norm': 2.5625, 'learning_rate': 0.00014195183776932827, 'epoch': 0.870722433460076}
+EXCLUDED 1 at update 230
+{'loss': 2.321, 'grad_norm': 2.8125, 'learning_rate': 0.0001416983523447402, 'epoch': 0.8745247148288974}
+EXCLUDED 1 at update 231
+{'loss': 2.7491, 'grad_norm': 2.953125, 'learning_rate': 0.0001414448669201521, 'epoch': 0.8783269961977186}
+EXCLUDED 1 at update 232
+{'loss': 2.5549, 'grad_norm': 2.90625, 'learning_rate': 0.00014119138149556402, 'epoch': 0.8821292775665399}
+EXCLUDED 1 at update 233
+{'loss': 2.3986, 'grad_norm': 2.671875, 'learning_rate': 0.0001409378960709759, 'epoch': 0.8859315589353612}
+EXCLUDED 1 at update 234
+{'loss': 2.3717, 'grad_norm': 2.3125, 'learning_rate': 0.00014068441064638785, 'epoch': 0.8897338403041825}
+{'loss': 2.6559, 'grad_norm': 2.5625, 'learning_rate': 0.00014043092522179974, 'epoch': 0.8935361216730038}
+{'loss': 2.687, 'grad_norm': 2.59375, 'learning_rate': 0.00014017743979721168, 'epoch': 0.8973384030418251}
+{'loss': 2.2063, 'grad_norm': 2.15625, 'learning_rate': 0.00013992395437262357, 'epoch': 0.9011406844106464}
+EXCLUDED 1 at update 238
+{'loss': 2.6295, 'grad_norm': 2.453125, 'learning_rate': 0.0001396704689480355, 'epoch': 0.9049429657794676}
+EXCLUDED 1 at update 239
+{'loss': 2.3227, 'grad_norm': 2.5625, 'learning_rate': 0.0001394169835234474, 'epoch': 0.908745247148289}
+EXCLUDED 1 at update 240
+{'loss': 2.4788, 'grad_norm': 2.65625, 'learning_rate': 0.00013916349809885931, 'epoch': 0.9125475285171103}
+EXCLUDED 1 at update 241
+{'loss': 2.3087, 'grad_norm': 2.609375, 'learning_rate': 0.00013891001267427123, 'epoch': 0.9163498098859315}
+EXCLUDED 2 at update 242
+{'loss': 2.2882, 'grad_norm': 2.953125, 'learning_rate': 0.00013865652724968314, 'epoch': 0.9201520912547528}
+{'loss': 2.1369, 'grad_norm': 2.609375, 'learning_rate': 0.00013840304182509506, 'epoch': 0.9239543726235742}
+EXCLUDED 2 at update 244
+{'loss': 2.5769, 'grad_norm': 3.3125, 'learning_rate': 0.00013814955640050698, 'epoch': 0.9277566539923955}
+EXCLUDED 2 at update 245
+{'loss': 2.0449, 'grad_norm': 2.875, 'learning_rate': 0.0001378960709759189, 'epoch': 0.9315589353612167}
+{'loss': 2.2356, 'grad_norm': 2.9375, 'learning_rate': 0.0001376425855513308, 'epoch': 0.935361216730038}
+{'loss': 2.1886, 'grad_norm': 2.6875, 'learning_rate': 0.00013738910012674272, 'epoch': 0.9391634980988594}
+EXCLUDED 2 at update 248
+{'loss': 2.4486, 'grad_norm': 3.140625, 'learning_rate': 0.00013713561470215464, 'epoch': 0.9429657794676806}
+EXCLUDED 1 at update 249
+{'loss': 2.0958, 'grad_norm': 2.5625, 'learning_rate': 0.00013688212927756655, 'epoch': 0.9467680608365019}
+EXCLUDED 3 at update 250
+{'loss': 1.9627, 'grad_norm': 2.765625, 'learning_rate': 0.00013662864385297847, 'epoch': 0.9505703422053232}
+EXCLUDED 1 at update 251
+{'loss': 2.3841, 'grad_norm': 2.9375, 'learning_rate': 0.00013637515842839038, 'epoch': 0.9543726235741445}
+EXCLUDED 3 at update 252
+{'loss': 2.5719, 'grad_norm': 3.234375, 'learning_rate': 0.0001361216730038023, 'epoch': 0.9581749049429658}
+{'loss': 2.6693, 'grad_norm': 3.296875, 'learning_rate': 0.0001358681875792142, 'epoch': 0.9619771863117871}
+EXCLUDED 1 at update 254
+{'loss': 2.1249, 'grad_norm': 2.4375, 'learning_rate': 0.0001356147021546261, 'epoch': 0.9657794676806084}
+{'loss': 2.4882, 'grad_norm': 2.421875, 'learning_rate': 0.00013536121673003804, 'epoch': 0.9695817490494296}
+{'loss': 2.2171, 'grad_norm': 2.328125, 'learning_rate': 0.00013510773130544993, 'epoch': 0.973384030418251}
+{'loss': 2.6277, 'grad_norm': 2.703125, 'learning_rate': 0.00013485424588086187, 'epoch': 0.9771863117870723}
+EXCLUDED 1 at update 258
+{'loss': 2.2142, 'grad_norm': 2.421875, 'learning_rate': 0.00013460076045627376, 'epoch': 0.9809885931558935}
+{'loss': 2.0307, 'grad_norm': 2.25, 'learning_rate': 0.0001343472750316857, 'epoch': 0.9847908745247148}
+EXCLUDED 3 at update 260
+{'loss': 2.0215, 'grad_norm': 2.53125, 'learning_rate': 0.0001340937896070976, 'epoch': 0.9885931558935361}
+{'loss': 1.9956, 'grad_norm': 2.4375, 'learning_rate': 0.0001338403041825095, 'epoch': 0.9923954372623575}
+{'loss': 2.4406, 'grad_norm': 2.578125, 'learning_rate': 0.00013358681875792142, 'epoch': 0.9961977186311787}
+EXCLUDED 1 at update 263
+{'loss': 2.0318, 'grad_norm': 3.703125, 'learning_rate': 0.00013333333333333334, 'epoch': 1.0}
+{'eval_train_loss': 2.0747172832489014, 'eval_train_runtime': 150.8042, 'eval_train_samples_per_second': 27.851, 'eval_train_steps_per_second': 3.481, 'epoch': 1.0}
+{'eval_val_loss': 3.3055291175842285, 'eval_val_runtime': 24.2648, 'eval_val_samples_per_second': 27.117, 'eval_val_steps_per_second': 3.421, 'epoch': 1.0}
+{'eval_test_loss': 3.4428913593292236, 'eval_test_runtime': 14.2404, 'eval_test_samples_per_second': 26.755, 'eval_test_steps_per_second': 3.371, 'epoch': 1.0}
+/home/a-shangin/vla/OpenVla/.venv/lib/python3.10/site-packages/peft/utils/save_and_load.py:180: UserWarning: Setting `save_embedding_layers` to `True` as embedding layers found in `target_modules`.
+  warnings.warn("Setting `save_embedding_layers` to `True` as embedding layers found in `target_modules`.")
+{'loss': 2.0693, 'grad_norm': 2.4375, 'learning_rate': 0.00013307984790874526, 'epoch': 1.0038022813688212}
+{'loss': 2.0628, 'grad_norm': 2.375, 'learning_rate': 0.00013282636248415717, 'epoch': 1.0076045627376427}
+{'loss': 1.9265, 'grad_norm': 2.53125, 'learning_rate': 0.00013257287705956909, 'epoch': 1.0114068441064639}
+EXCLUDED 1 at update 267
+{'loss': 1.866, 'grad_norm': 2.78125, 'learning_rate': 0.000132319391634981, 'epoch': 1.015209125475285}
+{'loss': 1.6356, 'grad_norm': 2.640625, 'learning_rate': 0.0001320659062103929, 'epoch': 1.0190114068441065}
+{'loss': 1.9015, 'grad_norm': 2.75, 'learning_rate': 0.00013181242078580483, 'epoch': 1.0228136882129277}
+EXCLUDED 2 at update 270
+{'loss': 2.0693, 'grad_norm': 3.0, 'learning_rate': 0.00013155893536121672, 'epoch': 1.026615969581749}
+EXCLUDED 1 at update 271
+{'loss': 1.9654, 'grad_norm': 2.890625, 'learning_rate': 0.00013130544993662866, 'epoch': 1.0304182509505704}
+{'loss': 1.8973, 'grad_norm': 3.359375, 'learning_rate': 0.00013105196451204055, 'epoch': 1.0342205323193916}
+{'loss': 2.0046, 'grad_norm': 2.890625, 'learning_rate': 0.0001307984790874525, 'epoch': 1.038022813688213}
+EXCLUDED 1 at update 274
+{'loss': 1.7574, 'grad_norm': 3.09375, 'learning_rate': 0.00013054499366286438, 'epoch': 1.0418250950570342}
+EXCLUDED 1 at update 275
+{'loss': 1.7967, 'grad_norm': 2.859375, 'learning_rate': 0.00013029150823827632, 'epoch': 1.0456273764258555}
+EXCLUDED 1 at update 276
+{'loss': 1.9491, 'grad_norm': 3.34375, 'learning_rate': 0.0001300380228136882, 'epoch': 1.049429657794677}
+{'loss': 2.0138, 'grad_norm': 3.484375, 'learning_rate': 0.00012978453738910013, 'epoch': 1.053231939163498}
+{'loss': 1.9013, 'grad_norm': 2.921875, 'learning_rate': 0.00012953105196451204, 'epoch': 1.0570342205323193}
+EXCLUDED 1 at update 279
+{'loss': 1.8382, 'grad_norm': 3.03125, 'learning_rate': 0.00012927756653992396, 'epoch': 1.0608365019011408}
+EXCLUDED 3 at update 280
+{'loss': 2.0759, 'grad_norm': 3.71875, 'learning_rate': 0.00012902408111533587, 'epoch': 1.064638783269962}
+EXCLUDED 2 at update 281
+{'loss': 1.8683, 'grad_norm': 3.28125, 'learning_rate': 0.0001287705956907478, 'epoch': 1.0684410646387832}
+EXCLUDED 2 at update 282
+{'loss': 2.0819, 'grad_norm': 3.828125, 'learning_rate': 0.0001285171102661597, 'epoch': 1.0722433460076046}
+{'loss': 1.728, 'grad_norm': 2.90625, 'learning_rate': 0.00012826362484157162, 'epoch': 1.0760456273764258}
+EXCLUDED 1 at update 284
+{'loss': 1.8218, 'grad_norm': 3.65625, 'learning_rate': 0.0001280101394169835, 'epoch': 1.079847908745247}
+EXCLUDED 1 at update 285
+{'loss': 1.82, 'grad_norm': 3.171875, 'learning_rate': 0.00012775665399239545, 'epoch': 1.0836501901140685}
+{'loss': 1.7557, 'grad_norm': 3.328125, 'learning_rate': 0.00012750316856780734, 'epoch': 1.0874524714828897}
+{'loss': 2.0891, 'grad_norm': 3.609375, 'learning_rate': 0.00012724968314321928, 'epoch': 1.091254752851711}
+EXCLUDED 1 at update 288
+{'loss': 1.9167, 'grad_norm': 3.59375, 'learning_rate': 0.00012699619771863117, 'epoch': 1.0950570342205324}
+EXCLUDED 1 at update 289
+{'loss': 1.5914, 'grad_norm': 2.984375, 'learning_rate': 0.0001267427122940431, 'epoch': 1.0988593155893536}
+EXCLUDED 2 at update 290
+{'loss': 1.6622, 'grad_norm': 3.53125, 'learning_rate': 0.000126489226869455, 'epoch': 1.102661596958175}
+EXCLUDED 1 at update 291
+{'loss': 1.7844, 'grad_norm': 3.203125, 'learning_rate': 0.00012623574144486692, 'epoch': 1.1064638783269962}
+{'loss': 1.9847, 'grad_norm': 3.359375, 'learning_rate': 0.00012598225602027883, 'epoch': 1.1102661596958174}
+EXCLUDED 1 at update 293
+{'loss': 1.9253, 'grad_norm': 3.578125, 'learning_rate': 0.00012572877059569075, 'epoch': 1.1140684410646389}
+{'loss': 1.7286, 'grad_norm': 3.3125, 'learning_rate': 0.00012547528517110266, 'epoch': 1.11787072243346}
+{'loss': 1.8801, 'grad_norm': 2.984375, 'learning_rate': 0.00012522179974651458, 'epoch': 1.1216730038022813}
+EXCLUDED 1 at update 296
+{'loss': 1.9943, 'grad_norm': 3.515625, 'learning_rate': 0.0001249683143219265, 'epoch': 1.1254752851711027}
+{'loss': 2.0206, 'grad_norm': 3.734375, 'learning_rate': 0.0001247148288973384, 'epoch': 1.129277566539924}
+EXCLUDED 1 at update 298
+{'loss': 1.585, 'grad_norm': 2.84375, 'learning_rate': 0.00012446134347275032, 'epoch': 1.1330798479087452}
+{'loss': 1.7208, 'grad_norm': 3.140625, 'learning_rate': 0.00012420785804816224, 'epoch': 1.1368821292775666}
+EXCLUDED 1 at update 300
+{'loss': 1.776, 'grad_norm': 3.140625, 'learning_rate': 0.00012395437262357415, 'epoch': 1.1406844106463878}
+EXCLUDED 2 at update 301
+{'loss': 2.0962, 'grad_norm': 3.578125, 'learning_rate': 0.00012370088719898607, 'epoch': 1.144486692015209}
+{'loss': 2.1211, 'grad_norm': 3.078125, 'learning_rate': 0.00012344740177439798, 'epoch': 1.1482889733840305}
+EXCLUDED 1 at update 303
+{'loss': 1.6236, 'grad_norm': 3.09375, 'learning_rate': 0.0001231939163498099, 'epoch': 1.1520912547528517}
+EXCLUDED 1 at update 304
+{'loss': 1.9513, 'grad_norm': 3.625, 'learning_rate': 0.00012294043092522181, 'epoch': 1.1558935361216731}
+{'loss': 1.8896, 'grad_norm': 3.453125, 'learning_rate': 0.0001226869455006337, 'epoch': 1.1596958174904943}
+EXCLUDED 1 at update 306
+{'loss': 2.018, 'grad_norm': 3.578125, 'learning_rate': 0.00012243346007604565, 'epoch': 1.1634980988593155}
+EXCLUDED 1 at update 307
+{'loss': 1.9136, 'grad_norm': 3.515625, 'learning_rate': 0.00012217997465145753, 'epoch': 1.167300380228137}
+EXCLUDED 1 at update 308
+{'loss': 1.6456, 'grad_norm': 3.03125, 'learning_rate': 0.00012192648922686946, 'epoch': 1.1711026615969582}
+{'loss': 1.7702, 'grad_norm': 2.90625, 'learning_rate': 0.00012167300380228136, 'epoch': 1.1749049429657794}
+EXCLUDED 1 at update 310
+{'loss': 1.6419, 'grad_norm': 3.203125, 'learning_rate': 0.0001214195183776933, 'epoch': 1.1787072243346008}
+EXCLUDED 1 at update 311
+{'loss': 1.762, 'grad_norm': 3.09375, 'learning_rate': 0.0001211660329531052, 'epoch': 1.182509505703422}
+EXCLUDED 1 at update 312
+{'loss': 2.1179, 'grad_norm': 3.65625, 'learning_rate': 0.00012091254752851711, 'epoch': 1.1863117870722433}
+EXCLUDED 1 at update 313
+{'loss': 1.6052, 'grad_norm': 3.03125, 'learning_rate': 0.00012065906210392903, 'epoch': 1.1901140684410647}
+EXCLUDED 1 at update 314
+{'loss': 1.6795, 'grad_norm': 3.03125, 'learning_rate': 0.00012040557667934094, 'epoch': 1.193916349809886}
+{'loss': 1.6629, 'grad_norm': 3.203125, 'learning_rate': 0.00012015209125475286, 'epoch': 1.1977186311787071}
+EXCLUDED 2 at update 316
+{'loss': 1.6862, 'grad_norm': 3.484375, 'learning_rate': 0.00011989860583016477, 'epoch': 1.2015209125475286}
+{'loss': 1.9458, 'grad_norm': 3.21875, 'learning_rate': 0.00011964512040557669, 'epoch': 1.2053231939163498}
+{'loss': 1.8126, 'grad_norm': 3.203125, 'learning_rate': 0.0001193916349809886, 'epoch': 1.209125475285171}
+{'loss': 1.8615, 'grad_norm': 3.390625, 'learning_rate': 0.0001191381495564005, 'epoch': 1.2129277566539924}
+EXCLUDED 1 at update 320
+{'loss': 2.2614, 'grad_norm': 3.71875, 'learning_rate': 0.00011888466413181243, 'epoch': 1.2167300380228137}
+{'loss': 1.7337, 'grad_norm': 3.4375, 'learning_rate': 0.00011863117870722434, 'epoch': 1.2205323193916349}
+EXCLUDED 1 at update 322
+{'loss': 1.6143, 'grad_norm': 3.15625, 'learning_rate': 0.00011837769328263626, 'epoch': 1.2243346007604563}
+EXCLUDED 2 at update 323
+{'loss': 1.6989, 'grad_norm': 3.359375, 'learning_rate': 0.00011812420785804817, 'epoch': 1.2281368821292775}
+EXCLUDED 1 at update 324
+{'loss': 1.8722, 'grad_norm': 3.15625, 'learning_rate': 0.0001178707224334601, 'epoch': 1.231939163498099}
+EXCLUDED 1 at update 325
+{'loss': 1.9661, 'grad_norm': 3.03125, 'learning_rate': 0.000117617237008872, 'epoch': 1.2357414448669202}
+{'loss': 1.7943, 'grad_norm': 3.140625, 'learning_rate': 0.0001173637515842839, 'epoch': 1.2395437262357414}
+EXCLUDED 3 at update 327
+{'loss': 1.7122, 'grad_norm': 3.796875, 'learning_rate': 0.00011711026615969583, 'epoch': 1.2433460076045628}
+{'loss': 1.7826, 'grad_norm': 3.0625, 'learning_rate': 0.00011685678073510773, 'epoch': 1.247148288973384}
+EXCLUDED 2 at update 329
+{'loss': 1.7289, 'grad_norm': 3.453125, 'learning_rate': 0.00011660329531051966, 'epoch': 1.2509505703422052}
+{'loss': 1.5827, 'grad_norm': 3.140625, 'learning_rate': 0.00011634980988593156, 'epoch': 1.2547528517110267}
+{'loss': 1.8382, 'grad_norm': 3.046875, 'learning_rate': 0.00011609632446134349, 'epoch': 1.258555133079848}
+EXCLUDED 1 at update 332
+{'loss': 1.8479, 'grad_norm': 3.484375, 'learning_rate': 0.00011584283903675539, 'epoch': 1.2623574144486693}
+{'loss': 1.666, 'grad_norm': 2.953125, 'learning_rate': 0.00011558935361216729, 'epoch': 1.2661596958174905}
+{'loss': 1.8087, 'grad_norm': 3.078125, 'learning_rate': 0.00011533586818757922, 'epoch': 1.2699619771863118}
+EXCLUDED 2 at update 335
+{'loss': 2.0764, 'grad_norm': 3.71875, 'learning_rate': 0.00011508238276299112, 'epoch': 1.2737642585551332}
+{'loss': 1.6356, 'grad_norm': 3.296875, 'learning_rate': 0.00011482889733840305, 'epoch': 1.2775665399239544}
+{'loss': 2.1313, 'grad_norm': 3.71875, 'learning_rate': 0.00011457541191381495, 'epoch': 1.2813688212927756}
+EXCLUDED 3 at update 338
+{'loss': 2.0997, 'grad_norm': 4.125, 'learning_rate': 0.00011432192648922688, 'epoch': 1.285171102661597}
+EXCLUDED 2 at update 339
+{'loss': 1.7325, 'grad_norm': 3.40625, 'learning_rate': 0.00011406844106463878, 'epoch': 1.2889733840304183}
+{'loss': 1.7411, 'grad_norm': 3.015625, 'learning_rate': 0.00011381495564005071, 'epoch': 1.2927756653992395}
+{'loss': 1.932, 'grad_norm': 3.515625, 'learning_rate': 0.00011356147021546261, 'epoch': 1.296577946768061}
+{'loss': 1.8086, 'grad_norm': 3.203125, 'learning_rate': 0.00011330798479087452, 'epoch': 1.3003802281368821}
+{'loss': 1.8445, 'grad_norm': 3.0, 'learning_rate': 0.00011305449936628645, 'epoch': 1.3041825095057034}
+{'loss': 1.5457, 'grad_norm': 2.828125, 'learning_rate': 0.00011280101394169835, 'epoch': 1.3079847908745248}
+{'loss': 1.5644, 'grad_norm': 2.90625, 'learning_rate': 0.00011254752851711028, 'epoch': 1.311787072243346}
+{'loss': 1.6471, 'grad_norm': 3.1875, 'learning_rate': 0.00011229404309252218, 'epoch': 1.3155893536121672}
+EXCLUDED 2 at update 347
+{'loss': 1.8969, 'grad_norm': 3.75, 'learning_rate': 0.00011204055766793411, 'epoch': 1.3193916349809887}
+EXCLUDED 4 at update 348
+{'loss': 2.0883, 'grad_norm': 4.375, 'learning_rate': 0.00011178707224334601, 'epoch': 1.3231939163498099}
+EXCLUDED 1 at update 349
+{'loss': 2.2189, 'grad_norm': 4.28125, 'learning_rate': 0.00011153358681875792, 'epoch': 1.326996197718631}
+EXCLUDED 1 at update 350
+{'loss': 1.5451, 'grad_norm': 3.03125, 'learning_rate': 0.00011128010139416984, 'epoch': 1.3307984790874525}
+{'loss': 2.0362, 'grad_norm': 3.59375, 'learning_rate': 0.00011102661596958175, 'epoch': 1.3346007604562737}
+EXCLUDED 2 at update 352
+{'loss': 1.8348, 'grad_norm': 3.359375, 'learning_rate': 0.00011077313054499367, 'epoch': 1.338403041825095}
+{'loss': 1.7887, 'grad_norm': 3.640625, 'learning_rate': 0.00011051964512040559, 'epoch': 1.3422053231939164}
+EXCLUDED 1 at update 354
+{'loss': 1.6282, 'grad_norm': 2.921875, 'learning_rate': 0.0001102661596958175, 'epoch': 1.3460076045627376}
+EXCLUDED 1 at update 355
+{'loss': 1.7669, 'grad_norm': 3.9375, 'learning_rate': 0.00011001267427122942, 'epoch': 1.3498098859315588}
+{'loss': 1.7433, 'grad_norm': 3.21875, 'learning_rate': 0.00010975918884664132, 'epoch': 1.3536121673003803}
+{'loss': 1.6253, 'grad_norm': 2.84375, 'learning_rate': 0.00010950570342205325, 'epoch': 1.3574144486692015}
+EXCLUDED 1 at update 358
+{'loss': 1.8696, 'grad_norm': 3.453125, 'learning_rate': 0.00010925221799746515, 'epoch': 1.3612167300380227}
+{'loss': 2.2298, 'grad_norm': 4.25, 'learning_rate': 0.00010899873257287708, 'epoch': 1.3650190114068441}
+{'loss': 1.7757, 'grad_norm': 3.390625, 'learning_rate': 0.00010874524714828898, 'epoch': 1.3688212927756653}
+EXCLUDED 2 at update 361
+{'loss': 1.7616, 'grad_norm': 3.296875, 'learning_rate': 0.00010849176172370091, 'epoch': 1.3726235741444868}
+EXCLUDED 1 at update 362
+{'loss': 1.7343, 'grad_norm': 3.4375, 'learning_rate': 0.00010823827629911281, 'epoch': 1.376425855513308}
+{'loss': 2.1671, 'grad_norm': 3.78125, 'learning_rate': 0.00010798479087452471, 'epoch': 1.3802281368821292}
+{'loss': 1.7795, 'grad_norm': 3.921875, 'learning_rate': 0.00010773130544993664, 'epoch': 1.3840304182509506}
+EXCLUDED 3 at update 365
+{'loss': 1.7452, 'grad_norm': 3.515625, 'learning_rate': 0.00010747782002534854, 'epoch': 1.3878326996197718}
+EXCLUDED 1 at update 366
+{'loss': 1.8192, 'grad_norm': 3.328125, 'learning_rate': 0.00010722433460076047, 'epoch': 1.3916349809885933}
+EXCLUDED 1 at update 367
+{'loss': 1.763, 'grad_norm': 3.171875, 'learning_rate': 0.00010697084917617237, 'epoch': 1.3954372623574145}
+{'loss': 1.482, 'grad_norm': 3.03125, 'learning_rate': 0.0001067173637515843, 'epoch': 1.3992395437262357}
+EXCLUDED 2 at update 369
+{'loss': 2.0373, 'grad_norm': 3.9375, 'learning_rate': 0.0001064638783269962, 'epoch': 1.4030418250950571}
+{'loss': 1.8711, 'grad_norm': 3.59375, 'learning_rate': 0.0001062103929024081, 'epoch': 1.4068441064638784}
+{'loss': 2.033, 'grad_norm': 3.84375, 'learning_rate': 0.00010595690747782003, 'epoch': 1.4106463878326996}
+EXCLUDED 2 at update 372
+{'loss': 1.7679, 'grad_norm': 3.765625, 'learning_rate': 0.00010570342205323194, 'epoch': 1.414448669201521}
+EXCLUDED 2 at update 373
+{'loss': 1.8054, 'grad_norm': 4.09375, 'learning_rate': 0.00010544993662864387, 'epoch': 1.4182509505703422}
+{'loss': 1.5711, 'grad_norm': 3.109375, 'learning_rate': 0.00010519645120405577, 'epoch': 1.4220532319391634}
+{'loss': 1.7949, 'grad_norm': 3.34375, 'learning_rate': 0.0001049429657794677, 'epoch': 1.4258555133079849}
+EXCLUDED 1 at update 376
+{'loss': 1.7687, 'grad_norm': 3.484375, 'learning_rate': 0.0001046894803548796, 'epoch': 1.429657794676806}
+EXCLUDED 2 at update 377
+{'loss': 1.7242, 'grad_norm': 3.84375, 'learning_rate': 0.0001044359949302915, 'epoch': 1.4334600760456273}
+{'loss': 1.8176, 'grad_norm': 3.5, 'learning_rate': 0.00010418250950570343, 'epoch': 1.4372623574144487}
+EXCLUDED 1 at update 379
+{'loss': 1.7737, 'grad_norm': 3.953125, 'learning_rate': 0.00010392902408111533, 'epoch': 1.44106463878327}
+EXCLUDED 1 at update 380
+{'loss': 2.1706, 'grad_norm': 3.765625, 'learning_rate': 0.00010367553865652726, 'epoch': 1.4448669201520912}
+EXCLUDED 1 at update 381
+{'loss': 2.1061, 'grad_norm': 3.90625, 'learning_rate': 0.00010342205323193916, 'epoch': 1.4486692015209126}
+EXCLUDED 3 at update 382
+{'loss': 1.7326, 'grad_norm': 3.703125, 'learning_rate': 0.00010316856780735109, 'epoch': 1.4524714828897338}
+EXCLUDED 2 at update 383
+{'loss': 1.402, 'grad_norm': 3.0, 'learning_rate': 0.00010291508238276299, 'epoch': 1.456273764258555}
+{'loss': 1.9766, 'grad_norm': 3.578125, 'learning_rate': 0.0001026615969581749, 'epoch': 1.4600760456273765}
+{'loss': 2.1982, 'grad_norm': 3.46875, 'learning_rate': 0.00010240811153358682, 'epoch': 1.4638783269961977}
+EXCLUDED 1 at update 386
+{'loss': 2.0312, 'grad_norm': 3.546875, 'learning_rate': 0.00010215462610899872, 'epoch': 1.467680608365019}
+{'loss': 1.693, 'grad_norm': 2.984375, 'learning_rate': 0.00010190114068441065, 'epoch': 1.4714828897338403}
+{'loss': 1.6104, 'grad_norm': 3.296875, 'learning_rate': 0.00010164765525982256, 'epoch': 1.4752851711026616}
+EXCLUDED 1 at update 389
+{'loss': 1.8548, 'grad_norm': 3.21875, 'learning_rate': 0.00010139416983523448, 'epoch': 1.4790874524714828}
+{'loss': 1.8336, 'grad_norm': 3.296875, 'learning_rate': 0.00010114068441064639, 'epoch': 1.4828897338403042}
+EXCLUDED 1 at update 391
+{'loss': 1.9368, 'grad_norm': 3.609375, 'learning_rate': 0.0001008871989860583, 'epoch': 1.4866920152091254}
+EXCLUDED 1 at update 392
+{'loss': 1.6813, 'grad_norm': 3.40625, 'learning_rate': 0.00010063371356147022, 'epoch': 1.4904942965779466}
+{'loss': 1.7103, 'grad_norm': 3.3125, 'learning_rate': 0.00010038022813688213, 'epoch': 1.494296577946768}
+EXCLUDED 1 at update 394
+{'loss': 1.7082, 'grad_norm': 3.296875, 'learning_rate': 0.00010012674271229405, 'epoch': 1.4980988593155893}
+EXCLUDED 1 at update 395
+{'loss': 1.8645, 'grad_norm': 4.125, 'learning_rate': 9.987325728770596e-05, 'epoch': 1.5019011406844105}
+EXCLUDED 2 at update 396
+{'loss': 1.4068, 'grad_norm': 3.203125, 'learning_rate': 9.961977186311788e-05, 'epoch': 1.505703422053232}
+EXCLUDED 1 at update 397
+{'loss': 1.798, 'grad_norm': 3.71875, 'learning_rate': 9.936628643852979e-05, 'epoch': 1.5095057034220534}
+{'loss': 1.574, 'grad_norm': 3.1875, 'learning_rate': 9.911280101394171e-05, 'epoch': 1.5133079847908744}
+{'loss': 1.7662, 'grad_norm': 3.484375, 'learning_rate': 9.885931558935362e-05, 'epoch': 1.5171102661596958}
+EXCLUDED 2 at update 400
+{'loss': 2.075, 'grad_norm': 4.03125, 'learning_rate': 9.860583016476554e-05, 'epoch': 1.5209125475285172}
+EXCLUDED 1 at update 401
+{'loss': 2.1231, 'grad_norm': 4.71875, 'learning_rate': 9.835234474017745e-05, 'epoch': 1.5247148288973384}
+EXCLUDED 1 at update 402
+{'loss': 1.6077, 'grad_norm': 3.21875, 'learning_rate': 9.809885931558936e-05, 'epoch': 1.5285171102661597}
+EXCLUDED 1 at update 403
+{'loss': 1.9013, 'grad_norm': 3.625, 'learning_rate': 9.784537389100127e-05, 'epoch': 1.532319391634981}
+EXCLUDED 2 at update 404
+{'loss': 1.7533, 'grad_norm': 3.5625, 'learning_rate': 9.759188846641319e-05, 'epoch': 1.5361216730038023}
+EXCLUDED 1 at update 405
+{'loss': 2.0542, 'grad_norm': 3.609375, 'learning_rate': 9.73384030418251e-05, 'epoch': 1.5399239543726235}
+{'loss': 1.9514, 'grad_norm': 3.84375, 'learning_rate': 9.708491761723702e-05, 'epoch': 1.543726235741445}
+EXCLUDED 1 at update 407
+{'loss': 1.7724, 'grad_norm': 3.390625, 'learning_rate': 9.683143219264893e-05, 'epoch': 1.5475285171102662}
+{'loss': 1.6917, 'grad_norm': 2.9375, 'learning_rate': 9.657794676806085e-05, 'epoch': 1.5513307984790874}
+EXCLUDED 1 at update 409
+{'loss': 1.6607, 'grad_norm': 3.171875, 'learning_rate': 9.632446134347275e-05, 'epoch': 1.5551330798479088}
+{'loss': 2.008, 'grad_norm': 3.484375, 'learning_rate': 9.607097591888467e-05, 'epoch': 1.55893536121673}
+EXCLUDED 1 at update 411
+{'loss': 2.0162, 'grad_norm': 3.203125, 'learning_rate': 9.581749049429658e-05, 'epoch': 1.5627376425855513}
+{'loss': 1.8221, 'grad_norm': 3.0, 'learning_rate': 9.55640050697085e-05, 'epoch': 1.5665399239543727}
+EXCLUDED 1 at update 413
+{'loss': 1.9607, 'grad_norm': 3.328125, 'learning_rate': 9.531051964512041e-05, 'epoch': 1.570342205323194}
+EXCLUDED 1 at update 414
+{'loss': 1.6757, 'grad_norm': 3.125, 'learning_rate': 9.505703422053233e-05, 'epoch': 1.5741444866920151}
+EXCLUDED 1 at update 415
+{'loss': 1.9334, 'grad_norm': 3.640625, 'learning_rate': 9.480354879594424e-05, 'epoch': 1.5779467680608366}
+{'loss': 1.9123, 'grad_norm': 3.3125, 'learning_rate': 9.455006337135616e-05, 'epoch': 1.5817490494296578}
+EXCLUDED 1 at update 417
+{'loss': 1.8178, 'grad_norm': 3.21875, 'learning_rate': 9.429657794676806e-05, 'epoch': 1.585551330798479}
+EXCLUDED 1 at update 418
+{'loss': 1.6904, 'grad_norm': 2.96875, 'learning_rate': 9.404309252217997e-05, 'epoch': 1.5893536121673004}
+EXCLUDED 1 at update 419
+{'loss': 1.762, 'grad_norm': 3.53125, 'learning_rate': 9.378960709759189e-05, 'epoch': 1.5931558935361216}
+EXCLUDED 1 at update 420
+{'loss': 1.6093, 'grad_norm': 2.90625, 'learning_rate': 9.35361216730038e-05, 'epoch': 1.5969581749049429}
+{'loss': 1.793, 'grad_norm': 3.609375, 'learning_rate': 9.328263624841572e-05, 'epoch': 1.6007604562737643}
+EXCLUDED 1 at update 422
+{'loss': 1.7233, 'grad_norm': 3.359375, 'learning_rate': 9.302915082382764e-05, 'epoch': 1.6045627376425855}
+{'loss': 1.6809, 'grad_norm': 3.5625, 'learning_rate': 9.277566539923955e-05, 'epoch': 1.6083650190114067}
+{'loss': 1.8204, 'grad_norm': 3.515625, 'learning_rate': 9.252217997465145e-05, 'epoch': 1.6121673003802282}
+{'loss': 1.6146, 'grad_norm': 3.796875, 'learning_rate': 9.226869455006337e-05, 'epoch': 1.6159695817490496}
+EXCLUDED 2 at update 426
+{'loss': 1.8624, 'grad_norm': 3.953125, 'learning_rate': 9.201520912547528e-05, 'epoch': 1.6197718631178706}
+EXCLUDED 1 at update 427
+{'loss': 2.1174, 'grad_norm': 3.953125, 'learning_rate': 9.17617237008872e-05, 'epoch': 1.623574144486692}
+{'loss': 1.5653, 'grad_norm': 2.953125, 'learning_rate': 9.150823827629911e-05, 'epoch': 1.6273764258555135}
+{'loss': 1.7693, 'grad_norm': 3.515625, 'learning_rate': 9.125475285171103e-05, 'epoch': 1.6311787072243344}
+{'loss': 1.7855, 'grad_norm': 3.59375, 'learning_rate': 9.100126742712295e-05, 'epoch': 1.6349809885931559}
+EXCLUDED 1 at update 431
+{'loss': 1.7648, 'grad_norm': 3.53125, 'learning_rate': 9.074778200253485e-05, 'epoch': 1.6387832699619773}
+{'loss': 1.6172, 'grad_norm': 2.9375, 'learning_rate': 9.049429657794676e-05, 'epoch': 1.6425855513307985}
+EXCLUDED 1 at update 433
+{'loss': 1.9658, 'grad_norm': 3.6875, 'learning_rate': 9.024081115335868e-05, 'epoch': 1.6463878326996197}
+EXCLUDED 1 at update 434
+{'loss': 2.1084, 'grad_norm': 4.28125, 'learning_rate': 8.99873257287706e-05, 'epoch': 1.6501901140684412}
+EXCLUDED 2 at update 435
+{'loss': 1.5105, 'grad_norm': 3.59375, 'learning_rate': 8.973384030418251e-05, 'epoch': 1.6539923954372624}
+EXCLUDED 1 at update 436
+{'loss': 1.9513, 'grad_norm': 4.0625, 'learning_rate': 8.948035487959442e-05, 'epoch': 1.6577946768060836}
+EXCLUDED 1 at update 437
+{'loss': 1.7064, 'grad_norm': 3.6875, 'learning_rate': 8.922686945500634e-05, 'epoch': 1.661596958174905}
+{'loss': 1.7476, 'grad_norm': 3.53125, 'learning_rate': 8.897338403041825e-05, 'epoch': 1.6653992395437263}
+{'loss': 1.595, 'grad_norm': 3.34375, 'learning_rate': 8.871989860583017e-05, 'epoch': 1.6692015209125475}
+EXCLUDED 2 at update 440
+{'loss': 1.5874, 'grad_norm': 3.671875, 'learning_rate': 8.846641318124209e-05, 'epoch': 1.673003802281369}
+EXCLUDED 1 at update 441
+{'loss': 1.4918, 'grad_norm': 3.046875, 'learning_rate': 8.8212927756654e-05, 'epoch': 1.6768060836501901}
+EXCLUDED 1 at update 442
+{'loss': 1.5319, 'grad_norm': 3.546875, 'learning_rate': 8.795944233206592e-05, 'epoch': 1.6806083650190113}
+EXCLUDED 1 at update 443
+{'loss': 1.9909, 'grad_norm': 3.859375, 'learning_rate': 8.770595690747783e-05, 'epoch': 1.6844106463878328}
+{'loss': 1.5633, 'grad_norm': 3.421875, 'learning_rate': 8.745247148288975e-05, 'epoch': 1.688212927756654}
+EXCLUDED 1 at update 445
+{'loss': 1.7239, 'grad_norm': 3.265625, 'learning_rate': 8.719898605830166e-05, 'epoch': 1.6920152091254752}
+EXCLUDED 1 at update 446
+{'loss': 1.8353, 'grad_norm': 3.359375, 'learning_rate': 8.694550063371356e-05, 'epoch': 1.6958174904942966}
+{'loss': 1.9873, 'grad_norm': 4.125, 'learning_rate': 8.669201520912548e-05, 'epoch': 1.6996197718631179}
+EXCLUDED 1 at update 448
+{'loss': 1.9091, 'grad_norm': 4.0625, 'learning_rate': 8.64385297845374e-05, 'epoch': 1.703422053231939}
+EXCLUDED 2 at update 449
+{'loss': 1.7629, 'grad_norm': 3.828125, 'learning_rate': 8.618504435994931e-05, 'epoch': 1.7072243346007605}
+EXCLUDED 1 at update 450
+{'loss': 1.9673, 'grad_norm': 3.921875, 'learning_rate': 8.593155893536123e-05, 'epoch': 1.7110266159695817}
+EXCLUDED 1 at update 451
+{'loss': 1.6834, 'grad_norm': 3.640625, 'learning_rate': 8.567807351077314e-05, 'epoch': 1.714828897338403}
+{'loss': 1.6558, 'grad_norm': 3.828125, 'learning_rate': 8.542458808618506e-05, 'epoch': 1.7186311787072244}
+EXCLUDED 1 at update 453
+{'loss': 1.3633, 'grad_norm': 3.09375, 'learning_rate': 8.517110266159696e-05, 'epoch': 1.7224334600760456}
+EXCLUDED 1 at update 454
+{'loss': 2.0681, 'grad_norm': 4.0, 'learning_rate': 8.491761723700887e-05, 'epoch': 1.7262357414448668}
+EXCLUDED 1 at update 455
+{'loss': 1.5897, 'grad_norm': 3.5625, 'learning_rate': 8.466413181242079e-05, 'epoch': 1.7300380228136882}
+EXCLUDED 1 at update 456
+{'loss': 1.9541, 'grad_norm': 3.703125, 'learning_rate': 8.44106463878327e-05, 'epoch': 1.7338403041825095}
+{'loss': 1.8675, 'grad_norm': 3.34375, 'learning_rate': 8.415716096324462e-05, 'epoch': 1.7376425855513307}
+EXCLUDED 1 at update 458
+{'loss': 1.8168, 'grad_norm': 3.171875, 'learning_rate': 8.390367553865653e-05, 'epoch': 1.741444866920152}
+EXCLUDED 1 at update 459
+{'loss': 1.6566, 'grad_norm': 3.53125, 'learning_rate': 8.365019011406845e-05, 'epoch': 1.7452471482889735}
+EXCLUDED 1 at update 460
+{'loss': 1.92, 'grad_norm': 3.6875, 'learning_rate': 8.339670468948035e-05, 'epoch': 1.7490494296577945}
+{'loss': 1.9781, 'grad_norm': 3.484375, 'learning_rate': 8.314321926489227e-05, 'epoch': 1.752851711026616}
+{'loss': 1.8898, 'grad_norm': 3.265625, 'learning_rate': 8.288973384030418e-05, 'epoch': 1.7566539923954374}
+EXCLUDED 1 at update 463
+{'loss': 1.6551, 'grad_norm': 2.90625, 'learning_rate': 8.26362484157161e-05, 'epoch': 1.7604562737642584}
+EXCLUDED 3 at update 464
+{'loss': 1.6062, 'grad_norm': 3.53125, 'learning_rate': 8.238276299112801e-05, 'epoch': 1.7642585551330798}
+{'loss': 1.7834, 'grad_norm': 3.265625, 'learning_rate': 8.212927756653993e-05, 'epoch': 1.7680608365019013}
+EXCLUDED 1 at update 466
+{'loss': 2.0193, 'grad_norm': 3.703125, 'learning_rate': 8.187579214195184e-05, 'epoch': 1.7718631178707225}
+EXCLUDED 2 at update 467
+{'loss': 1.6501, 'grad_norm': 3.296875, 'learning_rate': 8.162230671736375e-05, 'epoch': 1.7756653992395437}
+EXCLUDED 2 at update 468
+{'loss': 1.8658, 'grad_norm': 3.453125, 'learning_rate': 8.136882129277566e-05, 'epoch': 1.7794676806083651}
+{'loss': 1.8219, 'grad_norm': 3.578125, 'learning_rate': 8.111533586818758e-05, 'epoch': 1.7832699619771863}
+{'loss': 1.6103, 'grad_norm': 3.03125, 'learning_rate': 8.086185044359949e-05, 'epoch': 1.7870722433460076}
+{'loss': 1.6008, 'grad_norm': 2.984375, 'learning_rate': 8.060836501901141e-05, 'epoch': 1.790874524714829}
+{'loss': 1.9373, 'grad_norm': 3.71875, 'learning_rate': 8.035487959442332e-05, 'epoch': 1.7946768060836502}
+EXCLUDED 1 at update 473
+{'loss': 1.7721, 'grad_norm': 3.28125, 'learning_rate': 8.010139416983524e-05, 'epoch': 1.7984790874524714}
+EXCLUDED 3 at update 474
+{'loss': 1.8558, 'grad_norm': 4.125, 'learning_rate': 7.984790874524715e-05, 'epoch': 1.8022813688212929}
+{'loss': 1.9554, 'grad_norm': 4.25, 'learning_rate': 7.959442332065907e-05, 'epoch': 1.806083650190114}
+EXCLUDED 4 at update 476
+{'loss': 1.4959, 'grad_norm': 3.75, 'learning_rate': 7.934093789607098e-05, 'epoch': 1.8098859315589353}
+{'loss': 1.4075, 'grad_norm': 2.796875, 'learning_rate': 7.90874524714829e-05, 'epoch': 1.8136882129277567}
+EXCLUDED 1 at update 478
+{'loss': 1.902, 'grad_norm': 3.625, 'learning_rate': 7.883396704689481e-05, 'epoch': 1.817490494296578}
+{'loss': 1.5876, 'grad_norm': 3.28125, 'learning_rate': 7.858048162230673e-05, 'epoch': 1.8212927756653992}
+EXCLUDED 1 at update 480
+{'loss': 1.865, 'grad_norm': 3.90625, 'learning_rate': 7.832699619771865e-05, 'epoch': 1.8250950570342206}
+{'loss': 2.1552, 'grad_norm': 4.09375, 'learning_rate': 7.807351077313056e-05, 'epoch': 1.8288973384030418}
+{'loss': 1.4587, 'grad_norm': 3.390625, 'learning_rate': 7.782002534854246e-05, 'epoch': 1.832699619771863}
+{'loss': 1.6638, 'grad_norm': 3.234375, 'learning_rate': 7.756653992395438e-05, 'epoch': 1.8365019011406845}
+EXCLUDED 2 at update 484
+{'loss': 1.5172, 'grad_norm': 3.34375, 'learning_rate': 7.731305449936629e-05, 'epoch': 1.8403041825095057}
+{'loss': 1.6963, 'grad_norm': 3.5, 'learning_rate': 7.705956907477821e-05, 'epoch': 1.8441064638783269}
+EXCLUDED 1 at update 486
+{'loss': 1.6894, 'grad_norm': 3.546875, 'learning_rate': 7.680608365019012e-05, 'epoch': 1.8479087452471483}
+EXCLUDED 1 at update 487
+{'loss': 1.9434, 'grad_norm': 3.578125, 'learning_rate': 7.655259822560204e-05, 'epoch': 1.8517110266159695}
+EXCLUDED 1 at update 488
+{'loss': 1.8809, 'grad_norm': 3.828125, 'learning_rate': 7.629911280101395e-05, 'epoch': 1.8555133079847907}
+{'loss': 1.928, 'grad_norm': 3.78125, 'learning_rate': 7.604562737642586e-05, 'epoch': 1.8593155893536122}
+{'loss': 1.9471, 'grad_norm': 4.09375, 'learning_rate': 7.579214195183777e-05, 'epoch': 1.8631178707224336}
+{'loss': 1.7469, 'grad_norm': 3.5625, 'learning_rate': 7.553865652724969e-05, 'epoch': 1.8669201520912546}
+EXCLUDED 1 at update 492
+{'loss': 1.7453, 'grad_norm': 3.34375, 'learning_rate': 7.52851711026616e-05, 'epoch': 1.870722433460076}
+{'loss': 1.7401, 'grad_norm': 3.515625, 'learning_rate': 7.503168567807352e-05, 'epoch': 1.8745247148288975}
+{'loss': 1.7478, 'grad_norm': 3.1875, 'learning_rate': 7.477820025348543e-05, 'epoch': 1.8783269961977185}
+{'loss': 1.7694, 'grad_norm': 3.234375, 'learning_rate': 7.452471482889735e-05, 'epoch': 1.88212927756654}
+{'loss': 1.694, 'grad_norm': 3.46875, 'learning_rate': 7.427122940430925e-05, 'epoch': 1.8859315589353614}
+EXCLUDED 2 at update 497
+{'loss': 1.5374, 'grad_norm': 3.25, 'learning_rate': 7.401774397972117e-05, 'epoch': 1.8897338403041823}
+{'loss': 1.8141, 'grad_norm': 3.5, 'learning_rate': 7.376425855513308e-05, 'epoch': 1.8935361216730038}
+EXCLUDED 1 at update 499
+{'loss': 1.7429, 'grad_norm': 3.140625, 'learning_rate': 7.3510773130545e-05, 'epoch': 1.8973384030418252}
+EXCLUDED 1 at update 500
+{'loss': 1.5935, 'grad_norm': 3.171875, 'learning_rate': 7.325728770595691e-05, 'epoch': 1.9011406844106464}
+EXCLUDED 2 at update 501
+{'loss': 1.7988, 'grad_norm': 3.671875, 'learning_rate': 7.300380228136883e-05, 'epoch': 1.9049429657794676}
+{'loss': 1.7367, 'grad_norm': 3.375, 'learning_rate': 7.275031685678074e-05, 'epoch': 1.908745247148289}
+{'loss': 1.647, 'grad_norm': 3.109375, 'learning_rate': 7.249683143219266e-05, 'epoch': 1.9125475285171103}
+EXCLUDED 1 at update 504
+{'loss': 1.5461, 'grad_norm': 3.0, 'learning_rate': 7.224334600760456e-05, 'epoch': 1.9163498098859315}
+EXCLUDED 2 at update 505
+{'loss': 1.703, 'grad_norm': 3.453125, 'learning_rate': 7.198986058301647e-05, 'epoch': 1.920152091254753}
+EXCLUDED 1 at update 506
+{'loss': 1.759, 'grad_norm': 4.125, 'learning_rate': 7.173637515842839e-05, 'epoch': 1.9239543726235742}
+EXCLUDED 1 at update 507
+{'loss': 1.7124, 'grad_norm': 3.515625, 'learning_rate': 7.14828897338403e-05, 'epoch': 1.9277566539923954}
+EXCLUDED 1 at update 508
+{'loss': 1.8471, 'grad_norm': 3.609375, 'learning_rate': 7.122940430925222e-05, 'epoch': 1.9315589353612168}
+EXCLUDED 2 at update 509
+{'loss': 1.6708, 'grad_norm': 3.8125, 'learning_rate': 7.097591888466414e-05, 'epoch': 1.935361216730038}
+{'loss': 1.6171, 'grad_norm': 3.453125, 'learning_rate': 7.072243346007605e-05, 'epoch': 1.9391634980988592}
+EXCLUDED 2 at update 511
+{'loss': 1.7184, 'grad_norm': 4.28125, 'learning_rate': 7.046894803548795e-05, 'epoch': 1.9429657794676807}
+{'loss': 1.6237, 'grad_norm': 3.46875, 'learning_rate': 7.021546261089987e-05, 'epoch': 1.946768060836502}
+EXCLUDED 1 at update 513
+{'loss': 1.9676, 'grad_norm': 3.90625, 'learning_rate': 6.996197718631178e-05, 'epoch': 1.950570342205323}
+EXCLUDED 1 at update 514
+{'loss': 1.6505, 'grad_norm': 3.5625, 'learning_rate': 6.97084917617237e-05, 'epoch': 1.9543726235741445}
+EXCLUDED 1 at update 515
+{'loss': 1.7641, 'grad_norm': 3.875, 'learning_rate': 6.945500633713561e-05, 'epoch': 1.9581749049429658}
+{'loss': 1.5244, 'grad_norm': 3.203125, 'learning_rate': 6.920152091254753e-05, 'epoch': 1.961977186311787}
+EXCLUDED 1 at update 517
+{'loss': 1.6908, 'grad_norm': 3.328125, 'learning_rate': 6.894803548795945e-05, 'epoch': 1.9657794676806084}
+EXCLUDED 2 at update 518
+{'loss': 1.5376, 'grad_norm': 3.34375, 'learning_rate': 6.869455006337136e-05, 'epoch': 1.9695817490494296}
+EXCLUDED 1 at update 519
+{'loss': 1.7553, 'grad_norm': 3.75, 'learning_rate': 6.844106463878328e-05, 'epoch': 1.9733840304182508}
+EXCLUDED 2 at update 520
+{'loss': 1.8743, 'grad_norm': 4.0625, 'learning_rate': 6.818757921419519e-05, 'epoch': 1.9771863117870723}
+{'loss': 1.4418, 'grad_norm': 2.984375, 'learning_rate': 6.79340937896071e-05, 'epoch': 1.9809885931558935}
+{'loss': 1.2199, 'grad_norm': 2.6875, 'learning_rate': 6.768060836501902e-05, 'epoch': 1.9847908745247147}
+EXCLUDED 2 at update 523
+{'loss': 1.822, 'grad_norm': 4.25, 'learning_rate': 6.742712294043094e-05, 'epoch': 1.9885931558935361}
+EXCLUDED 3 at update 524
+{'loss': 1.7636, 'grad_norm': 3.984375, 'learning_rate': 6.717363751584285e-05, 'epoch': 1.9923954372623576}
+EXCLUDED 1 at update 525
+{'loss': 1.6227, 'grad_norm': 3.625, 'learning_rate': 6.692015209125475e-05, 'epoch': 1.9961977186311786}
+EXCLUDED 1 at update 526
+{'loss': 1.9547, 'grad_norm': 6.40625, 'learning_rate': 6.666666666666667e-05, 'epoch': 2.0}
+{'eval_train_loss': 1.4949265718460083, 'eval_train_runtime': 151.0413, 'eval_train_samples_per_second': 27.807, 'eval_train_steps_per_second': 3.476, 'epoch': 2.0}
+{'eval_val_loss': 3.7337818145751953, 'eval_val_runtime': 24.1935, 'eval_val_samples_per_second': 27.197, 'eval_val_steps_per_second': 3.431, 'epoch': 2.0}
+{'eval_test_loss': 3.971531629562378, 'eval_test_runtime': 14.1838, 'eval_test_samples_per_second': 26.862, 'eval_test_steps_per_second': 3.384, 'epoch': 2.0}
+/home/a-shangin/vla/OpenVla/.venv/lib/python3.10/site-packages/peft/utils/save_and_load.py:180: UserWarning: Setting `save_embedding_layers` to `True` as embedding layers found in `target_modules`.
+  warnings.warn("Setting `save_embedding_layers` to `True` as embedding layers found in `target_modules`.")
+EXCLUDED 1 at update 527
+{'loss': 1.2642, 'grad_norm': 2.875, 'learning_rate': 6.641318124207859e-05, 'epoch': 2.0038022813688214}
+EXCLUDED 1 at update 528
+{'loss': 1.2534, 'grad_norm': 3.03125, 'learning_rate': 6.61596958174905e-05, 'epoch': 2.0076045627376424}
+{'loss': 1.3536, 'grad_norm': 3.015625, 'learning_rate': 6.590621039290242e-05, 'epoch': 2.011406844106464}
+{'loss': 1.1972, 'grad_norm': 3.109375, 'learning_rate': 6.565272496831433e-05, 'epoch': 2.0152091254752853}
+{'loss': 1.1551, 'grad_norm': 2.6875, 'learning_rate': 6.539923954372625e-05, 'epoch': 2.0190114068441063}
+EXCLUDED 1 at update 532
+{'loss': 1.1362, 'grad_norm': 3.046875, 'learning_rate': 6.514575411913816e-05, 'epoch': 2.0228136882129277}
+{'loss': 1.1189, 'grad_norm': 3.375, 'learning_rate': 6.489226869455006e-05, 'epoch': 2.026615969581749}
+EXCLUDED 1 at update 534
+{'loss': 0.954, 'grad_norm': 2.796875, 'learning_rate': 6.463878326996198e-05, 'epoch': 2.03041825095057}
+EXCLUDED 1 at update 535
+{'loss': 1.2552, 'grad_norm': 3.578125, 'learning_rate': 6.43852978453739e-05, 'epoch': 2.0342205323193916}
+{'loss': 1.1259, 'grad_norm': 3.765625, 'learning_rate': 6.413181242078581e-05, 'epoch': 2.038022813688213}
+{'loss': 1.4772, 'grad_norm': 3.890625, 'learning_rate': 6.387832699619773e-05, 'epoch': 2.041825095057034}
+{'loss': 0.7468, 'grad_norm': 3.15625, 'learning_rate': 6.362484157160964e-05, 'epoch': 2.0456273764258555}
+{'loss': 1.2448, 'grad_norm': 4.28125, 'learning_rate': 6.337135614702156e-05, 'epoch': 2.049429657794677}
+EXCLUDED 1 at update 540
+{'loss': 1.3329, 'grad_norm': 5.3125, 'learning_rate': 6.311787072243346e-05, 'epoch': 2.053231939163498}
+{'loss': 1.1919, 'grad_norm': 4.84375, 'learning_rate': 6.286438529784537e-05, 'epoch': 2.0570342205323193}
+EXCLUDED 2 at update 542
+{'loss': 1.2965, 'grad_norm': 6.40625, 'learning_rate': 6.261089987325729e-05, 'epoch': 2.0608365019011408}
+EXCLUDED 2 at update 543
+{'loss': 1.0561, 'grad_norm': 5.40625, 'learning_rate': 6.23574144486692e-05, 'epoch': 2.064638783269962}
+{'loss': 0.8935, 'grad_norm': 4.25, 'learning_rate': 6.210392902408112e-05, 'epoch': 2.068441064638783}
+{'loss': 1.1922, 'grad_norm': 6.0625, 'learning_rate': 6.185044359949303e-05, 'epoch': 2.0722433460076046}
+EXCLUDED 2 at update 546
+{'loss': 0.9205, 'grad_norm': 5.53125, 'learning_rate': 6.159695817490495e-05, 'epoch': 2.076045627376426}
+EXCLUDED 3 at update 547
+{'loss': 1.0318, 'grad_norm': 6.0625, 'learning_rate': 6.134347275031685e-05, 'epoch': 2.079847908745247}
+EXCLUDED 1 at update 548
+{'loss': 1.1768, 'grad_norm': 5.96875, 'learning_rate': 6.108998732572877e-05, 'epoch': 2.0836501901140685}
+EXCLUDED 2 at update 549
+{'loss': 1.1235, 'grad_norm': 5.90625, 'learning_rate': 6.083650190114068e-05, 'epoch': 2.08745247148289}
+EXCLUDED 1 at update 550
+{'loss': 1.2053, 'grad_norm': 6.1875, 'learning_rate': 6.05830164765526e-05, 'epoch': 2.091254752851711}
+{'loss': 1.2189, 'grad_norm': 5.65625, 'learning_rate': 6.032953105196451e-05, 'epoch': 2.0950570342205324}
+EXCLUDED 2 at update 552
+{'loss': 1.2144, 'grad_norm': 6.25, 'learning_rate': 6.007604562737643e-05, 'epoch': 2.098859315589354}
+EXCLUDED 1 at update 553
+{'loss': 1.3904, 'grad_norm': 6.8125, 'learning_rate': 5.9822560202788344e-05, 'epoch': 2.102661596958175}
+EXCLUDED 1 at update 554
+{'loss': 1.2268, 'grad_norm': 5.90625, 'learning_rate': 5.956907477820025e-05, 'epoch': 2.106463878326996}
+EXCLUDED 2 at update 555
+{'loss': 1.1977, 'grad_norm': 5.9375, 'learning_rate': 5.931558935361217e-05, 'epoch': 2.1102661596958177}
+{'loss': 1.064, 'grad_norm': 5.09375, 'learning_rate': 5.906210392902408e-05, 'epoch': 2.1140684410646386}
+EXCLUDED 2 at update 557
+{'loss': 1.3081, 'grad_norm': 6.09375, 'learning_rate': 5.8808618504436e-05, 'epoch': 2.11787072243346}
+{'loss': 1.2635, 'grad_norm': 5.625, 'learning_rate': 5.8555133079847914e-05, 'epoch': 2.1216730038022815}
+EXCLUDED 1 at update 559
+{'loss': 1.2517, 'grad_norm': 5.21875, 'learning_rate': 5.830164765525983e-05, 'epoch': 2.1254752851711025}
+EXCLUDED 1 at update 560
+{'loss': 1.0479, 'grad_norm': 5.21875, 'learning_rate': 5.8048162230671744e-05, 'epoch': 2.129277566539924}
+EXCLUDED 1 at update 561
+{'loss': 0.9904, 'grad_norm': 5.3125, 'learning_rate': 5.7794676806083646e-05, 'epoch': 2.1330798479087454}
+EXCLUDED 1 at update 562
+{'loss': 1.3215, 'grad_norm': 5.4375, 'learning_rate': 5.754119138149556e-05, 'epoch': 2.1368821292775664}
+{'loss': 1.2245, 'grad_norm': 5.3125, 'learning_rate': 5.728770595690748e-05, 'epoch': 2.140684410646388}
+{'loss': 1.2096, 'grad_norm': 5.21875, 'learning_rate': 5.703422053231939e-05, 'epoch': 2.1444866920152093}
+EXCLUDED 2 at update 565
+{'loss': 1.3713, 'grad_norm': 6.03125, 'learning_rate': 5.678073510773131e-05, 'epoch': 2.1482889733840302}
+EXCLUDED 2 at update 566
+{'loss': 1.1678, 'grad_norm': 5.46875, 'learning_rate': 5.652724968314322e-05, 'epoch': 2.1520912547528517}
+{'loss': 0.9388, 'grad_norm': 4.09375, 'learning_rate': 5.627376425855514e-05, 'epoch': 2.155893536121673}
+EXCLUDED 1 at update 568
+{'loss': 1.0924, 'grad_norm': 5.0625, 'learning_rate': 5.6020278833967054e-05, 'epoch': 2.159695817490494}
+{'loss': 1.1511, 'grad_norm': 4.625, 'learning_rate': 5.576679340937896e-05, 'epoch': 2.1634980988593155}
+EXCLUDED 1 at update 570
+{'loss': 1.1153, 'grad_norm': 5.34375, 'learning_rate': 5.551330798479088e-05, 'epoch': 2.167300380228137}
+{'loss': 1.4288, 'grad_norm': 5.875, 'learning_rate': 5.525982256020279e-05, 'epoch': 2.171102661596958}
+{'loss': 1.1001, 'grad_norm': 4.28125, 'learning_rate': 5.500633713561471e-05, 'epoch': 2.1749049429657794}
+{'loss': 1.119, 'grad_norm': 4.1875, 'learning_rate': 5.4752851711026623e-05, 'epoch': 2.178707224334601}
+EXCLUDED 1 at update 574
+{'loss': 0.8413, 'grad_norm': 4.0625, 'learning_rate': 5.449936628643854e-05, 'epoch': 2.182509505703422}
+{'loss': 0.9206, 'grad_norm': 4.28125, 'learning_rate': 5.4245880861850454e-05, 'epoch': 2.1863117870722433}
+{'loss': 1.0963, 'grad_norm': 5.21875, 'learning_rate': 5.3992395437262356e-05, 'epoch': 2.1901140684410647}
+EXCLUDED 1 at update 577
+{'loss': 1.117, 'grad_norm': 5.28125, 'learning_rate': 5.373891001267427e-05, 'epoch': 2.1939163498098857}
+{'loss': 1.1338, 'grad_norm': 4.5625, 'learning_rate': 5.348542458808619e-05, 'epoch': 2.197718631178707}
+{'loss': 1.0415, 'grad_norm': 4.5625, 'learning_rate': 5.32319391634981e-05, 'epoch': 2.2015209125475286}
+{'loss': 0.9747, 'grad_norm': 4.5, 'learning_rate': 5.297845373891002e-05, 'epoch': 2.20532319391635}
+EXCLUDED 1 at update 581
+{'loss': 0.981, 'grad_norm': 4.625, 'learning_rate': 5.272496831432193e-05, 'epoch': 2.209125475285171}
+{'loss': 1.1176, 'grad_norm': 4.6875, 'learning_rate': 5.247148288973385e-05, 'epoch': 2.2129277566539924}
+EXCLUDED 3 at update 583
+{'loss': 1.1891, 'grad_norm': 5.40625, 'learning_rate': 5.221799746514575e-05, 'epoch': 2.216730038022814}
+{'loss': 1.0469, 'grad_norm': 5.25, 'learning_rate': 5.1964512040557665e-05, 'epoch': 2.220532319391635}
+EXCLUDED 1 at update 585
+{'loss': 1.1333, 'grad_norm': 5.21875, 'learning_rate': 5.171102661596958e-05, 'epoch': 2.2243346007604563}
+{'loss': 1.0255, 'grad_norm': 4.875, 'learning_rate': 5.1457541191381496e-05, 'epoch': 2.2281368821292777}
+{'loss': 1.0058, 'grad_norm': 4.6875, 'learning_rate': 5.120405576679341e-05, 'epoch': 2.2319391634980987}
+{'loss': 1.2542, 'grad_norm': 5.875, 'learning_rate': 5.095057034220533e-05, 'epoch': 2.23574144486692}
+EXCLUDED 1 at update 589
+{'loss': 1.0672, 'grad_norm': 5.40625, 'learning_rate': 5.069708491761724e-05, 'epoch': 2.2395437262357416}
+EXCLUDED 2 at update 590
+{'loss': 1.2915, 'grad_norm': 6.1875, 'learning_rate': 5.044359949302915e-05, 'epoch': 2.2433460076045626}
+{'loss': 1.2674, 'grad_norm': 5.375, 'learning_rate': 5.0190114068441066e-05, 'epoch': 2.247148288973384}
+{'loss': 1.1549, 'grad_norm': 6.125, 'learning_rate': 4.993662864385298e-05, 'epoch': 2.2509505703422055}
+{'loss': 1.028, 'grad_norm': 5.21875, 'learning_rate': 4.9683143219264897e-05, 'epoch': 2.2547528517110265}
+EXCLUDED 1 at update 594
+{'loss': 1.1251, 'grad_norm': 5.9375, 'learning_rate': 4.942965779467681e-05, 'epoch': 2.258555133079848}
+{'loss': 1.264, 'grad_norm': 6.03125, 'learning_rate': 4.917617237008873e-05, 'epoch': 2.2623574144486693}
+EXCLUDED 1 at update 596
+{'loss': 1.1598, 'grad_norm': 6.25, 'learning_rate': 4.8922686945500636e-05, 'epoch': 2.2661596958174903}
+EXCLUDED 1 at update 597
+{'loss': 1.0342, 'grad_norm': 5.71875, 'learning_rate': 4.866920152091255e-05, 'epoch': 2.2699619771863118}
+EXCLUDED 1 at update 598
+{'loss': 1.109, 'grad_norm': 5.09375, 'learning_rate': 4.8415716096324467e-05, 'epoch': 2.273764258555133}
+{'loss': 1.2636, 'grad_norm': 5.40625, 'learning_rate': 4.8162230671736375e-05, 'epoch': 2.277566539923954}
+EXCLUDED 1 at update 600
+{'loss': 1.3105, 'grad_norm': 6.0, 'learning_rate': 4.790874524714829e-05, 'epoch': 2.2813688212927756}
+{'loss': 1.2042, 'grad_norm': 5.8125, 'learning_rate': 4.7655259822560206e-05, 'epoch': 2.285171102661597}
+{'loss': 1.0002, 'grad_norm': 5.1875, 'learning_rate': 4.740177439797212e-05, 'epoch': 2.288973384030418}
+{'loss': 1.1236, 'grad_norm': 5.1875, 'learning_rate': 4.714828897338403e-05, 'epoch': 2.2927756653992395}
+{'loss': 1.1989, 'grad_norm': 5.25, 'learning_rate': 4.6894803548795945e-05, 'epoch': 2.296577946768061}
+{'loss': 1.1723, 'grad_norm': 6.03125, 'learning_rate': 4.664131812420786e-05, 'epoch': 2.3003802281368824}
+EXCLUDED 1 at update 606
+{'loss': 1.1319, 'grad_norm': 4.875, 'learning_rate': 4.6387832699619776e-05, 'epoch': 2.3041825095057034}
+{'loss': 1.1151, 'grad_norm': 5.65625, 'learning_rate': 4.6134347275031684e-05, 'epoch': 2.307984790874525}
+EXCLUDED 1 at update 608
+{'loss': 1.0653, 'grad_norm': 4.96875, 'learning_rate': 4.58808618504436e-05, 'epoch': 2.3117870722433462}
+EXCLUDED 3 at update 609
+{'loss': 1.1758, 'grad_norm': 6.0, 'learning_rate': 4.5627376425855515e-05, 'epoch': 2.3155893536121672}
+EXCLUDED 2 at update 610
+{'loss': 1.1961, 'grad_norm': 6.1875, 'learning_rate': 4.5373891001267424e-05, 'epoch': 2.3193916349809887}
+EXCLUDED 2 at update 611
+{'loss': 1.1633, 'grad_norm': 5.4375, 'learning_rate': 4.512040557667934e-05, 'epoch': 2.32319391634981}
+{'loss': 1.0772, 'grad_norm': 4.875, 'learning_rate': 4.4866920152091254e-05, 'epoch': 2.326996197718631}
+EXCLUDED 2 at update 613
+{'loss': 1.107, 'grad_norm': 4.96875, 'learning_rate': 4.461343472750317e-05, 'epoch': 2.3307984790874525}
+EXCLUDED 1 at update 614
+{'loss': 1.3339, 'grad_norm': 5.4375, 'learning_rate': 4.4359949302915085e-05, 'epoch': 2.334600760456274}
+{'loss': 1.1014, 'grad_norm': 5.40625, 'learning_rate': 4.4106463878327e-05, 'epoch': 2.338403041825095}
+{'loss': 1.0271, 'grad_norm': 4.65625, 'learning_rate': 4.3852978453738916e-05, 'epoch': 2.3422053231939164}
+EXCLUDED 1 at update 617
+{'loss': 0.9239, 'grad_norm': 4.9375, 'learning_rate': 4.359949302915083e-05, 'epoch': 2.346007604562738}
+{'loss': 1.371, 'grad_norm': 5.0625, 'learning_rate': 4.334600760456274e-05, 'epoch': 2.349809885931559}
+EXCLUDED 1 at update 619
+{'loss': 1.0808, 'grad_norm': 5.4375, 'learning_rate': 4.3092522179974655e-05, 'epoch': 2.3536121673003803}
+{'loss': 1.2192, 'grad_norm': 5.46875, 'learning_rate': 4.283903675538657e-05, 'epoch': 2.3574144486692017}
+{'loss': 1.0992, 'grad_norm': 5.625, 'learning_rate': 4.258555133079848e-05, 'epoch': 2.3612167300380227}
+{'loss': 1.1861, 'grad_norm': 5.3125, 'learning_rate': 4.2332065906210394e-05, 'epoch': 2.365019011406844}
+EXCLUDED 1 at update 623
+{'loss': 0.8535, 'grad_norm': 4.875, 'learning_rate': 4.207858048162231e-05, 'epoch': 2.3688212927756656}
+{'loss': 0.9781, 'grad_norm': 4.625, 'learning_rate': 4.1825095057034225e-05, 'epoch': 2.3726235741444865}
+EXCLUDED 1 at update 625
+{'loss': 1.1956, 'grad_norm': 6.03125, 'learning_rate': 4.1571609632446134e-05, 'epoch': 2.376425855513308}
+{'loss': 1.5302, 'grad_norm': 5.9375, 'learning_rate': 4.131812420785805e-05, 'epoch': 2.3802281368821294}
+{'loss': 0.8799, 'grad_norm': 4.46875, 'learning_rate': 4.1064638783269964e-05, 'epoch': 2.3840304182509504}
+EXCLUDED 2 at update 628
+{'loss': 1.0398, 'grad_norm': 5.03125, 'learning_rate': 4.081115335868187e-05, 'epoch': 2.387832699619772}
+{'loss': 1.025, 'grad_norm': 5.0, 'learning_rate': 4.055766793409379e-05, 'epoch': 2.3916349809885933}
+{'loss': 1.137, 'grad_norm': 5.625, 'learning_rate': 4.0304182509505703e-05, 'epoch': 2.3954372623574143}
+EXCLUDED 2 at update 631
+{'loss': 1.1301, 'grad_norm': 5.84375, 'learning_rate': 4.005069708491762e-05, 'epoch': 2.3992395437262357}
+{'loss': 0.8952, 'grad_norm': 4.65625, 'learning_rate': 3.9797211660329534e-05, 'epoch': 2.403041825095057}
+{'loss': 1.2846, 'grad_norm': 6.0625, 'learning_rate': 3.954372623574145e-05, 'epoch': 2.406844106463878}
+{'loss': 1.0365, 'grad_norm': 5.5, 'learning_rate': 3.9290240811153365e-05, 'epoch': 2.4106463878326996}
+{'loss': 1.0983, 'grad_norm': 5.25, 'learning_rate': 3.903675538656528e-05, 'epoch': 2.414448669201521}
+{'loss': 1.2318, 'grad_norm': 5.78125, 'learning_rate': 3.878326996197719e-05, 'epoch': 2.418250950570342}
+EXCLUDED 3 at update 637
+{'loss': 1.0422, 'grad_norm': 5.8125, 'learning_rate': 3.8529784537389104e-05, 'epoch': 2.4220532319391634}
+EXCLUDED 3 at update 638
+{'loss': 1.1208, 'grad_norm': 5.71875, 'learning_rate': 3.827629911280102e-05, 'epoch': 2.425855513307985}
+EXCLUDED 1 at update 639
+{'loss': 1.1323, 'grad_norm': 5.84375, 'learning_rate': 3.802281368821293e-05, 'epoch': 2.429657794676806}
+{'loss': 1.078, 'grad_norm': 5.59375, 'learning_rate': 3.7769328263624843e-05, 'epoch': 2.4334600760456273}
+EXCLUDED 1 at update 641
+{'loss': 1.1435, 'grad_norm': 5.90625, 'learning_rate': 3.751584283903676e-05, 'epoch': 2.4372623574144487}
+EXCLUDED 2 at update 642
+{'loss': 1.4212, 'grad_norm': 5.78125, 'learning_rate': 3.7262357414448674e-05, 'epoch': 2.4410646387832697}
+{'loss': 0.8959, 'grad_norm': 4.875, 'learning_rate': 3.700887198986058e-05, 'epoch': 2.444866920152091}
+EXCLUDED 3 at update 644
+{'loss': 1.1135, 'grad_norm': 6.4375, 'learning_rate': 3.67553865652725e-05, 'epoch': 2.4486692015209126}
+EXCLUDED 2 at update 645
+{'loss': 1.1004, 'grad_norm': 5.8125, 'learning_rate': 3.6501901140684413e-05, 'epoch': 2.4524714828897336}
+EXCLUDED 1 at update 646
+{'loss': 1.0914, 'grad_norm': 5.28125, 'learning_rate': 3.624841571609633e-05, 'epoch': 2.456273764258555}
+EXCLUDED 2 at update 647
+{'loss': 1.0598, 'grad_norm': 5.65625, 'learning_rate': 3.599493029150824e-05, 'epoch': 2.4600760456273765}
+EXCLUDED 1 at update 648
+{'loss': 1.1656, 'grad_norm': 7.0, 'learning_rate': 3.574144486692015e-05, 'epoch': 2.463878326996198}
+EXCLUDED 1 at update 649
+{'loss': 1.1001, 'grad_norm': 5.0625, 'learning_rate': 3.548795944233207e-05, 'epoch': 2.467680608365019}
+EXCLUDED 2 at update 650
+{'loss': 1.1125, 'grad_norm': 5.875, 'learning_rate': 3.5234474017743977e-05, 'epoch': 2.4714828897338403}
+EXCLUDED 3 at update 651
+{'loss': 1.0686, 'grad_norm': 5.0, 'learning_rate': 3.498098859315589e-05, 'epoch': 2.4752851711026618}
+{'loss': 1.1752, 'grad_norm': 5.25, 'learning_rate': 3.472750316856781e-05, 'epoch': 2.4790874524714828}
+{'loss': 1.4604, 'grad_norm': 5.96875, 'learning_rate': 3.447401774397972e-05, 'epoch': 2.482889733840304}
+EXCLUDED 1 at update 654
+{'loss': 1.0892, 'grad_norm': 5.625, 'learning_rate': 3.422053231939164e-05, 'epoch': 2.4866920152091256}
+{'loss': 1.1555, 'grad_norm': 5.28125, 'learning_rate': 3.396704689480355e-05, 'epoch': 2.4904942965779466}
+EXCLUDED 1 at update 656
+{'loss': 1.1321, 'grad_norm': 5.09375, 'learning_rate': 3.371356147021547e-05, 'epoch': 2.494296577946768}
+EXCLUDED 3 at update 657
+{'loss': 1.1153, 'grad_norm': 6.3125, 'learning_rate': 3.346007604562738e-05, 'epoch': 2.4980988593155895}
+EXCLUDED 1 at update 658
+{'loss': 1.2236, 'grad_norm': 5.84375, 'learning_rate': 3.320659062103929e-05, 'epoch': 2.5019011406844105}
+{'loss': 0.9289, 'grad_norm': 4.34375, 'learning_rate': 3.295310519645121e-05, 'epoch': 2.505703422053232}
+EXCLUDED 1 at update 660
+{'loss': 1.0374, 'grad_norm': 5.625, 'learning_rate': 3.269961977186312e-05, 'epoch': 2.5095057034220534}
+{'loss': 1.1518, 'grad_norm': 5.625, 'learning_rate': 3.244613434727503e-05, 'epoch': 2.5133079847908744}
+{'loss': 0.9432, 'grad_norm': 4.75, 'learning_rate': 3.219264892268695e-05, 'epoch': 2.517110266159696}
+{'loss': 1.2506, 'grad_norm': 5.28125, 'learning_rate': 3.193916349809886e-05, 'epoch': 2.5209125475285172}
+{'loss': 1.0262, 'grad_norm': 5.21875, 'learning_rate': 3.168567807351078e-05, 'epoch': 2.5247148288973387}
+EXCLUDED 1 at update 665
+{'loss': 1.0276, 'grad_norm': 5.375, 'learning_rate': 3.1432192648922686e-05, 'epoch': 2.5285171102661597}
+EXCLUDED 1 at update 666
+{'loss': 1.2204, 'grad_norm': 5.75, 'learning_rate': 3.11787072243346e-05, 'epoch': 2.532319391634981}
+EXCLUDED 2 at update 667
+{'loss': 1.2103, 'grad_norm': 5.375, 'learning_rate': 3.092522179974652e-05, 'epoch': 2.5361216730038025}
+EXCLUDED 1 at update 668
+{'loss': 1.1158, 'grad_norm': 4.59375, 'learning_rate': 3.0671736375158426e-05, 'epoch': 2.5399239543726235}
+EXCLUDED 2 at update 669
+{'loss': 1.1166, 'grad_norm': 5.5625, 'learning_rate': 3.041825095057034e-05, 'epoch': 2.543726235741445}
+EXCLUDED 1 at update 670
+{'loss': 1.1099, 'grad_norm': 4.96875, 'learning_rate': 3.0164765525982256e-05, 'epoch': 2.5475285171102664}
+{'loss': 1.1457, 'grad_norm': 5.125, 'learning_rate': 2.9911280101394172e-05, 'epoch': 2.5513307984790874}
+{'loss': 1.1367, 'grad_norm': 4.84375, 'learning_rate': 2.9657794676806084e-05, 'epoch': 2.555133079847909}
+EXCLUDED 3 at update 673
+{'loss': 1.1362, 'grad_norm': 6.125, 'learning_rate': 2.9404309252218e-05, 'epoch': 2.5589353612167303}
+EXCLUDED 3 at update 674
+{'loss': 1.0624, 'grad_norm': 6.1875, 'learning_rate': 2.9150823827629914e-05, 'epoch': 2.5627376425855513}
+{'loss': 0.9826, 'grad_norm': 5.03125, 'learning_rate': 2.8897338403041823e-05, 'epoch': 2.5665399239543727}
+{'loss': 1.3765, 'grad_norm': 6.375, 'learning_rate': 2.864385297845374e-05, 'epoch': 2.570342205323194}
+EXCLUDED 1 at update 677
+{'loss': 0.908, 'grad_norm': 5.0, 'learning_rate': 2.8390367553865654e-05, 'epoch': 2.574144486692015}
+EXCLUDED 1 at update 678
+{'loss': 1.0742, 'grad_norm': 6.1875, 'learning_rate': 2.813688212927757e-05, 'epoch': 2.5779467680608366}
+EXCLUDED 2 at update 679
+{'loss': 0.7587, 'grad_norm': 4.59375, 'learning_rate': 2.788339670468948e-05, 'epoch': 2.581749049429658}
+{'loss': 1.3678, 'grad_norm': 6.5625, 'learning_rate': 2.7629911280101396e-05, 'epoch': 2.585551330798479}
+EXCLUDED 3 at update 681
+{'loss': 0.9426, 'grad_norm': 6.25, 'learning_rate': 2.7376425855513312e-05, 'epoch': 2.5893536121673004}
+EXCLUDED 1 at update 682
+{'loss': 0.9682, 'grad_norm': 4.375, 'learning_rate': 2.7122940430925227e-05, 'epoch': 2.593155893536122}
+{'loss': 1.206, 'grad_norm': 5.09375, 'learning_rate': 2.6869455006337136e-05, 'epoch': 2.596958174904943}
+EXCLUDED 3 at update 684
+{'loss': 1.2121, 'grad_norm': 5.71875, 'learning_rate': 2.661596958174905e-05, 'epoch': 2.6007604562737643}
+EXCLUDED 1 at update 685
+{'loss': 1.1561, 'grad_norm': 5.4375, 'learning_rate': 2.6362484157160966e-05, 'epoch': 2.6045627376425857}
+EXCLUDED 2 at update 686
+{'loss': 0.8491, 'grad_norm': 4.8125, 'learning_rate': 2.6108998732572875e-05, 'epoch': 2.6083650190114067}
+EXCLUDED 1 at update 687
+{'loss': 1.2244, 'grad_norm': 6.21875, 'learning_rate': 2.585551330798479e-05, 'epoch': 2.612167300380228}
+EXCLUDED 1 at update 688
+{'loss': 1.2199, 'grad_norm': 5.8125, 'learning_rate': 2.5602027883396706e-05, 'epoch': 2.6159695817490496}
+{'loss': 1.3084, 'grad_norm': 5.875, 'learning_rate': 2.534854245880862e-05, 'epoch': 2.6197718631178706}
+EXCLUDED 1 at update 690
+{'loss': 1.109, 'grad_norm': 5.5, 'learning_rate': 2.5095057034220533e-05, 'epoch': 2.623574144486692}
+{'loss': 0.9533, 'grad_norm': 5.125, 'learning_rate': 2.4841571609632448e-05, 'epoch': 2.6273764258555135}
+EXCLUDED 1 at update 692
+{'loss': 1.1554, 'grad_norm': 6.03125, 'learning_rate': 2.4588086185044364e-05, 'epoch': 2.6311787072243344}
+EXCLUDED 2 at update 693
+{'loss': 1.2029, 'grad_norm': 5.65625, 'learning_rate': 2.4334600760456276e-05, 'epoch': 2.634980988593156}
+EXCLUDED 2 at update 694
+{'loss': 1.0321, 'grad_norm': 5.5625, 'learning_rate': 2.4081115335868188e-05, 'epoch': 2.6387832699619773}
+{'loss': 1.3078, 'grad_norm': 6.125, 'learning_rate': 2.3827629911280103e-05, 'epoch': 2.6425855513307983}
+EXCLUDED 1 at update 696
+{'loss': 0.8648, 'grad_norm': 4.8125, 'learning_rate': 2.3574144486692015e-05, 'epoch': 2.6463878326996197}
+{'loss': 0.9775, 'grad_norm': 5.125, 'learning_rate': 2.332065906210393e-05, 'epoch': 2.650190114068441}
+EXCLUDED 1 at update 698
+{'loss': 0.9687, 'grad_norm': 5.1875, 'learning_rate': 2.3067173637515842e-05, 'epoch': 2.653992395437262}
+{'loss': 1.172, 'grad_norm': 5.1875, 'learning_rate': 2.2813688212927758e-05, 'epoch': 2.6577946768060836}
+{'loss': 1.0326, 'grad_norm': 4.9375, 'learning_rate': 2.256020278833967e-05, 'epoch': 2.661596958174905}
+EXCLUDED 1 at update 701
+{'loss': 1.1177, 'grad_norm': 5.6875, 'learning_rate': 2.2306717363751585e-05, 'epoch': 2.665399239543726}
+EXCLUDED 2 at update 702
+{'loss': 0.9807, 'grad_norm': 5.15625, 'learning_rate': 2.20532319391635e-05, 'epoch': 2.6692015209125475}
+EXCLUDED 3 at update 703
+{'loss': 1.0343, 'grad_norm': 5.6875, 'learning_rate': 2.1799746514575416e-05, 'epoch': 2.673003802281369}
+{'loss': 1.3161, 'grad_norm': 6.09375, 'learning_rate': 2.1546261089987327e-05, 'epoch': 2.67680608365019}
+EXCLUDED 2 at update 705
+{'loss': 0.9967, 'grad_norm': 5.1875, 'learning_rate': 2.129277566539924e-05, 'epoch': 2.6806083650190113}
+{'loss': 1.289, 'grad_norm': 6.1875, 'learning_rate': 2.1039290240811155e-05, 'epoch': 2.6844106463878328}
+{'loss': 0.9619, 'grad_norm': 4.65625, 'learning_rate': 2.0785804816223067e-05, 'epoch': 2.6882129277566538}
+EXCLUDED 1 at update 708
+{'loss': 0.9516, 'grad_norm': 5.40625, 'learning_rate': 2.0532319391634982e-05, 'epoch': 2.692015209125475}
+{'loss': 1.0979, 'grad_norm': 5.40625, 'learning_rate': 2.0278833967046894e-05, 'epoch': 2.6958174904942966}
+{'loss': 1.078, 'grad_norm': 5.71875, 'learning_rate': 2.002534854245881e-05, 'epoch': 2.6996197718631176}
+{'loss': 1.1785, 'grad_norm': 5.5625, 'learning_rate': 1.9771863117870725e-05, 'epoch': 2.703422053231939}
+EXCLUDED 1 at update 712
+{'loss': 0.9819, 'grad_norm': 5.78125, 'learning_rate': 1.951837769328264e-05, 'epoch': 2.7072243346007605}
+EXCLUDED 1 at update 713
+{'loss': 1.1024, 'grad_norm': 5.4375, 'learning_rate': 1.9264892268694552e-05, 'epoch': 2.7110266159695815}
+{'loss': 1.2563, 'grad_norm': 5.625, 'learning_rate': 1.9011406844106464e-05, 'epoch': 2.714828897338403}
+EXCLUDED 1 at update 715
+{'loss': 0.9516, 'grad_norm': 5.1875, 'learning_rate': 1.875792141951838e-05, 'epoch': 2.7186311787072244}
+EXCLUDED 1 at update 716
+{'loss': 1.0392, 'grad_norm': 5.34375, 'learning_rate': 1.850443599493029e-05, 'epoch': 2.7224334600760454}
+{'loss': 1.089, 'grad_norm': 5.84375, 'learning_rate': 1.8250950570342207e-05, 'epoch': 2.726235741444867}
+{'loss': 1.1356, 'grad_norm': 5.90625, 'learning_rate': 1.799746514575412e-05, 'epoch': 2.7300380228136882}
+{'loss': 1.2795, 'grad_norm': 5.65625, 'learning_rate': 1.7743979721166034e-05, 'epoch': 2.7338403041825092}
+{'loss': 1.1119, 'grad_norm': 6.125, 'learning_rate': 1.7490494296577946e-05, 'epoch': 2.7376425855513307}
+EXCLUDED 3 at update 721
+{'loss': 1.0376, 'grad_norm': 5.4375, 'learning_rate': 1.723700887198986e-05, 'epoch': 2.741444866920152}
+EXCLUDED 1 at update 722
+{'loss': 1.1287, 'grad_norm': 5.8125, 'learning_rate': 1.6983523447401777e-05, 'epoch': 2.7452471482889735}
+{'loss': 1.0297, 'grad_norm': 5.21875, 'learning_rate': 1.673003802281369e-05, 'epoch': 2.7490494296577945}
+EXCLUDED 1 at update 724
+{'loss': 1.0744, 'grad_norm': 5.5625, 'learning_rate': 1.6476552598225604e-05, 'epoch': 2.752851711026616}
+EXCLUDED 1 at update 725
+{'loss': 1.1659, 'grad_norm': 5.0625, 'learning_rate': 1.6223067173637516e-05, 'epoch': 2.7566539923954374}
+{'loss': 1.1764, 'grad_norm': 5.5, 'learning_rate': 1.596958174904943e-05, 'epoch': 2.7604562737642584}
+{'loss': 1.0116, 'grad_norm': 4.875, 'learning_rate': 1.5716096324461343e-05, 'epoch': 2.76425855513308}
+EXCLUDED 1 at update 728
+{'loss': 0.9849, 'grad_norm': 5.71875, 'learning_rate': 1.546261089987326e-05, 'epoch': 2.7680608365019013}
+{'loss': 1.3007, 'grad_norm': 5.84375, 'learning_rate': 1.520912547528517e-05, 'epoch': 2.7718631178707227}
+{'loss': 0.9873, 'grad_norm': 4.40625, 'learning_rate': 1.4955640050697086e-05, 'epoch': 2.7756653992395437}
+EXCLUDED 1 at update 731
+{'loss': 1.2345, 'grad_norm': 6.21875, 'learning_rate': 1.4702154626109e-05, 'epoch': 2.779467680608365}
+{'loss': 1.1232, 'grad_norm': 5.28125, 'learning_rate': 1.4448669201520912e-05, 'epoch': 2.7832699619771866}
+{'loss': 1.111, 'grad_norm': 4.71875, 'learning_rate': 1.4195183776932827e-05, 'epoch': 2.7870722433460076}
+EXCLUDED 1 at update 734
+{'loss': 0.9041, 'grad_norm': 5.1875, 'learning_rate': 1.394169835234474e-05, 'epoch': 2.790874524714829}
+EXCLUDED 1 at update 735
+{'loss': 1.3261, 'grad_norm': 6.3125, 'learning_rate': 1.3688212927756656e-05, 'epoch': 2.7946768060836504}
+EXCLUDED 2 at update 736
+{'loss': 1.1121, 'grad_norm': 6.15625, 'learning_rate': 1.3434727503168568e-05, 'epoch': 2.7984790874524714}
+{'loss': 1.0532, 'grad_norm': 5.625, 'learning_rate': 1.3181242078580483e-05, 'epoch': 2.802281368821293}
+{'loss': 1.167, 'grad_norm': 5.5625, 'learning_rate': 1.2927756653992395e-05, 'epoch': 2.8060836501901143}
+{'loss': 1.0459, 'grad_norm': 4.625, 'learning_rate': 1.267427122940431e-05, 'epoch': 2.8098859315589353}
+EXCLUDED 1 at update 740
+{'loss': 1.027, 'grad_norm': 5.40625, 'learning_rate': 1.2420785804816224e-05, 'epoch': 2.8136882129277567}
+EXCLUDED 1 at update 741
+{'loss': 0.9302, 'grad_norm': 5.40625, 'learning_rate': 1.2167300380228138e-05, 'epoch': 2.817490494296578}
+EXCLUDED 1 at update 742
+{'loss': 1.0403, 'grad_norm': 5.0, 'learning_rate': 1.1913814955640051e-05, 'epoch': 2.821292775665399}
+{'loss': 1.2103, 'grad_norm': 5.875, 'learning_rate': 1.1660329531051965e-05, 'epoch': 2.8250950570342206}
+EXCLUDED 1 at update 744
+{'loss': 0.9295, 'grad_norm': 5.125, 'learning_rate': 1.1406844106463879e-05, 'epoch': 2.828897338403042}
+EXCLUDED 1 at update 745
+{'loss': 1.1496, 'grad_norm': 5.625, 'learning_rate': 1.1153358681875792e-05, 'epoch': 2.832699619771863}
+EXCLUDED 1 at update 746
+{'loss': 1.0597, 'grad_norm': 5.28125, 'learning_rate': 1.0899873257287708e-05, 'epoch': 2.8365019011406845}
+EXCLUDED 1 at update 747
+{'loss': 1.0875, 'grad_norm': 5.125, 'learning_rate': 1.064638783269962e-05, 'epoch': 2.840304182509506}
+EXCLUDED 1 at update 748
+{'loss': 0.9686, 'grad_norm': 5.5, 'learning_rate': 1.0392902408111533e-05, 'epoch': 2.844106463878327}
+EXCLUDED 1 at update 749
+{'loss': 0.9995, 'grad_norm': 5.625, 'learning_rate': 1.0139416983523447e-05, 'epoch': 2.8479087452471483}
+EXCLUDED 4 at update 750
+{'loss': 1.071, 'grad_norm': 6.65625, 'learning_rate': 9.885931558935362e-06, 'epoch': 2.8517110266159698}
+{'loss': 1.0031, 'grad_norm': 5.0, 'learning_rate': 9.632446134347276e-06, 'epoch': 2.8555133079847907}
+{'loss': 1.1379, 'grad_norm': 5.53125, 'learning_rate': 9.37896070975919e-06, 'epoch': 2.859315589353612}
+EXCLUDED 1 at update 753
+{'loss': 1.2672, 'grad_norm': 6.09375, 'learning_rate': 9.125475285171103e-06, 'epoch': 2.8631178707224336}
+EXCLUDED 1 at update 754
+{'loss': 1.1026, 'grad_norm': 5.28125, 'learning_rate': 8.871989860583017e-06, 'epoch': 2.8669201520912546}
+EXCLUDED 1 at update 755
+{'loss': 1.0351, 'grad_norm': 6.5625, 'learning_rate': 8.61850443599493e-06, 'epoch': 2.870722433460076}
+{'loss': 1.2119, 'grad_norm': 5.28125, 'learning_rate': 8.365019011406844e-06, 'epoch': 2.8745247148288975}
+EXCLUDED 1 at update 757
+{'loss': 1.2448, 'grad_norm': 5.6875, 'learning_rate': 8.111533586818758e-06, 'epoch': 2.8783269961977185}
+{'loss': 1.1745, 'grad_norm': 5.6875, 'learning_rate': 7.858048162230672e-06, 'epoch': 2.88212927756654}
+EXCLUDED 1 at update 759
+{'loss': 0.8588, 'grad_norm': 4.90625, 'learning_rate': 7.604562737642585e-06, 'epoch': 2.8859315589353614}
+{'loss': 1.0272, 'grad_norm': 4.9375, 'learning_rate': 7.3510773130545e-06, 'epoch': 2.8897338403041823}
+{'loss': 0.961, 'grad_norm': 5.25, 'learning_rate': 7.0975918884664134e-06, 'epoch': 2.893536121673004}
+EXCLUDED 2 at update 762
+{'loss': 1.1136, 'grad_norm': 5.9375, 'learning_rate': 6.844106463878328e-06, 'epoch': 2.897338403041825}
+EXCLUDED 3 at update 763
+{'loss': 0.9512, 'grad_norm': 5.5, 'learning_rate': 6.590621039290242e-06, 'epoch': 2.901140684410646}
+EXCLUDED 1 at update 764
+{'loss': 1.0985, 'grad_norm': 5.5625, 'learning_rate': 6.337135614702155e-06, 'epoch': 2.9049429657794676}
+EXCLUDED 1 at update 765
+{'loss': 0.9794, 'grad_norm': 5.46875, 'learning_rate': 6.083650190114069e-06, 'epoch': 2.908745247148289}
+{'loss': 0.8901, 'grad_norm': 4.53125, 'learning_rate': 5.8301647655259826e-06, 'epoch': 2.91254752851711}
+{'loss': 1.0775, 'grad_norm': 5.40625, 'learning_rate': 5.576679340937896e-06, 'epoch': 2.9163498098859315}
+{'loss': 1.0529, 'grad_norm': 5.4375, 'learning_rate': 5.32319391634981e-06, 'epoch': 2.920152091254753}
+{'loss': 0.9636, 'grad_norm': 4.5625, 'learning_rate': 5.0697084917617235e-06, 'epoch': 2.923954372623574}
+{'loss': 0.9929, 'grad_norm': 5.09375, 'learning_rate': 4.816223067173638e-06, 'epoch': 2.9277566539923954}
+EXCLUDED 1 at update 771
+{'loss': 1.2663, 'grad_norm': 5.53125, 'learning_rate': 4.562737642585552e-06, 'epoch': 2.931558935361217}
+{'loss': 1.1031, 'grad_norm': 5.65625, 'learning_rate': 4.309252217997465e-06, 'epoch': 2.935361216730038}
+EXCLUDED 2 at update 773
+{'loss': 1.0214, 'grad_norm': 5.34375, 'learning_rate': 4.055766793409379e-06, 'epoch': 2.9391634980988592}
+{'loss': 1.1038, 'grad_norm': 5.46875, 'learning_rate': 3.8022813688212926e-06, 'epoch': 2.9429657794676807}
+{'loss': 0.9102, 'grad_norm': 4.8125, 'learning_rate': 3.5487959442332067e-06, 'epoch': 2.9467680608365017}
+EXCLUDED 3 at update 776
+{'loss': 1.0201, 'grad_norm': 5.875, 'learning_rate': 3.295310519645121e-06, 'epoch': 2.950570342205323}
+EXCLUDED 2 at update 777
+{'loss': 0.9445, 'grad_norm': 5.1875, 'learning_rate': 3.0418250950570345e-06, 'epoch': 2.9543726235741445}
+{'loss': 1.0101, 'grad_norm': 5.0, 'learning_rate': 2.788339670468948e-06, 'epoch': 2.9581749049429655}
+EXCLUDED 1 at update 779
+{'loss': 1.2432, 'grad_norm': 5.875, 'learning_rate': 2.5348542458808618e-06, 'epoch': 2.961977186311787}
+EXCLUDED 2 at update 780
+{'loss': 1.3627, 'grad_norm': 6.46875, 'learning_rate': 2.281368821292776e-06, 'epoch': 2.9657794676806084}
+{'loss': 1.0475, 'grad_norm': 5.71875, 'learning_rate': 2.0278833967046895e-06, 'epoch': 2.9695817490494294}
+EXCLUDED 1 at update 782
+{'loss': 1.0154, 'grad_norm': 5.375, 'learning_rate': 1.7743979721166034e-06, 'epoch': 2.973384030418251}
+EXCLUDED 2 at update 783
+{'loss': 1.2652, 'grad_norm': 6.65625, 'learning_rate': 1.5209125475285172e-06, 'epoch': 2.9771863117870723}
+EXCLUDED 2 at update 784
+{'loss': 1.1481, 'grad_norm': 5.9375, 'learning_rate': 1.2674271229404309e-06, 'epoch': 2.9809885931558933}
+EXCLUDED 1 at update 785
+{'loss': 1.0368, 'grad_norm': 5.125, 'learning_rate': 1.0139416983523447e-06, 'epoch': 2.9847908745247147}
+{'loss': 1.0341, 'grad_norm': 4.6875, 'learning_rate': 7.604562737642586e-07, 'epoch': 2.988593155893536}
+{'loss': 0.7499, 'grad_norm': 4.65625, 'learning_rate': 5.069708491761724e-07, 'epoch': 2.9923954372623576}
+EXCLUDED 1 at update 788
+{'loss': 0.9573, 'grad_norm': 5.15625, 'learning_rate': 2.534854245880862e-07, 'epoch': 2.9961977186311786}
+EXCLUDED 1 at update 789
+{'loss': 1.1651, 'grad_norm': 8.4375, 'learning_rate': 0.0, 'epoch': 3.0}
+{'eval_train_loss': 1.1568294763565063, 'eval_train_runtime': 150.9726, 'eval_train_samples_per_second': 27.82, 'eval_train_steps_per_second': 3.477, 'epoch': 3.0}
+{'eval_val_loss': 4.943932056427002, 'eval_val_runtime': 24.122, 'eval_val_samples_per_second': 27.278, 'eval_val_steps_per_second': 3.441, 'epoch': 3.0}
+{'eval_test_loss': 5.047295093536377, 'eval_test_runtime': 14.1787, 'eval_test_samples_per_second': 26.871, 'eval_test_steps_per_second': 3.385, 'epoch': 3.0}
+/home/a-shangin/vla/OpenVla/.venv/lib/python3.10/site-packages/peft/utils/save_and_load.py:180: UserWarning: Setting `save_embedding_layers` to `True` as embedding layers found in `target_modules`.
+  warnings.warn("Setting `save_embedding_layers` to `True` as embedding layers found in `target_modules`.")
+{'train_runtime': 1597.396, 'train_samples_per_second': 7.888, 'train_steps_per_second': 0.494, 'train_loss': 1.9183267167614741, 'epoch': 3.0}
+/home/a-shangin/vla/OpenVla/.venv/lib/python3.10/site-packages/peft/utils/save_and_load.py:180: UserWarning: Setting `save_embedding_layers` to `True` as embedding layers found in `target_modules`.
+  warnings.warn("Setting `save_embedding_layers` to `True` as embedding layers found in `target_modules`.")
+MASK_FINISHED 2026-12-14T15:25:02+00:00

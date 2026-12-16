@@ -1,0 +1,15 @@
+{
+  "dataset": 1,
+  "train_scenes": 300,
+  "val_scenes": 30,
+  "train_samples": 5280,
+  "val_samples": 528,
+  "original": "/home/a-shangin/vla/OpenVla/study_20261214/runs/study-old-wrist/checkpoint-572",
+  "original_sha256": "52680a8caf168deba14e9e2a60b2a95125f218c195c408d6edeae4dd079dbe46",
+  "steps": 600,
+  "selected_step": 600,
+  "adapted_sha256": "7a50082778cc4bdc6bf13d9f7db21963dabbb33168bd7754fb9db58e8c1dc2dd",
+  "original_val_ce": 4.993559967387807,
+  "adapted_val_ce": 1.1071567047726025,
+  "seed": 4131
+}

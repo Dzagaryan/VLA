@@ -1,0 +1,51 @@
+{
+  "adapter": "/home/a-shangin/vla/OpenVla/study_20261214/runs/study-all-objects/checkpoint-282",
+  "sha256": "47bc4aaaa245b5f3cd255b2c515e40853643c2c78fb41237f4f74277882284fb",
+  "revision": "47a0ec7fc4ec123775a391911046cf33cf9ed83f",
+  "schema": {
+    "camera": "d405",
+    "horizon_ms": 100,
+    "max_age_ms": 20,
+    "action": [
+      "delta_j1_rad",
+      "delta_j2_rad",
+      "delta_j3_rad",
+      "delta_j4_rad",
+      "delta_j5_rad",
+      "delta_j6_rad",
+      "future_grip_pos_raw"
+    ],
+    "second_camera": "d435",
+    "max_view_lag_ms": 40,
+    "observation": "both",
+    "sources": {
+      "corn": "/home/a-shangin/vla/data_vla/fish_2_cam_more_things/kukuruz",
+      "fish": "/home/a-shangin/vla/data_vla/fish_2_cam_more_things/fish",
+      "pig": "/home/a-shangin/vla/data_vla/fish_2_cam_more_things/hru"
+    }
+  },
+  "stats": {
+    "q01": [
+      -0.07911158620269816,
+      -0.05846852994181004,
+      -0.06687333748771393,
+      -0.049667881721553835,
+      -0.0650079295831824,
+      -0.06909130190114833,
+      -560.0
+    ],
+    "q99": [
+      0.07000236377068937,
+      0.06741438955583219,
+      0.047158796388886814,
+      0.06048962121561948,
+      0.04685790162584296,
+      0.07044567740069596,
+      65937.2
+    ]
+  },
+  "steps": 80,
+  "model_hash": "b7d1f54fc235c74279a48a86fbc7a77d30873e499d37e5eefb1eee75bb89f9b9",
+  "inference_hash": "fe03a4c8797aa91dc2601cb44cf22598cfd20c5ed155dc3fe1d0462c74394f0c",
+  "design_hash": "f5e9a74b63f0b4dd42317d860b6644292e7c5df36530f35ee6bbac576ce23af4"
+}

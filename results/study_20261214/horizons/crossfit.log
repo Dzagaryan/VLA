@@ -1,0 +1,7 @@
+features torch.Size([5765, 4, 8192]) torch.Size([5765, 34816]) cuda
+fold 0 train/test 4429 1336 elapsed 0.4
+fold 1 train/test 4602 1163 elapsed 0.5
+fold 2 train/test 4826 939 elapsed 0.6
+fold 3 train/test 4193 1572 elapsed 0.8
+fold 4 train/test 5010 755 elapsed 0.9
+CROSSFIT_OK 22 5765

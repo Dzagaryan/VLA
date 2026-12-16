@@ -1,0 +1,80 @@
+<!DOCTYPE html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PiPER · Перенос на тарелку</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#122b3b;background:#f4f7f8;font:16px/1.5 "Segoe UI",Arial,sans-serif}
+header{background:#102333;color:#f5fbff;padding:42px 0 34px}main,header>div{width:min(94%,1370px);margin:auto}
+small{font-size:13px;font-weight:700;letter-spacing:2px;color:#08795f}header small{color:#71dfbd}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(34px,4vw,55px);letter-spacing:-.04em;margin:8px 0 12px;line-height:1.15}
+header p{max-width:895px;color:#d0dee7;font-size:17px}
+nav{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 0}a{color:#07567d;text-decoration:none;font-weight:600}a:hover{text-decoration:underline}
+nav a{border:1px solid #608093;border-radius:8px;padding:8px 15px;color:#fff;font-size:15px}nav a:first-child{color:#103044;background:#71dfbd;border-color:#71dfbd}
+section{padding:34px 0 45px;border-bottom:1px solid #c5d5dc}h2{font-size:30px;letter-spacing:-.025em}section p,footer{color:#405e6c}
+h3{margin:26px 0 12px;font-size:18px}article{border-radius:11px;overflow:hidden;background:white;box-shadow:0 2px 6px #19344a12}
+video{display:block;width:100%;aspect-ratio:16/9;background:#102333}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+article>div{padding:11px 15px 3px;display:flex;align-items:center;justify-content:space-between;gap:5px}
+article>div:last-child{padding:2px 15px 15px;color:#4b6677;font-size:14px}
+em{font-style:normal;color:#a23c18;font-weight:600}em.c0{color:#067257}code{font:14px "Segoe UI",sans-serif}footer{padding:25px 0 60px}
+@media(max-width:850px){.grid{grid-template-columns:1fr}header{padding-top:25px}main,header>div{width:91%}h2{font-size:24px}article>div{flex-wrap:wrap}}
+</style>
+<header><div><small>LIBERO &nbsp; / &nbsp; PiPER &nbsp; / &nbsp; OPENVLA-7B</small>
+<h1>Перенос на тарелку с крестом</h1>
+<p>У исходных адаптеров 0 попаданий в 150 попытках. Успешные переносы показаны для версии с дополнительной регрессией траектории, обученной в симуляции. Она работает в более узком диапазоне расстановок. Два ролика с пометкой «доп. серия» взяты за пределами первых 50 попыток.</p>
+<nav><a href="highlights.mp4">▶ Обзор · 1 мин 06 с</a><a href="report.pdf">Отчёт PDF</a><a href="#d1">Набор 01</a><a href="#d2">Набор 02</a><a href="#d3">Набор 03</a><a href="clips.csv">Список видео</a></nav></div></header>
+<main><section style="padding:21px 0"><p><b>Критерий попадания</b> — предмет отпущен и остановился на тарелке, а его центр ближе чем на 8,5 мм к кресту. Это 5% диаметра тарелки. Синяя линия показывает захват, оранжевая — предмет. Каждое видео воспроизводит положения из физической симуляции.</p></section><section id="d1"><small>НАБОР  01</small><h2>Рыба · камера на захвате</h2><p>Исходная OpenVLA — 0/50, среднее расстояние 382,3 мм. С регрессией в упрощённых сценах — 2/50, 52,6 мм.</p><h3>Попадания с регрессией</h3><div class="grid"><article><video controls playsinline preload="none" poster="movies/adapt1_4008.jpg" src="movies/adapt1_4008.mp4" aria-label="Рыба adapt1_4008"></video>
+                <div><strong>Рыба</strong><em class="c0">3,3 мм · 1,9%</em></div>
+                <div><code>adapt1_4008</code><a href="movies/adapt1_4008.mp4" download>MP4 ↓</a></div></article><article><video controls playsinline preload="none" poster="movies/adapt1_4011.jpg" src="movies/adapt1_4011.mp4" aria-label="Рыба adapt1_4011"></video>
+                <div><strong>Рыба</strong><em class="c0">3,3 мм · 2,0%</em></div>
+                <div><code>adapt1_4011</code><a href="movies/adapt1_4011.mp4" download>MP4 ↓</a></div></article><article><video controls playsinline preload="none" poster="movies/more1_5000.jpg" src="movies/more1_5000.mp4" aria-label="Рыба more1_5000"></video>
+                <div><strong>Рыба</strong><em class="c0">2,4 мм · 1,4%</em></div>
+                <div><code>more1_5000 · доп. серия</code><a href="movies/more1_5000.mp4" download>MP4 ↓</a></div></article></div><h3>Промахи с регрессией</h3><div class="grid"><article><video controls playsinline preload="none" poster="movies/adapt1_4015.jpg" src="movies/adapt1_4015.mp4" aria-label="Рыба adapt1_4015"></video>
+                <div><strong>Рыба</strong><em class="c1">9,8 мм · 5,8%</em></div>
+                <div><code>adapt1_4015</code><a href="movies/adapt1_4015.mp4" download>MP4 ↓</a></div></article><article><video controls playsinline preload="none" poster="movies/adapt1_4037.jpg" src="movies/adapt1_4037.mp4" aria-label="Рыба adapt1_4037"></video>
+                <div><strong>Рыба</strong><em class="c1">30,0 мм · 17,7%</em></div>
+                <div><code>adapt1_4037</code><a href="movies/adapt1_4037.mp4" download>MP4 ↓</a></div></article><article><video controls playsinline preload="none" poster="movies/adapt1_4047.jpg" src="movies/adapt1_4047.mp4" aria-label="Рыба adapt1_4047"></video>
+                <div><strong>Рыба</strong><em class="c1">53,2 мм · 31,3%</em></div>
+                <div><code>adapt1_4047</code><a href="movies/adapt1_4047.mp4" download>MP4 ↓</a></div></article></div><h3>Исходная OpenVLA · промахи</h3><div class="grid"><article><video controls playsinline preload="none" poster="movies/d1_020.jpg" src="movies/d1_020.mp4" aria-label="Рыба d1_020"></video>
+                <div><strong>Рыба</strong><em class="c2">348,2 мм · 204,8%</em></div>
+                <div><code>d1_020</code><a href="movies/d1_020.mp4" download>MP4 ↓</a></div></article><article><video controls playsinline preload="none" poster="movies/d1_026.jpg" src="movies/d1_026.mp4" aria-label="Рыба d1_026"></video>
+                <div><strong>Рыба</strong><em class="c2">314,7 мм · 185,1%</em></div>
+                <div><code>d1_026</code><a href="movies/d1_026.mp4" download>MP4 ↓</a></div></article><article><video controls playsinline preload="none" poster="movies/d1_034.jpg" src="movies/d1_034.mp4" aria-label="Рыба d1_034"></video>
+                <div><strong>Рыба</strong><em class="c2">336,0 мм · 197,7%</em></div>
+                <div><code>d1_034</code><a href="movies/d1_034.mp4" download>MP4 ↓</a></div></article></div></section><section id="d2"><small>НАБОР  02</small><h2>Рыба · две камеры</h2><p>Исходная OpenVLA — 0/50, среднее расстояние 369,7 мм. С регрессией в упрощённых сценах — 2/50, 44,7 мм.</p><h3>Попадания с регрессией</h3><div class="grid"><article><video controls playsinline preload="none" poster="movies/adapt2_4023.jpg" src="movies/adapt2_4023.mp4" aria-label="Рыба adapt2_4023"></video>
+                <div><strong>Рыба</strong><em class="c0">3,6 мм · 2,1%</em></div>
+                <div><code>adapt2_4023</code><a href="movies/adapt2_4023.mp4" download>MP4 ↓</a></div></article><article><video controls playsinline preload="none" poster="movies/adapt2_4038.jpg" src="movies/adapt2_4038.mp4" aria-label="Рыба adapt2_4038"></video>
+                <div><strong>Рыба</strong><em class="c0">2,5 мм · 1,5%</em></div>
+                <div><code>adapt2_4038</code><a href="movies/adapt2_4038.mp4" download>MP4 ↓</a></div></article><article><video controls playsinline preload="none" poster="movies/more2_5009.jpg" src="movies/more2_5009.mp4" aria-label="Рыба more2_5009"></video>
+                <div><strong>Рыба</strong><em class="c0">0,9 мм · 0,5%</em></div>
+                <div><code>more2_5009 · доп. серия</code><a href="movies/more2_5009.mp4" download>MP4 ↓</a></div></article></div><h3>Промахи с регрессией</h3><div class="grid"><article><video controls playsinline preload="none" poster="movies/adapt2_4006.jpg" src="movies/adapt2_4006.mp4" aria-label="Рыба adapt2_4006"></video>
+                <div><strong>Рыба</strong><em class="c1">8,6 мм · 5,1%</em></div>
+                <div><code>adapt2_4006</code><a href="movies/adapt2_4006.mp4" download>MP4 ↓</a></div></article><article><video controls playsinline preload="none" poster="movies/adapt2_4014.jpg" src="movies/adapt2_4014.mp4" aria-label="Рыба adapt2_4014"></video>
+                <div><strong>Рыба</strong><em class="c1">156,8 мм · 92,3%</em></div>
+                <div><code>adapt2_4014</code><a href="movies/adapt2_4014.mp4" download>MP4 ↓</a></div></article><article><video controls playsinline preload="none" poster="movies/adapt2_4035.jpg" src="movies/adapt2_4035.mp4" aria-label="Рыба adapt2_4035"></video>
+                <div><strong>Рыба</strong><em class="c1">16,1 мм · 9,5%</em></div>
+                <div><code>adapt2_4035</code><a href="movies/adapt2_4035.mp4" download>MP4 ↓</a></div></article></div><h3>Исходная OpenVLA · промахи</h3><div class="grid"><article><video controls playsinline preload="none" poster="movies/d2_001.jpg" src="movies/d2_001.mp4" aria-label="Рыба d2_001"></video>
+                <div><strong>Рыба</strong><em class="c2">370,8 мм · 218,1%</em></div>
+                <div><code>d2_001</code><a href="movies/d2_001.mp4" download>MP4 ↓</a></div></article><article><video controls playsinline preload="none" poster="movies/d2_034.jpg" src="movies/d2_034.mp4" aria-label="Рыба d2_034"></video>
+                <div><strong>Рыба</strong><em class="c2">314,9 мм · 185,2%</em></div>
+                <div><code>d2_034</code><a href="movies/d2_034.mp4" download>MP4 ↓</a></div></article><article><video controls playsinline preload="none" poster="movies/d2_048.jpg" src="movies/d2_048.mp4" aria-label="Рыба d2_048"></video>
+                <div><strong>Рыба</strong><em class="c2">321,9 мм · 189,3%</em></div>
+                <div><code>d2_048</code><a href="movies/d2_048.mp4" download>MP4 ↓</a></div></article></div></section><section id="d3"><small>НАБОР  03</small><h2>Три предмета · две камеры</h2><p>Исходная OpenVLA — 0/50, среднее расстояние 357,2 мм. С регрессией в упрощённых сценах — 14/50, 32,1 мм.</p><h3>Попадания с регрессией</h3><div class="grid"><article><video controls playsinline preload="none" poster="movies/adapt3_4020.jpg" src="movies/adapt3_4020.mp4" aria-label="Рыба adapt3_4020"></video>
+                <div><strong>Рыба</strong><em class="c0">3,4 мм · 2,0%</em></div>
+                <div><code>adapt3_4020</code><a href="movies/adapt3_4020.mp4" download>MP4 ↓</a></div></article><article><video controls playsinline preload="none" poster="movies/adapt3_4021.jpg" src="movies/adapt3_4021.mp4" aria-label="Свинка adapt3_4021"></video>
+                <div><strong>Свинка</strong><em class="c0">1,0 мм · 0,6%</em></div>
+                <div><code>adapt3_4021</code><a href="movies/adapt3_4021.mp4" download>MP4 ↓</a></div></article><article><video controls playsinline preload="none" poster="movies/adapt3_4004.jpg" src="movies/adapt3_4004.mp4" aria-label="Кукуруза adapt3_4004"></video>
+                <div><strong>Кукуруза</strong><em class="c0">5,3 мм · 3,1%</em></div>
+                <div><code>adapt3_4004</code><a href="movies/adapt3_4004.mp4" download>MP4 ↓</a></div></article></div><h3>Промахи с регрессией</h3><div class="grid"><article><video controls playsinline preload="none" poster="movies/adapt3_4032.jpg" src="movies/adapt3_4032.mp4" aria-label="Рыба adapt3_4032"></video>
+                <div><strong>Рыба</strong><em class="c1">31,3 мм · 18,4%</em></div>
+                <div><code>adapt3_4032</code><a href="movies/adapt3_4032.mp4" download>MP4 ↓</a></div></article><article><video controls playsinline preload="none" poster="movies/adapt3_4012.jpg" src="movies/adapt3_4012.mp4" aria-label="Свинка adapt3_4012"></video>
+                <div><strong>Свинка</strong><em class="c1">37,5 мм · 22,1%</em></div>
+                <div><code>adapt3_4012</code><a href="movies/adapt3_4012.mp4" download>MP4 ↓</a></div></article><article><video controls playsinline preload="none" poster="movies/adapt3_4034.jpg" src="movies/adapt3_4034.mp4" aria-label="Кукуруза adapt3_4034"></video>
+                <div><strong>Кукуруза</strong><em class="c1">51,7 мм · 30,4%</em></div>
+                <div><code>adapt3_4034</code><a href="movies/adapt3_4034.mp4" download>MP4 ↓</a></div></article></div><h3>Исходная OpenVLA · промахи</h3><div class="grid"><article><video controls playsinline preload="none" poster="movies/d3_016.jpg" src="movies/d3_016.mp4" aria-label="Рыба d3_016"></video>
+                <div><strong>Рыба</strong><em class="c2">360,1 мм · 211,8%</em></div>
+                <div><code>d3_016</code><a href="movies/d3_016.mp4" download>MP4 ↓</a></div></article><article><video controls playsinline preload="none" poster="movies/d3_044.jpg" src="movies/d3_044.mp4" aria-label="Свинка d3_044"></video>
+                <div><strong>Свинка</strong><em class="c2">541,4 мм · 318,5%</em></div>
+                <div><code>d3_044</code><a href="movies/d3_044.mp4" download>MP4 ↓</a></div></article><article><video controls playsinline preload="none" poster="movies/d3_006.jpg" src="movies/d3_006.mp4" aria-label="Кукуруза d3_006"></video>
+                <div><strong>Кукуруза</strong><em class="c2">389,0 мм · 228,8%</em></div>
+                <div><code>d3_006</code><a href="movies/d3_006.mp4" download>MP4 ↓</a></div></article></div></section>
+<footer>По 50 попыток на набор &nbsp; · &nbsp; <a href="trials/episodes.csv">Исходная модель</a> &nbsp; · &nbsp; <a href="adapted/episodes.csv">С регрессией</a> &nbsp; · &nbsp; <a href="gallery/episodes.csv">Дополнительный отбор</a></footer>
+</main><script>document.addEventListener('play',e=>document.querySelectorAll('video').forEach(v=>{if(v!==e.target)v.pause()}),true)</script></html>

@@ -1,0 +1,198 @@
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /home/a-shangin/miniconda3/envs/turbovla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/home/a-shangin/vla/OpenVla/.venv/lib/python3.10/site-packages/matplotlib/_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'
+  ParserElement.enablePackrat()
+/home/a-shangin/vla/OpenVla/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+<frozen importlib._bootstrap>:283: DeprecationWarning: the load_module() method is deprecated and slated for removal in Python 3.12; use exec_module() instead
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  7.24it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  9.70it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  9.37it/s]
+VALIDATION 2 0 3.798473014976039
+`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+UPDATE 2 25 2.61967080116272
+UPDATE 2 50 2.2247911524772643
+UPDATE 2 75 2.036924066543579
+UPDATE 2 100 1.9152932596206664
+UPDATE 2 125 1.8298928813934325
+UPDATE 2 150 1.7628013849258424
+VALIDATION 2 150 1.318881117033236
+/home/a-shangin/vla/OpenVla/.venv/lib/python3.10/site-packages/peft/utils/save_and_load.py:180: UserWarning: Setting `save_embedding_layers` to `True` as embedding layers found in `target_modules`.
+  warnings.warn("Setting `save_embedding_layers` to `True` as embedding layers found in `target_modules`.")
+UPDATE 2 175 1.6949143031665257
+UPDATE 2 200 1.6404029422998427
+UPDATE 2 225 1.595590070883433
+UPDATE 2 250 1.5607461655139923
+UPDATE 2 275 1.5281311642039905
+UPDATE 2 300 1.5025611919164659
+VALIDATION 2 300 1.1120627802429777
+UPDATE 2 325 1.4769957489233752
+UPDATE 2 350 1.4520231255463192
+UPDATE 2 375 1.4306491190592447
+UPDATE 2 400 1.4127590236067773
+UPDATE 2 425 1.3978878472833072
+UPDATE 2 450 1.3832208364539675
+VALIDATION 2 450 1.0362885368592811
+UPDATE 2 475 1.3670131411050495
+UPDATE 2 500 1.353431730866432
+UPDATE 2 525 1.3407291974340165
+UPDATE 2 550 1.3238804162632336
+UPDATE 2 575 1.311494598906973
+UPDATE 2 600 1.2970161168773968
+VALIDATION 2 600 0.9780580681381803
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  6.42it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00,  8.03it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  8.61it/s]
+START pick up the fish from its plate and place it on the plate marked with a cross 25 adapt2_4000
+SINGLE vs BATCH [-6.70000000e-04  4.28000000e-03 -2.45000000e-03 -1.30000000e-04
+  3.70000000e-04 -2.14000000e-03  6.49727647e+04] [-6.70000000e-04  4.28000000e-03 -2.45000000e-03 -1.30000000e-04
+  3.70000000e-04 -2.14000000e-03  6.49727647e+04] [31880 31859 31889 31863 31866 31858 31749]
+step 0 sec 3.8 lift 0.01 grasped 0
+step 10 sec 32.8 lift 0.01 grasped 0
+step 20 sec 61.9 lift 0.01 grasped 0
+step 30 sec 90.7 lift 0.01 grasped 0
+step 40 sec 119.6 lift 5.71 grasped 12
+step 50 sec 147.7 lift 5.71 grasped 21
+step 60 sec 167.8 lift 19.27 grasped 22
+step 70 sec 183.4 lift 40.47 grasped 23
+step 80 sec 200.0 lift 40.47 grasped 24
+FINISH adapt2_4000 258.2 0.3 False
+FINISH adapt2_4001 272.1 0.0 False
+FINISH adapt2_4002 274.9 1.7 False
+FINISH adapt2_4003 265.6 0.2 False
+FINISH adapt2_4004 261.3 0.0 False
+FINISH adapt2_4005 279.1 0.0 False
+FINISH adapt2_4006 257.2 0.3 False
+FINISH adapt2_4007 265.3 0.0 False
+FINISH adapt2_4008 270.3 0.2 False
+FINISH adapt2_4009 418.7 19.3 False
+FINISH adapt2_4010 257.9 0.0 False
+FINISH adapt2_4011 270.0 0.0 False
+FINISH adapt2_4012 273.1 0.2 False
+FINISH adapt2_4013 276.3 0.0 False
+FINISH adapt2_4014 270.6 1.9 False
+FINISH adapt2_4015 40.1 40.5 False
+FINISH adapt2_4016 292.2 5.7 False
+FINISH adapt2_4017 259.7 0.2 False
+FINISH adapt2_4018 275.0 0.0 False
+FINISH adapt2_4019 279.2 0.0 False
+FINISH adapt2_4020 274.2 0.0 False
+FINISH adapt2_4021 275.1 0.0 False
+FINISH adapt2_4022 257.2 0.0 False
+FINISH adapt2_4023 275.8 0.1 False
+FINISH adapt2_4024 272.1 0.3 False
+START pick up the fish from its plate and place it on the plate marked with a cross 25 adapt2_4025
+SINGLE vs BATCH [ 1.21000000e-03  4.28000000e-03 -2.45000000e-03 -1.30000000e-04
+  3.70000000e-04  2.61000000e-03  6.49727647e+04] [ 1.21000000e-03  4.28000000e-03 -2.45000000e-03 -1.30000000e-04
+  3.70000000e-04  2.61000000e-03  6.49727647e+04] [31878 31859 31889 31863 31866 31855 31749]
+step 0 sec 222.8 lift 0.27 grasped 0
+step 10 sec 251.5 lift 0.27 grasped 0
+step 20 sec 280.2 lift 0.27 grasped 0
+step 30 sec 308.9 lift 0.27 grasped 0
+step 40 sec 337.7 lift 6.26 grasped 8
+step 50 sec 366.3 lift 6.26 grasped 17
+step 60 sec 392.2 lift 6.26 grasped 21
+step 70 sec 411.2 lift 31.25 grasped 22
+step 80 sec 436.4 lift 43.65 grasped 22
+FINISH adapt2_4025 288.6 6.3 False
+FINISH adapt2_4026 254.5 0.3 False
+FINISH adapt2_4027 263.5 0.0 False
+FINISH adapt2_4028 253.7 0.0 False
+FINISH adapt2_4029 270.8 2.3 False
+FINISH adapt2_4030 264.4 0.0 False
+FINISH adapt2_4031 275.8 0.7 False
+FINISH adapt2_4032 273.2 0.0 False
+FINISH adapt2_4033 278.1 6.2 False
+FINISH adapt2_4034 271.5 0.0 False
+FINISH adapt2_4035 263.9 0.0 False
+FINISH adapt2_4036 262.2 0.0 False
+FINISH adapt2_4037 277.3 6.2 False
+FINISH adapt2_4038 252.8 0.0 False
+FINISH adapt2_4039 267.8 0.1 False
+FINISH adapt2_4040 280.2 0.3 False
+FINISH adapt2_4041 284.7 0.0 False
+FINISH adapt2_4042 269.2 0.0 False
+FINISH adapt2_4043 268.0 0.9 False
+FINISH adapt2_4044 275.7 0.0 False
+FINISH adapt2_4045 274.0 43.7 False
+FINISH adapt2_4046 265.8 0.2 False
+FINISH adapt2_4047 293.8 5.7 False
+FINISH adapt2_4048 264.0 4.1 False
+FINISH adapt2_4049 270.9 0.3 False
+COMPLETE 1
+START pick up the fish from its plate and place it on the plate marked with a cross 25 d2_001
+SINGLE vs BATCH [-1.28800000e-02  5.83100000e-02 -3.41000000e-02 -1.30000000e-04
+  4.47000000e-03 -3.38200000e-02  6.49727647e+04] [-1.38200000e-02  5.71200000e-02 -3.41000000e-02 -1.30000000e-04
+  4.47000000e-03 -3.38200000e-02  6.49727647e+04] [31894 31770 31933 31863 31860 31878 31749]
+step 0 sec 3.6 lift 0.27 grasped 0
+step 10 sec 32.4 lift 0.27 grasped 0
+step 20 sec 61.0 lift 0.27 grasped 0
+step 30 sec 86.2 lift 7.78 grasped 0
+step 40 sec 105.3 lift 47.86 grasped 1
+step 50 sec 125.6 lift 48.62 grasped 1
+step 60 sec 144.6 lift 48.62 grasped 2
+step 70 sec 168.2 lift 48.62 grasped 2
+FINISH d2_001 356.9 5.2 False
+FINISH d2_002 339.3 0.0 False
+FINISH d2_003 266.0 9.3 False
+FINISH d2_004 428.2 0.2 False
+FINISH d2_005 431.4 8.6 False
+FINISH d2_006 397.5 0.0 False
+FINISH d2_007 420.9 0.0 False
+FINISH d2_008 359.5 0.1 False
+FINISH d2_009 287.6 0.0 False
+FINISH d2_010 352.7 0.0 False
+FINISH d2_011 249.0 0.0 False
+FINISH d2_012 421.4 0.3 False
+FINISH d2_013 336.8 0.0 False
+FINISH d2_014 436.3 0.0 False
+FINISH d2_015 378.0 48.6 False
+FINISH d2_016 358.4 0.0 False
+FINISH d2_017 350.9 15.8 False
+FINISH d2_018 378.5 0.0 False
+FINISH d2_019 364.2 0.0 False
+FINISH d2_020 386.9 0.0 False
+FINISH d2_021 271.6 5.6 False
+FINISH d2_022 307.1 0.3 False
+FINISH d2_023 372.8 0.0 False
+FINISH d2_024 419.7 0.0 False
+FINISH d2_025 456.3 43.3 False
+START pick up the fish from its plate and place it on the plate marked with a cross 25 d2_026
+SINGLE vs BATCH [-1.10000000e-02  5.53400000e-02 -3.26700000e-02 -1.30000000e-04
+  3.78000000e-03 -2.59000000e-02  6.49727647e+04] [-1.10000000e-02  5.53400000e-02 -3.26700000e-02 -1.30000000e-04
+  3.78000000e-03 -2.59000000e-02  3.69807255e+04] [31891 31773 31931 31863 31861 31873 31856]
+step 0 sec 199.6 lift 0.29 grasped 0
+step 10 sec 229.8 lift 0.29 grasped 0
+step 20 sec 260.1 lift 0.29 grasped 0
+step 30 sec 290.3 lift 47.93 grasped 1
+step 40 sec 320.6 lift 47.93 grasped 1
+step 50 sec 350.8 lift 47.93 grasped 1
+step 60 sec 381.2 lift 47.93 grasped 1
+step 70 sec 411.6 lift 47.93 grasped 1
+FINISH d2_026 358.6 0.2 False
+FINISH d2_027 368.5 47.9 False
+FINISH d2_028 322.5 0.3 False
+FINISH d2_029 342.5 0.0 False
+FINISH d2_030 325.8 0.0 False
+FINISH d2_031 322.4 0.0 False
+FINISH d2_032 448.1 0.0 False
+FINISH d2_033 362.3 46.9 False
+FINISH d2_034 314.9 0.0 False
+FINISH d2_035 453.0 0.0 False
+FINISH d2_036 326.6 0.0 False
+FINISH d2_037 398.4 0.0 False
+FINISH d2_038 277.5 0.0 False
+FINISH d2_039 426.3 45.1 False
+FINISH d2_040 364.3 0.0 False
+FINISH d2_041 348.3 0.0 False
+FINISH d2_042 451.0 0.0 False
+FINISH d2_043 309.7 5.1 False
+FINISH d2_044 310.1 0.0 False
+FINISH d2_045 474.5 0.0 False
+FINISH d2_046 359.0 0.0 False
+FINISH d2_047 454.0 0.0 False
+FINISH d2_048 321.9 0.2 False
+FINISH d2_049 417.2 0.0 False
+FINISH d2_050 338.0 0.0 False
+COMPLETE 1
+TRAINING_COMPLETE 2

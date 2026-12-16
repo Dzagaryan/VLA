@@ -1,0 +1,154 @@
+2026-12-14 15:25:08.293950 teacher study-paired-both 1 d3e85d7f1dba182cce8726981c08160f2ccbbbd51150cfdd98160dd9c5b6618b
+/home/a-shangin/vla/OpenVla/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  6.76it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 10.54it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  9.97it/s]
+2026-12-14 15:25:37.319790 CE study-paired-both 1 val 658 3.3792439 3.379243850708008 diff 0.0
+2026-12-14 15:25:51.324857 CE study-paired-both 1 test 381 3.35674 3.3567399978637695 diff 0.0
+2026-12-14 15:26:34.589368 study-paired-both 1 train 150 525
+2026-12-14 15:27:17.508396 study-paired-both 1 train 300 525
+2026-12-14 15:28:00.416084 study-paired-both 1 train 450 525
+2026-12-14 15:28:21.910954 CE study-paired-both 1 train 4200 1.9349731 1.9349730014801025 diff 1.1920928955078125e-07
+2026-12-14 15:28:22.031797 DONE teacher study-paired-both 1
+2026-12-14 15:28:25.753110 teacher study-paired-both 2 ad057e2681dfaf64906a5fb582fe5a5533268ab689cb8d360c18f86716016e84
+/home/a-shangin/vla/OpenVla/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  7.23it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 10.78it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 10.26it/s]
+2026-12-14 15:28:54.871823 CE study-paired-both 2 val 658 3.7729719 3.7729721069335938 diff 2.384185791015625e-07
+2026-12-14 15:29:08.898145 CE study-paired-both 2 test 381 4.0802417 4.080241680145264 diff 0.0
+2026-12-14 15:29:52.202284 study-paired-both 2 train 150 525
+2026-12-14 15:30:35.159372 study-paired-both 2 train 300 525
+2026-12-14 15:31:18.110685 study-paired-both 2 train 450 525
+2026-12-14 15:31:39.670163 CE study-paired-both 2 train 4200 1.2778575 1.2778576612472534 diff 1.1920928955078125e-07
+2026-12-14 15:31:39.785413 DONE teacher study-paired-both 2
+2026-12-14 15:31:43.516901 teacher study-paired-both 3 ef70080f6a6db43f79ab641caf8524dcdcdf8cd1f09579a6bd03cec60d7e1243
+/home/a-shangin/vla/OpenVla/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  7.16it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 10.68it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 10.17it/s]
+2026-12-14 15:32:12.588108 CE study-paired-both 3 val 658 4.9559937 4.95599365234375 diff 0.0
+2026-12-14 15:32:26.650012 CE study-paired-both 3 test 381 5.1934 5.1934003829956055 diff 4.76837158203125e-07
+2026-12-14 15:33:09.981347 study-paired-both 3 train 150 525
+2026-12-14 15:33:52.969533 study-paired-both 3 train 300 525
+2026-12-14 15:34:35.950212 study-paired-both 3 train 450 525
+2026-12-14 15:34:57.514915 CE study-paired-both 3 train 4200 0.8277778 0.8277778029441833 diff 0.0
+2026-12-14 15:34:57.626080 DONE teacher study-paired-both 3
+2026-12-14 15:35:01.274139 teacher control-lr5e5 1 a47022ae94d8fbd6fcde383a82a12d8490526d1f957e6bc1eba12ae7d8afc229
+/home/a-shangin/vla/OpenVla/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  7.45it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 11.06it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 10.54it/s]
+2026-12-14 15:35:30.286389 CE control-lr5e5 1 val 658 3.33899 3.3389899730682373 diff 0.0
+2026-12-14 15:35:44.327434 CE control-lr5e5 1 test 381 3.504032 3.5040318965911865 diff 0.0
+2026-12-14 15:36:27.555385 control-lr5e5 1 train 150 525
+2026-12-14 15:37:10.450457 control-lr5e5 1 train 300 525
+2026-12-14 15:37:53.346940 control-lr5e5 1 train 450 525
+2026-12-14 15:38:14.834771 CE control-lr5e5 1 train 4200 2.4571967 2.4571967124938965 diff 0.0
+2026-12-14 15:38:14.960096 DONE teacher control-lr5e5 1
+2026-12-14 15:38:18.462803 teacher control-lr5e5 2 9496ac5a0a1d63eddb666cd97aa2fe1663dbbabcc30aa2028deb0f9fd726afc1
+/home/a-shangin/vla/OpenVla/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  7.02it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 10.83it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 10.26it/s]
+2026-12-14 15:38:47.460877 CE control-lr5e5 2 val 658 3.4046936 3.404693841934204 diff 2.384185791015625e-07
+2026-12-14 15:39:01.446209 CE control-lr5e5 2 test 381 3.6922908 3.6922905445098877 diff 2.384185791015625e-07
+2026-12-14 15:39:44.670153 control-lr5e5 2 train 150 525
+2026-12-14 15:40:27.540367 control-lr5e5 2 train 300 525
+2026-12-14 15:41:10.414257 control-lr5e5 2 train 450 525
+2026-12-14 15:41:31.923771 CE control-lr5e5 2 train 4200 2.0349433 2.0349433422088623 diff 0.0
+2026-12-14 15:41:32.044267 DONE teacher control-lr5e5 2
+2026-12-14 15:41:35.628570 teacher control-lr5e5 3 5ad0ffee2439036091f1fe83998044b1fd5e7d2e5ecd9cb2baea4a9be94b7cb4
+/home/a-shangin/vla/OpenVla/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  7.63it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 11.41it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 10.86it/s]
+2026-12-14 15:42:04.594625 CE control-lr5e5 3 val 658 3.5448887 3.544889211654663 diff 4.76837158203125e-07
+2026-12-14 15:42:18.644293 CE control-lr5e5 3 test 381 3.7695005 3.769500494003296 diff 0.0
+2026-12-14 15:43:01.921420 control-lr5e5 3 train 150 525
+2026-12-14 15:43:44.864179 control-lr5e5 3 train 300 525
+2026-12-14 15:44:27.800791 control-lr5e5 3 train 450 525
+2026-12-14 15:44:49.315290 CE control-lr5e5 3 train 4200 1.9090377 1.9090375900268555 diff 1.1920928955078125e-07
+2026-12-14 15:44:49.434204 DONE teacher control-lr5e5 3
+2026-12-14 15:44:52.926686 teacher control-mask 1 7d3115253398f747ab7e59dfebf6a6be7bbcaed5b883b5af589c6c8995b69c86
+/home/a-shangin/vla/OpenVla/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  7.41it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 11.06it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 10.53it/s]
+2026-12-14 15:45:22.020032 CE control-mask 1 val 658 3.305529 3.3055291175842285 diff 0.0
+2026-12-14 15:45:36.045548 CE control-mask 1 test 381 3.4428916 3.4428913593292236 diff 2.384185791015625e-07
+2026-12-14 15:46:19.392124 control-mask 1 train 150 525
+2026-12-14 15:47:02.371121 control-mask 1 train 300 525
+2026-12-14 15:47:45.344368 control-mask 1 train 450 525
+2026-12-14 15:48:06.871408 CE control-mask 1 train 4200 2.0747173 2.0747172832489014 diff 0.0
+2026-12-14 15:48:06.993355 DONE teacher control-mask 1
+2026-12-14 15:48:10.468020 teacher control-mask 2 05487a600a6a521bb6c0ce134c914f7baed9b71db1a7bf2dbc8627a3e26ee908
+/home/a-shangin/vla/OpenVla/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  7.42it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 10.95it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 10.44it/s]
+2026-12-14 15:48:39.515494 CE control-mask 2 val 658 3.7337818 3.7337818145751953 diff 0.0
+2026-12-14 15:48:53.530841 CE control-mask 2 test 381 3.9715316 3.971531629562378 diff 0.0
+2026-12-14 15:49:36.805771 control-mask 2 train 150 525
+2026-12-14 15:50:19.762084 control-mask 2 train 300 525
+2026-12-14 15:51:02.718870 control-mask 2 train 450 525
+2026-12-14 15:51:24.238099 CE control-mask 2 train 4200 1.4949266 1.4949265718460083 diff 0.0
+2026-12-14 15:51:24.356405 DONE teacher control-mask 2
+2026-12-14 15:51:27.873031 teacher control-mask 3 e4318289f0cb847b3954df2e7d6a8bd49698088e2b6ecf0b0abc599a126f7dce
+/home/a-shangin/vla/OpenVla/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  7.02it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 10.77it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 10.22it/s]
+2026-12-14 15:51:56.971971 CE control-mask 3 val 658 4.943932 4.943932056427002 diff 0.0
+2026-12-14 15:52:11.123294 CE control-mask 3 test 381 5.0472946 5.047295093536377 diff 4.76837158203125e-07
+2026-12-14 15:52:54.396009 control-mask 3 train 150 525
+2026-12-14 15:53:37.330533 control-mask 3 train 300 525
+2026-12-14 15:54:20.261114 control-mask 3 train 450 525
+2026-12-14 15:54:41.767826 CE control-mask 3 train 4200 1.1568295 1.1568294763565063 diff 0.0
+2026-12-14 15:54:41.878301 DONE teacher control-mask 3
+2026-12-14 15:54:45.372487 generate control-lr5e5 1 a47022ae94d8fbd6fcde383a82a12d8490526d1f957e6bc1eba12ae7d8afc229
+/home/a-shangin/vla/OpenVla/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  7.23it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 10.90it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 10.37it/s]
+2026-12-14 15:55:56.771116 predict control-lr5e5 1 test 200
+2026-12-14 15:57:19.657493 predict control-lr5e5 1 val 200
+2026-12-14 15:58:03.103289 predict control-lr5e5 1 val 400
+2026-12-14 15:58:46.713346 predict control-lr5e5 1 val 600
+2026-12-14 15:58:59.311781 DONE generate control-lr5e5 1
+2026-12-14 15:59:02.913595 generate control-lr5e5 2 9496ac5a0a1d63eddb666cd97aa2fe1663dbbabcc30aa2028deb0f9fd726afc1
+/home/a-shangin/vla/OpenVla/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  6.75it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 10.34it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  9.81it/s]
+2026-12-14 16:00:12.845644 predict control-lr5e5 2 test 200
+2026-12-14 16:01:34.817098 predict control-lr5e5 2 val 200
+2026-12-14 16:02:17.840229 predict control-lr5e5 2 val 400
+2026-12-14 16:03:00.963918 predict control-lr5e5 2 val 600
+2026-12-14 16:03:13.481479 DONE generate control-lr5e5 2
+2026-12-14 16:03:17.264800 generate control-lr5e5 3 5ad0ffee2439036091f1fe83998044b1fd5e7d2e5ecd9cb2baea4a9be94b7cb4
+/home/a-shangin/vla/OpenVla/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  7.28it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 10.94it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 10.41it/s]
+2026-12-14 16:04:27.337806 predict control-lr5e5 3 test 200
+2026-12-14 16:05:49.528031 predict control-lr5e5 3 val 200
+2026-12-14 16:06:32.595116 predict control-lr5e5 3 val 400
+2026-12-14 16:07:15.756791 predict control-lr5e5 3 val 600
+2026-12-14 16:07:28.264311 DONE generate control-lr5e5 3
+2026-12-14 16:07:32.050713 generate control-mask 1 7d3115253398f747ab7e59dfebf6a6be7bbcaed5b883b5af589c6c8995b69c86
+/home/a-shangin/vla/OpenVla/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  6.52it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 10.37it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  9.79it/s]
+2026-12-14 16:08:42.303200 predict control-mask 1 test 200
+2026-12-14 16:10:04.534395 predict control-mask 1 val 200
+2026-12-14 16:10:47.691295 predict control-mask 1 val 400
+2026-12-14 16:11:30.913145 predict control-mask 1 val 600
+2026-12-14 16:11:43.470223 DONE generate control-mask 1
+2026-12-14 16:11:47.137814 generate control-mask 2 05487a600a6a521bb6c0ce134c914f7baed9b71db1a7bf2dbc8627a3e26ee908
+/home/a-shangin/vla/OpenVla/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  7.32it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 10.93it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 10.41it/s]
+2026-12-14 16:12:57.219118 predict control-mask 2 test 200
+2026-12-14 16:14:19.196675 predict control-mask 2 val 200
+2026-12-14 16:15:02.141612 predict control-mask 2 val 400
+2026-12-14 16:15:45.135764 predict control-mask 2 val 600
+2026-12-14 16:15:57.691075 DONE generate control-mask 2
+2026-12-14 16:16:01.435348 generate control-mask 3 e4318289f0cb847b3954df2e7d6a8bd49698088e2b6ecf0b0abc599a126f7dce
+/home/a-shangin/vla/OpenVla/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  7.02it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 10.17it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  9.73it/s]
+2026-12-14 16:17:12.491760 predict control-mask 3 test 200
+2026-12-14 16:18:35.781958 predict control-mask 3 val 200
+2026-12-14 16:19:19.597634 predict control-mask 3 val 400
+2026-12-14 16:20:03.337084 predict control-mask 3 val 600
+2026-12-14 16:20:16.053343 DONE generate control-mask 3
+EVALUATED 2026-12-14T16:20:16+00:00

@@ -1,0 +1,17 @@
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /home/a-shangin/miniconda3/envs/turbovla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+VIDEO movies/adapt2_4038.mp4 11.9
+VIDEO movies/adapt2_4023.mp4 11.6
+VIDEO movies/adapt2_4006.mp4 11.5
+VIDEO movies/adapt2_4014.mp4 11.6
+VIDEO movies/adapt2_4035.mp4 11.9
+VIDEO movies/adapt3_4020.mp4 11.9
+VIDEO movies/adapt3_4021.mp4 12.1
+VIDEO movies/adapt3_4004.mp4 11.9
+VIDEO movies/adapt3_4032.mp4 11.8
+VIDEO movies/adapt3_4012.mp4 12.0
+VIDEO movies/adapt3_4034.mp4 12.2

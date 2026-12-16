@@ -1,0 +1,7 @@
+fish train/test episodes 60 29 test frames 2051
+pig train/test episodes 60 29 test frames 2342
+corn train/test episodes 58 31 test frames 1372
+fold 0 train/test 3714 2051 elapsed 11.4
+fold 1 train/test 3423 2342 elapsed 15.8
+fold 2 train/test 4393 1372 elapsed 20.7
+TRANSFER_COMPLETE 22 5765

@@ -1,0 +1,32 @@
+{
+  "python": "3.10.12 (main, Dec  2 2026, 15:13:05) [GCC 11.4.0]",
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "software": {
+    "torch": "2.2.0+cu121",
+    "numpy": "1.26.4",
+    "transformers": "4.40.1",
+    "peft": "0.11.1",
+    "Pillow": "10.4.0",
+    "scipy": "1.13.1",
+    "accelerate": "0.30.1",
+    "mujoco": "2.3.7",
+    "robosuite": "1.4.0"
+  },
+  "sha256": {
+    "diagnosis_chunks.py": "917c5dbb97744efabbdf6dc36f28f6cacba44e48b528729d1fa0c7fd1e7f9f5f",
+    "diagnosis_data.py": "cdff87835554433c702a1afc9d93f15042745446ddea86380c4a58e21a3601a9",
+    "diagnosis_quantize.py": "af54cb1677f09084e6466ecc9be9a6233e298ba08622305ce29c6c93e7cc767e",
+    "diagnosis_train.py": "830a277e0ccd9d5f776159c378b14478353c6ab1f07087269f8380d9da46e55f",
+    "diagnosis_probe.py": "c21e8ddedf0e1ab9a7bbc52974f9547306c34b6175c16e1c66eb47b9fdc99acf",
+    "diagnosis_audit.py": "c3506ace91a502b0e7d824e7642c81a317ca119dcdd3025ebc3cd69a507f1c18",
+    "diagnosis_pixels.py": "1a904efc3f0930f916b861d2ab65bc7e041d590c67f9301556e71946d44ddf7a",
+    "diagnosis_sweep.py": "6036c37e825712b63ab137b476aca535c5814c1802373c82a2db0803042c0ccc",
+    "env.py": "b7d1f54fc235c74279a48a86fbc7a77d30873e499d37e5eefb1eee75bb89f9b9",
+    "rollout.py": "0f12268760fce4bbc881b6d7eef87c5fc3ad63f50ba10d1b3a7b8b8ff8c9485c",
+    "readout.py": "b3672c71366b4766dbb35c391a90f0a900e5c68edcdf1341ae404c9765994e26",
+    "metrics.py": "214b06c70b068e73776c542b9608df6e2cb08f7f8b613fa12bd5909baf19baa5",
+    "conditions.py": "5b1174ca28d1a94ee6ae1130b92906fe357cc04a69d62e22b1bdc949da1344a5",
+    "design.json": "f5e9a74b63f0b4dd42317d860b6644292e7c5df36530f35ee6bbac576ce23af4",
+    "diagnosis/simple.json": "b1a8e173e425e39456677364bd5464d9a9ce21092b022f9863f0bc11780c63c4"
+  }
+}

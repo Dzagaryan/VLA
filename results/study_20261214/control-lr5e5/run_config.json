@@ -1,0 +1,29 @@
+{
+  "data": "/home/a-shangin/vla/OpenVla/study_20261214/results/study-splits-paired-both",
+  "out": "/home/a-shangin/vla/OpenVla/study_20261214/runs/control-lr5e5",
+  "model": "openvla/openvla-7b",
+  "batch_size": 8,
+  "accumulation": 2,
+  "epochs": 3,
+  "max_steps": -1,
+  "lr": 5e-05,
+  "logging_steps": 1,
+  "workers": 4,
+  "resume": null,
+  "test_curve": true,
+  "train_samples": 4200,
+  "val_samples": 658,
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "revision": "47a0ec7fc4ec123775a391911046cf33cf9ed83f",
+  "seed": 42,
+  "bf16": true,
+  "lora_rank": 16,
+  "lora_alpha": 16,
+  "split_samples": {
+    "train": 4200,
+    "val": 658,
+    "test": 381
+  },
+  "start_step": 0,
+  "planned_steps": 789
+}

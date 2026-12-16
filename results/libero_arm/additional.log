@@ -1,0 +1,239 @@
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /home/a-shangin/miniconda3/envs/turbovla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+MODEL old-wrist 52680a8caf168deba14e9e2a60b2a95125f218c195c408d6edeae4dd079dbe46
+/home/a-shangin/vla/OpenVla/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+<frozen importlib._bootstrap>:283: DeprecationWarning: the load_module() method is deprecated and slated for removal in Python 3.12; use exec_module() instead
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  6.70it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  9.47it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  9.09it/s]
+guided 0 18 0
+START pick up the fish from its plate and place it on the plate marked with a cross 18
+guided 0 grasp 0 lift 0.0
+guided 15 grasp 0 lift 0.0
+guided 30 grasp 0 lift 0.0
+guided 45 grasp 18 lift 51.7
+guided 60 grasp 18 lift 52.2
+guided 75 grasp 18 lift 52.2
+FINISH guide1_001 fish 11.0 52.2 False
+FINISH guide1_002 fish 30.4 51.1 False
+FINISH guide1_003 fish 35.2 50.5 False
+FINISH guide1_004 fish 37.6 52.0 False
+FINISH guide1_005 fish 28.5 50.4 False
+FINISH guide1_006 fish 9.5 51.7 False
+FINISH guide1_007 fish 39.0 50.4 False
+FINISH guide1_008 fish 16.9 51.1 False
+FINISH guide1_009 fish 24.6 51.0 False
+FINISH guide1_010 fish 23.6 51.3 False
+FINISH guide1_011 fish 28.8 50.5 False
+FINISH guide1_012 fish 24.9 49.9 False
+FINISH guide1_013 fish 40.0 50.9 False
+FINISH guide1_014 fish 29.2 50.8 False
+FINISH guide1_015 fish 4.4 49.5 True
+FINISH guide1_016 fish 23.0 51.5 False
+FINISH guide1_017 fish 22.5 50.4 False
+FINISH guide1_018 fish 28.8 51.6 False
+EXTRA_COMPLETE 0 guided
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /home/a-shangin/miniconda3/envs/turbovla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+MODEL paired-both d3e85d7f1dba182cce8726981c08160f2ccbbbd51150cfdd98160dd9c5b6618b
+/home/a-shangin/vla/OpenVla/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+<frozen importlib._bootstrap>:283: DeprecationWarning: the load_module() method is deprecated and slated for removal in Python 3.12; use exec_module() instead
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  5.85it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  9.11it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  8.62it/s]
+guided 1 18 0
+START pick up the fish from its plate and place it on the plate marked with a cross 18
+guided 0 grasp 0 lift 0.0
+guided 15 grasp 0 lift 0.0
+guided 30 grasp 0 lift 0.0
+guided 45 grasp 18 lift 52.6
+guided 60 grasp 18 lift 52.6
+guided 75 grasp 18 lift 52.6
+FINISH guide2_001 fish 19.7 50.7 False
+FINISH guide2_002 fish 9.5 51.8 False
+FINISH guide2_003 fish 30.4 50.2 False
+FINISH guide2_004 fish 32.8 52.0 False
+FINISH guide2_005 fish 36.6 50.6 False
+FINISH guide2_006 fish 26.2 50.5 False
+FINISH guide2_007 fish 31.3 50.8 False
+FINISH guide2_008 fish 35.2 49.5 False
+FINISH guide2_009 fish 27.6 51.2 False
+FINISH guide2_010 fish 32.7 49.8 False
+FINISH guide2_011 fish 27.8 51.8 False
+FINISH guide2_012 fish 35.4 51.2 False
+FINISH guide2_013 fish 39.0 50.4 False
+FINISH guide2_014 fish 24.5 49.8 False
+FINISH guide2_015 fish 37.6 49.5 False
+FINISH guide2_016 fish 20.6 52.6 False
+FINISH guide2_017 fish 29.1 50.8 False
+FINISH guide2_018 fish 16.9 50.8 False
+EXTRA_COMPLETE 1 guided
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /home/a-shangin/miniconda3/envs/turbovla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+MODEL all-objects 47bc4aaaa245b5f3cd255b2c515e40853643c2c78fb41237f4f74277882284fb
+/home/a-shangin/vla/OpenVla/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+<frozen importlib._bootstrap>:283: DeprecationWarning: the load_module() method is deprecated and slated for removal in Python 3.12; use exec_module() instead
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  6.67it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  9.64it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  9.22it/s]
+guided 2 18 0
+START pick up the fish from the table and place it on the plate marked with a cross 6
+guided 0 grasp 0 lift 0.0
+guided 15 grasp 0 lift 0.0
+guided 30 grasp 0 lift 0.0
+guided 45 grasp 6 lift 52.7
+guided 60 grasp 6 lift 53.1
+guided 75 grasp 6 lift 53.1
+FINISH guide3_001 fish 5.5 51.5 True
+FINISH guide3_004 fish 27.7 51.5 False
+FINISH guide3_007 fish 16.4 52.7 False
+FINISH guide3_010 fish 16.7 52.1 False
+FINISH guide3_013 fish 29.1 52.6 False
+FINISH guide3_016 fish 19.2 53.1 False
+START pick up the pig from the table and place it on the plate marked with a cross 6
+guided 0 grasp 0 lift 0.0
+guided 15 grasp 0 lift 0.0
+guided 30 grasp 0 lift 0.0
+guided 45 grasp 6 lift 53.4
+guided 60 grasp 6 lift 53.5
+guided 75 grasp 6 lift 53.5
+FINISH guide3_002 pig 0.3 51.9 False
+FINISH guide3_005 pig 39.6 53.4 False
+FINISH guide3_008 pig 14.9 49.7 False
+FINISH guide3_011 pig 2.0 53.5 False
+FINISH guide3_014 pig 10.3 51.9 False
+FINISH guide3_017 pig 2.3 52.1 False
+START pick up the corn from the table and place it on the plate marked with a cross 6
+guided 0 grasp 0 lift 0.0
+guided 15 grasp 0 lift 0.0
+guided 30 grasp 0 lift 0.0
+guided 45 grasp 6 lift 52.5
+guided 60 grasp 6 lift 52.7
+guided 75 grasp 6 lift 52.7
+FINISH guide3_003 corn 42.1 52.5 False
+FINISH guide3_006 corn 33.0 52.1 False
+FINISH guide3_009 corn 34.0 52.4 False
+FINISH guide3_012 corn 33.3 52.4 False
+FINISH guide3_015 corn 33.7 52.7 False
+FINISH guide3_018 corn 4.7 51.1 True
+EXTRA_COMPLETE 2 guided
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /home/a-shangin/miniconda3/envs/turbovla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+MODEL old-wrist 52680a8caf168deba14e9e2a60b2a95125f218c195c408d6edeae4dd079dbe46
+/home/a-shangin/vla/OpenVla/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+<frozen importlib._bootstrap>:283: DeprecationWarning: the load_module() method is deprecated and slated for removal in Python 3.12; use exec_module() instead
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  5.76it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00,  7.00it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  7.76it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  7.37it/s]
+near 0 12 0
+START pick up the fish from its plate and place it on the plate marked with a cross 12
+near 0 grasp 12 lift 0.0
+near 15 grasp 12 lift 0.6
+near 30 grasp 12 lift 0.6
+near 45 grasp 12 lift 0.6
+near 60 grasp 12 lift 0.6
+near 75 grasp 12 lift 0.6
+FINISH near1_001 fish 285.9 0.6 False
+FINISH near1_002 fish 260.2 0.0 False
+FINISH near1_003 fish 282.1 0.3 False
+FINISH near1_004 fish 242.3 0.1 False
+FINISH near1_005 fish 308.5 0.4 False
+FINISH near1_006 fish 274.6 0.3 False
+FINISH near1_007 fish 289.2 0.2 False
+FINISH near1_008 fish 289.8 0.2 False
+FINISH near1_009 fish 263.3 0.4 False
+FINISH near1_010 fish 272.3 0.2 False
+FINISH near1_011 fish 287.0 0.3 False
+FINISH near1_012 fish 249.4 0.1 False
+EXTRA_COMPLETE 0 near
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /home/a-shangin/miniconda3/envs/turbovla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+MODEL paired-both d3e85d7f1dba182cce8726981c08160f2ccbbbd51150cfdd98160dd9c5b6618b
+/home/a-shangin/vla/OpenVla/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+<frozen importlib._bootstrap>:283: DeprecationWarning: the load_module() method is deprecated and slated for removal in Python 3.12; use exec_module() instead
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  6.82it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00,  7.95it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  8.60it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  8.27it/s]
+near 1 12 0
+START pick up the fish from its plate and place it on the plate marked with a cross 12
+near 0 grasp 4 lift 0.0
+near 15 grasp 11 lift 0.3
+near 30 grasp 11 lift 0.3
+near 45 grasp 11 lift 0.3
+near 60 grasp 11 lift 4.4
+near 75 grasp 12 lift 6.0
+FINISH near2_001 fish 266.9 6.0 False
+FINISH near2_002 fish 297.7 0.0 False
+FINISH near2_003 fish 270.9 0.0 False
+FINISH near2_004 fish 265.8 0.0 False
+FINISH near2_005 fish 291.3 0.2 False
+FINISH near2_006 fish 295.8 0.0 False
+FINISH near2_007 fish 277.8 0.0 False
+FINISH near2_008 fish 318.9 0.1 False
+FINISH near2_009 fish 264.5 0.0 False
+FINISH near2_010 fish 298.0 0.1 False
+FINISH near2_011 fish 270.3 0.0 False
+FINISH near2_012 fish 267.4 0.0 False
+EXTRA_COMPLETE 1 near
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /home/a-shangin/miniconda3/envs/turbovla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+MODEL all-objects 47bc4aaaa245b5f3cd255b2c515e40853643c2c78fb41237f4f74277882284fb
+/home/a-shangin/vla/OpenVla/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+<frozen importlib._bootstrap>:283: DeprecationWarning: the load_module() method is deprecated and slated for removal in Python 3.12; use exec_module() instead
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  6.01it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  9.31it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  8.82it/s]
+near 2 12 0
+START pick up the fish from the table and place it on the plate marked with a cross 4
+near 0 grasp 4 lift 0.2
+near 15 grasp 4 lift 0.4
+near 30 grasp 4 lift 0.4
+near 45 grasp 4 lift 0.8
+near 60 grasp 4 lift 1.2
+near 75 grasp 4 lift 1.2
+FINISH near3_001 fish 276.0 1.2 False
+FINISH near3_004 fish 254.6 0.6 False
+FINISH near3_007 fish 276.1 0.8 False
+FINISH near3_010 fish 283.5 0.3 False
+START pick up the pig from the table and place it on the plate marked with a cross 4
+near 0 grasp 3 lift 1.0
+near 15 grasp 4 lift 6.4
+near 30 grasp 4 lift 6.4
+near 45 grasp 4 lift 6.4
+near 60 grasp 4 lift 6.4
+near 75 grasp 4 lift 6.4
+FINISH near3_002 pig 265.0 6.4 False
+FINISH near3_005 pig 295.5 1.1 False
+FINISH near3_008 pig 300.1 1.6 False
+FINISH near3_011 pig 262.6 2.2 False
+START pick up the corn from the table and place it on the plate marked with a cross 4
+near 0 grasp 2 lift 0.0
+near 15 grasp 4 lift 2.9
+near 30 grasp 4 lift 2.9
+near 45 grasp 4 lift 6.9
+near 60 grasp 4 lift 7.7
+near 75 grasp 4 lift 7.7
+FINISH near3_003 corn 282.7 2.9 False
+FINISH near3_006 corn 281.8 7.7 False
+FINISH near3_009 corn 275.3 2.6 False
+FINISH near3_012 corn 267.9 3.0 False
+EXTRA_COMPLETE 2 near
+ADDITIONAL_COMPLETE

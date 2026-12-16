@@ -1,0 +1,422 @@
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /home/a-shangin/miniconda3/envs/turbovla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+MODEL old-wrist 52680a8caf168deba14e9e2a60b2a95125f218c195c408d6edeae4dd079dbe46
+/home/a-shangin/vla/OpenVla/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+<frozen importlib._bootstrap>:283: DeprecationWarning: the load_module() method is deprecated and slated for removal in Python 3.12; use exec_module() instead
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  7.14it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  9.81it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  9.45it/s]
+prefixes 0 16
+prefixes 0 32
+prefixes 0 48
+prefixes 0 64
+prefixes 0 80
+prefixes 0 96
+prefixes 0 112
+prefixes 0 120
+FINISH more1_5000 fish 2.4 52.0 True
+FINISH more1_5001 fish 23.9 51.0 False
+FINISH more1_5002 fish 61.5 44.2 False
+FINISH more1_5003 fish 268.6 1.0 False
+FINISH more1_5004 fish 113.7 48.8 False
+FINISH more1_5005 fish 118.2 48.9 False
+FINISH more1_5006 fish 6.2 50.6 True
+FINISH more1_5007 fish 31.1 47.9 False
+FINISH more1_5008 fish 26.4 50.1 False
+FINISH more1_5009 fish 5.6 51.0 True
+FINISH more1_5010 fish 30.6 50.3 False
+FINISH more1_5011 fish 73.2 47.0 False
+FINISH more1_5012 fish 74.6 49.7 False
+FINISH more1_5013 fish 140.5 49.3 False
+FINISH more1_5014 fish 22.7 49.5 False
+FINISH more1_5015 fish 34.1 51.8 False
+FINISH more1_5016 fish 43.0 51.2 False
+FINISH more1_5017 fish 33.5 51.5 False
+FINISH more1_5018 fish 17.8 48.3 False
+FINISH more1_5019 fish 70.0 44.1 False
+FINISH more1_5020 fish 16.9 51.4 False
+FINISH more1_5021 fish 30.0 51.8 False
+FINISH more1_5022 fish 146.4 50.8 False
+FINISH more1_5023 fish 19.4 49.6 False
+FINISH more1_5024 fish 9.6 51.4 False
+FINISH more1_5025 fish 144.4 50.0 False
+FINISH more1_5026 fish 15.5 52.6 False
+FINISH more1_5027 fish 16.2 51.0 False
+FINISH more1_5028 fish 17.0 50.8 False
+FINISH more1_5029 fish 2.6 45.3 True
+FINISH more1_5030 fish 26.9 51.0 False
+FINISH more1_5031 fish 34.2 50.0 False
+FINISH more1_5032 fish 7.9 51.2 True
+FINISH more1_5033 fish 81.9 50.1 False
+FINISH more1_5034 fish 17.5 51.2 False
+FINISH more1_5035 fish 255.3 0.4 False
+FINISH more1_5036 fish 39.7 48.3 False
+FINISH more1_5037 fish 25.1 51.3 False
+FINISH more1_5038 fish 30.5 53.6 False
+FINISH more1_5039 fish 141.0 50.0 False
+FINISH more1_5040 fish 15.6 50.6 False
+FINISH more1_5041 fish 21.1 47.2 False
+FINISH more1_5042 fish 42.2 51.2 False
+FINISH more1_5043 fish 94.4 52.0 False
+FINISH more1_5044 fish 31.5 51.5 False
+FINISH more1_5045 fish 16.0 51.2 False
+FINISH more1_5046 fish 37.0 51.2 False
+FINISH more1_5047 fish 62.1 43.7 False
+FINISH more1_5048 fish 34.8 51.9 False
+FINISH more1_5049 fish 16.7 50.2 False
+FINISH more1_5050 fish 25.7 50.4 False
+FINISH more1_5051 fish 90.3 49.9 False
+FINISH more1_5052 fish 32.2 51.1 False
+FINISH more1_5053 fish 31.2 51.7 False
+FINISH more1_5054 fish 131.6 51.3 False
+FINISH more1_5055 fish 24.8 51.6 False
+FINISH more1_5056 fish 52.5 47.0 False
+FINISH more1_5057 fish 10.5 46.7 False
+FINISH more1_5058 fish 18.2 51.0 False
+FINISH more1_5059 fish 260.0 3.9 False
+FINISH more1_5060 fish 30.0 50.4 False
+FINISH more1_5061 fish 17.2 48.8 False
+FINISH more1_5062 fish 45.3 48.5 False
+FINISH more1_5063 fish 3.5 49.6 True
+FINISH more1_5064 fish 23.9 47.8 False
+FINISH more1_5065 fish 23.2 54.1 False
+FINISH more1_5066 fish 22.4 51.8 False
+FINISH more1_5067 fish 23.4 53.8 False
+FINISH more1_5068 fish 140.1 50.4 False
+FINISH more1_5069 fish 123.9 49.9 False
+FINISH more1_5070 fish 19.7 49.6 False
+FINISH more1_5071 fish 109.3 48.5 False
+FINISH more1_5072 fish 275.1 1.2 False
+FINISH more1_5073 fish 106.8 51.0 False
+FINISH more1_5074 fish 3.2 49.6 True
+FINISH more1_5075 fish 75.9 50.4 False
+FINISH more1_5076 fish 29.7 51.2 False
+FINISH more1_5077 fish 61.0 37.9 False
+FINISH more1_5078 fish 1.8 51.3 True
+FINISH more1_5079 fish 26.7 50.9 False
+FINISH more1_5080 fish 142.8 51.4 False
+FINISH more1_5081 fish 32.0 47.3 False
+FINISH more1_5082 fish 47.9 42.6 False
+FINISH more1_5083 fish 28.4 51.1 False
+FINISH more1_5084 fish 17.9 50.7 False
+FINISH more1_5085 fish 23.8 49.2 False
+FINISH more1_5086 fish 153.6 50.9 False
+FINISH more1_5087 fish 21.9 50.7 False
+FINISH more1_5088 fish 18.3 50.8 False
+FINISH more1_5089 fish 2.6 48.7 True
+FINISH more1_5090 fish 128.5 50.3 False
+FINISH more1_5091 fish 165.5 50.9 False
+FINISH more1_5092 fish 23.3 51.5 False
+FINISH more1_5093 fish 33.7 44.6 False
+FINISH more1_5094 fish 16.0 51.4 False
+FINISH more1_5095 fish 42.5 48.2 False
+FINISH more1_5096 fish 80.6 47.5 False
+FINISH more1_5097 fish 24.1 51.6 False
+FINISH more1_5098 fish 22.5 51.1 False
+FINISH more1_5099 fish 132.7 50.0 False
+FINISH more1_5100 fish 53.5 49.5 False
+FINISH more1_5101 fish 24.7 51.4 False
+FINISH more1_5102 fish 11.4 46.1 False
+FINISH more1_5103 fish 153.1 49.2 False
+FINISH more1_5104 fish 32.3 51.4 False
+FINISH more1_5105 fish 130.6 53.1 False
+FINISH more1_5106 fish 88.0 46.5 False
+FINISH more1_5107 fish 132.3 48.9 False
+FINISH more1_5108 fish 72.1 47.9 False
+FINISH more1_5109 fish 109.0 49.1 False
+FINISH more1_5110 fish 17.2 50.5 False
+FINISH more1_5111 fish 19.4 47.9 False
+FINISH more1_5112 fish 96.9 50.0 False
+FINISH more1_5113 fish 28.9 49.1 False
+FINISH more1_5114 fish 74.2 50.9 False
+FINISH more1_5115 fish 18.1 51.7 False
+FINISH more1_5116 fish 29.1 49.5 False
+FINISH more1_5117 fish 23.8 49.8 False
+FINISH more1_5118 fish 135.1 50.5 False
+FINISH more1_5119 fish 162.6 53.5 False
+ADAPTED_COMPLETE 0
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /home/a-shangin/miniconda3/envs/turbovla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+MODEL paired-both d3e85d7f1dba182cce8726981c08160f2ccbbbd51150cfdd98160dd9c5b6618b
+/home/a-shangin/vla/OpenVla/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+<frozen importlib._bootstrap>:283: DeprecationWarning: the load_module() method is deprecated and slated for removal in Python 3.12; use exec_module() instead
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  6.30it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00,  7.84it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  8.32it/s]
+prefixes 1 16
+prefixes 1 32
+prefixes 1 48
+prefixes 1 64
+prefixes 1 80
+prefixes 1 96
+prefixes 1 112
+prefixes 1 120
+FINISH more2_5000 fish 74.5 51.9 False
+FINISH more2_5001 fish 15.4 48.3 False
+FINISH more2_5002 fish 57.4 43.3 False
+FINISH more2_5003 fish 268.1 0.2 False
+FINISH more2_5004 fish 17.7 51.1 False
+FINISH more2_5005 fish 18.4 51.9 False
+FINISH more2_5006 fish 17.0 49.8 False
+FINISH more2_5007 fish 51.5 45.8 False
+FINISH more2_5008 fish 32.6 51.8 False
+FINISH more2_5009 fish 0.9 48.1 True
+FINISH more2_5010 fish 19.3 51.9 False
+FINISH more2_5011 fish 31.4 51.1 False
+FINISH more2_5012 fish 4.4 46.7 True
+FINISH more2_5013 fish 65.0 46.1 False
+FINISH more2_5014 fish 27.1 51.1 False
+FINISH more2_5015 fish 90.0 46.7 False
+FINISH more2_5016 fish 20.2 48.9 False
+FINISH more2_5017 fish 12.5 51.5 False
+FINISH more2_5018 fish 34.7 51.4 False
+FINISH more2_5019 fish 153.3 49.9 False
+FINISH more2_5020 fish 58.0 51.0 False
+FINISH more2_5021 fish 16.5 47.8 False
+FINISH more2_5022 fish 15.4 51.9 False
+FINISH more2_5023 fish 28.5 49.0 False
+FINISH more2_5024 fish 61.1 50.2 False
+FINISH more2_5025 fish 126.4 50.1 False
+FINISH more2_5026 fish 48.8 47.5 False
+FINISH more2_5027 fish 24.8 50.8 False
+FINISH more2_5028 fish 108.9 49.9 False
+FINISH more2_5029 fish 2.0 50.3 True
+FINISH more2_5030 fish 113.1 50.5 False
+FINISH more2_5031 fish 22.4 48.9 False
+FINISH more2_5032 fish 6.0 49.0 True
+FINISH more2_5033 fish 10.0 50.7 False
+FINISH more2_5034 fish 75.5 48.2 False
+FINISH more2_5035 fish 123.7 52.1 False
+FINISH more2_5036 fish 68.4 51.8 False
+FINISH more2_5037 fish 26.0 51.7 False
+FINISH more2_5038 fish 6.7 52.7 True
+FINISH more2_5039 fish 28.2 51.3 False
+FINISH more2_5040 fish 2.4 48.7 True
+FINISH more2_5041 fish 20.5 45.5 False
+FINISH more2_5042 fish 5.4 50.0 True
+FINISH more2_5043 fish 24.5 53.8 False
+FINISH more2_5044 fish 108.5 47.7 False
+FINISH more2_5045 fish 18.4 51.3 False
+FINISH more2_5046 fish 17.6 49.6 False
+FINISH more2_5047 fish 26.9 49.9 False
+FINISH more2_5048 fish 23.3 45.2 False
+FINISH more2_5049 fish 10.6 50.4 False
+FINISH more2_5050 fish 23.6 50.3 False
+FINISH more2_5051 fish 150.0 51.0 False
+FINISH more2_5052 fish 132.8 47.7 False
+FINISH more2_5053 fish 29.3 51.8 False
+FINISH more2_5054 fish 16.9 49.7 False
+FINISH more2_5055 fish 100.9 51.1 False
+FINISH more2_5056 fish 35.6 51.1 False
+FINISH more2_5057 fish 27.4 51.7 False
+FINISH more2_5058 fish 31.7 51.1 False
+FINISH more2_5059 fish 53.5 49.1 False
+FINISH more2_5060 fish 19.3 51.1 False
+FINISH more2_5061 fish 1.8 46.0 True
+FINISH more2_5062 fish 29.9 46.4 False
+FINISH more2_5063 fish 12.9 50.3 False
+FINISH more2_5064 fish 123.0 49.4 False
+FINISH more2_5065 fish 66.4 52.3 False
+FINISH more2_5066 fish 17.0 51.1 False
+FINISH more2_5067 fish 26.0 51.4 False
+FINISH more2_5068 fish 111.9 50.5 False
+FINISH more2_5069 fish 37.3 51.2 False
+FINISH more2_5070 fish 16.7 51.3 False
+FINISH more2_5071 fish 17.1 52.0 False
+FINISH more2_5072 fish 284.2 0.5 False
+FINISH more2_5073 fish 137.6 50.7 False
+FINISH more2_5074 fish 3.8 46.9 True
+FINISH more2_5075 fish 74.4 50.7 False
+FINISH more2_5076 fish 17.5 51.3 False
+FINISH more2_5077 fish 31.0 51.5 False
+FINISH more2_5078 fish 17.8 54.1 False
+FINISH more2_5079 fish 68.3 49.5 False
+FINISH more2_5080 fish 15.9 48.8 False
+FINISH more2_5081 fish 67.6 46.2 False
+FINISH more2_5082 fish 18.9 50.5 False
+FINISH more2_5083 fish 27.8 50.0 False
+FINISH more2_5084 fish 34.8 50.8 False
+FINISH more2_5085 fish 18.7 49.7 False
+FINISH more2_5086 fish 137.9 50.7 False
+FINISH more2_5087 fish 24.1 48.3 False
+FINISH more2_5088 fish 27.0 51.4 False
+FINISH more2_5089 fish 16.5 51.5 False
+FINISH more2_5090 fish 17.1 50.9 False
+FINISH more2_5091 fish 18.9 49.5 False
+FINISH more2_5092 fish 65.4 48.2 False
+FINISH more2_5093 fish 17.4 49.4 False
+FINISH more2_5094 fish 16.3 51.1 False
+FINISH more2_5095 fish 24.8 51.0 False
+FINISH more2_5096 fish 19.0 48.5 False
+FINISH more2_5097 fish 17.0 49.7 False
+FINISH more2_5098 fish 24.8 47.3 False
+FINISH more2_5099 fish 98.5 49.9 False
+FINISH more2_5100 fish 75.4 48.9 False
+FINISH more2_5101 fish 38.7 51.3 False
+FINISH more2_5102 fish 27.5 51.2 False
+FINISH more2_5103 fish 18.8 51.4 False
+FINISH more2_5104 fish 9.5 46.7 False
+FINISH more2_5105 fish 63.4 49.8 False
+FINISH more2_5106 fish 31.7 49.7 False
+FINISH more2_5107 fish 22.4 50.4 False
+FINISH more2_5108 fish 124.4 47.1 False
+FINISH more2_5109 fish 113.7 48.4 False
+FINISH more2_5110 fish 16.2 50.2 False
+FINISH more2_5111 fish 29.4 51.5 False
+FINISH more2_5112 fish 25.4 51.7 False
+FINISH more2_5113 fish 7.5 51.3 True
+FINISH more2_5114 fish 34.0 50.2 False
+FINISH more2_5115 fish 30.5 51.4 False
+FINISH more2_5116 fish 24.9 51.6 False
+FINISH more2_5117 fish 3.2 47.3 False
+FINISH more2_5118 fish 4.8 48.8 True
+FINISH more2_5119 fish 159.3 53.2 False
+ADAPTED_COMPLETE 1
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /home/a-shangin/miniconda3/envs/turbovla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+MODEL all-objects 47bc4aaaa245b5f3cd255b2c515e40853643c2c78fb41237f4f74277882284fb
+/home/a-shangin/vla/OpenVla/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+<frozen importlib._bootstrap>:283: DeprecationWarning: the load_module() method is deprecated and slated for removal in Python 3.12; use exec_module() instead
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  6.22it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00,  7.75it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  8.26it/s]
+prefixes 2 16
+prefixes 2 32
+prefixes 2 40
+prefixes 2 56
+prefixes 2 72
+prefixes 2 80
+prefixes 2 96
+prefixes 2 112
+prefixes 2 120
+FINISH more3_5000 corn 44.8 48.7 False
+FINISH more3_5001 fish 34.6 48.4 False
+FINISH more3_5002 pig 1.0 51.3 False
+FINISH more3_5003 corn 2.0 49.9 True
+FINISH more3_5004 fish 35.7 51.4 False
+FINISH more3_5005 pig 2.7 52.5 True
+FINISH more3_5006 corn 14.2 51.3 False
+FINISH more3_5007 fish 17.4 49.1 False
+FINISH more3_5008 pig 20.0 52.7 False
+FINISH more3_5009 corn 48.7 46.4 False
+FINISH more3_5010 fish 40.2 50.9 False
+FINISH more3_5011 pig 3.6 48.8 True
+FINISH more3_5012 corn 44.6 45.9 False
+FINISH more3_5013 fish 32.6 47.4 False
+FINISH more3_5014 pig 35.0 52.1 False
+FINISH more3_5015 corn 44.2 43.9 False
+FINISH more3_5016 fish 4.6 51.1 True
+FINISH more3_5017 pig 5.3 52.4 False
+FINISH more3_5018 corn 42.9 48.7 False
+FINISH more3_5019 fish 4.0 47.9 True
+FINISH more3_5020 pig 6.4 49.5 True
+FINISH more3_5021 corn 34.4 52.4 False
+FINISH more3_5022 fish 112.2 51.1 False
+FINISH more3_5023 pig 4.6 52.1 True
+FINISH more3_5024 corn 38.5 52.2 False
+FINISH more3_5025 fish 6.5 47.7 True
+FINISH more3_5026 pig 2.2 51.2 True
+FINISH more3_5027 corn 31.4 52.3 False
+FINISH more3_5028 fish 106.0 51.7 False
+FINISH more3_5029 pig 17.4 52.5 False
+FINISH more3_5030 corn 42.9 47.9 False
+FINISH more3_5031 fish 45.7 51.5 False
+FINISH more3_5032 pig 0.5 52.0 True
+FINISH more3_5033 corn 10.0 50.8 False
+FINISH more3_5034 fish 76.3 49.9 False
+FINISH more3_5035 pig 2.4 50.9 True
+FINISH more3_5036 corn 50.9 48.3 False
+FINISH more3_5037 fish 85.6 52.1 False
+FINISH more3_5038 pig 2.0 51.6 False
+FINISH more3_5039 corn 2.8 51.9 True
+FINISH more3_5040 fish 3.0 50.2 True
+FINISH more3_5041 pig 4.1 51.2 True
+FINISH more3_5042 corn 32.9 51.6 False
+FINISH more3_5043 fish 23.9 49.9 False
+FINISH more3_5044 pig 2.0 51.3 True
+FINISH more3_5045 corn 2.2 51.7 False
+FINISH more3_5046 fish 10.9 49.4 False
+FINISH more3_5047 pig 14.5 52.4 False
+FINISH more3_5048 corn 37.6 50.6 False
+FINISH more3_5049 fish 113.2 48.2 False
+FINISH more3_5050 pig 6.9 51.8 True
+FINISH more3_5051 corn 55.9 49.4 False
+FINISH more3_5052 fish 105.4 50.7 False
+FINISH more3_5053 pig 11.2 52.6 False
+FINISH more3_5054 corn 50.3 45.4 False
+FINISH more3_5055 fish 3.6 50.4 True
+FINISH more3_5056 pig 9.0 48.6 False
+FINISH more3_5057 corn 32.9 51.6 False
+FINISH more3_5058 fish 29.8 52.1 False
+FINISH more3_5059 pig 20.4 52.3 False
+FINISH more3_5060 corn 44.6 49.9 False
+FINISH more3_5061 fish 48.7 48.4 False
+FINISH more3_5062 pig 12.9 52.2 False
+FINISH more3_5063 corn 61.2 50.1 False
+FINISH more3_5064 fish 72.5 50.6 False
+FINISH more3_5065 pig 4.5 52.3 True
+FINISH more3_5066 corn 6.7 51.4 True
+FINISH more3_5067 fish 3.2 47.8 True
+FINISH more3_5068 pig 10.5 52.3 False
+FINISH more3_5069 corn 53.2 49.0 False
+FINISH more3_5070 fish 5.9 50.1 True
+FINISH more3_5071 pig 4.1 52.8 True
+FINISH more3_5072 corn 31.3 52.2 False
+FINISH more3_5073 fish 21.5 50.7 False
+FINISH more3_5074 pig 41.1 52.6 False
+FINISH more3_5075 corn 51.2 49.8 False
+FINISH more3_5076 fish 74.3 49.7 False
+FINISH more3_5077 pig 24.4 52.7 False
+FINISH more3_5078 corn 40.0 52.6 False
+FINISH more3_5079 fish 3.9 51.6 True
+FINISH more3_5080 pig 13.3 52.7 False
+FINISH more3_5081 corn 78.7 46.7 False
+FINISH more3_5082 fish 3.5 49.8 True
+FINISH more3_5083 pig 35.8 52.1 False
+FINISH more3_5084 corn 3.4 52.5 True
+FINISH more3_5085 fish 132.7 52.2 False
+FINISH more3_5086 pig 29.6 52.2 False
+FINISH more3_5087 corn 2.4 50.5 True
+FINISH more3_5088 fish 45.5 51.7 False
+FINISH more3_5089 pig 2.4 51.2 True
+FINISH more3_5090 corn 65.4 49.2 False
+FINISH more3_5091 fish 2.5 51.0 True
+FINISH more3_5092 pig 4.4 52.4 True
+FINISH more3_5093 corn 2.6 50.6 True
+FINISH more3_5094 fish 85.0 49.9 False
+FINISH more3_5095 pig 6.4 50.9 True
+FINISH more3_5096 corn 64.9 50.2 False
+FINISH more3_5097 fish 21.3 46.1 False
+FINISH more3_5098 pig 3.5 50.4 False
+FINISH more3_5099 corn 55.5 49.0 False
+FINISH more3_5100 fish 3.4 51.2 True
+FINISH more3_5101 pig 44.7 52.7 False
+FINISH more3_5102 corn 51.3 51.0 False
+FINISH more3_5103 fish 16.7 50.3 False
+FINISH more3_5104 pig 13.8 51.4 False
+FINISH more3_5105 corn 33.2 51.4 False
+FINISH more3_5106 fish 106.1 51.9 False
+FINISH more3_5107 pig 10.8 51.5 False
+FINISH more3_5108 corn 38.3 48.7 False
+FINISH more3_5109 fish 17.4 50.5 False
+FINISH more3_5110 pig 2.6 51.1 True
+FINISH more3_5111 corn 56.6 50.2 False
+FINISH more3_5112 fish 99.8 52.1 False
+FINISH more3_5113 pig 20.7 52.3 False
+FINISH more3_5114 corn 56.6 47.7 False
+FINISH more3_5115 fish 3.7 49.8 True
+FINISH more3_5116 pig 12.5 49.7 False
+FINISH more3_5117 corn 42.8 51.3 False
+FINISH more3_5118 fish 18.8 47.3 False
+FINISH more3_5119 pig 6.4 52.5 True
+ADAPTED_COMPLETE 2
+GALLERY_COMPLETE

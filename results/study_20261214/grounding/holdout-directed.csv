@@ -1,0 +1,7 @@
+id,session,time,demonstration,fish,pig,corn,object
+0,corn/session_20261212_163104,0.400403,corn,corn,corn,corn,corn
+2,corn/session_20261212_163318,0.533504,corn,fish,corn,fish,corn
+3,fish/session_20261212_163839,0.50012,fish,corn,corn,corn,corn
+5,fish/session_20261212_164124,0.633378,fish,still,still,corn,pig
+6,pig/session_20261212_165033,0.0,pig,corn,corn,corn,corn
+8,pig/session_20261212_165326,0.533599,pig,still,corn,corn,corn
