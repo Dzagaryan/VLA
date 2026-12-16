@@ -4,7 +4,7 @@
  "common_take": "On test the three models are within 1.3 mrad of each other, about the size of the differences between the constants on each model's own frames. Ranking them needs longer horizons or the robot in closed loop.",
  "word_title": "Same frames, three commands: the word nudges SmolVLA's first motion a little; the right word does not bring OpenVLA closer to the operator",
  "sum_compare": "On the same recordings all three models stay within 13% of a constant baseline at 100 ms. TurboVLA is above the constant on both validation and test; the differences between models are as small as those between the baselines.",
- "sum_new": "On an object never seen in training the gain over the constant shrinks or turns negative for every model; SmolVLA drops most at 100 ms (−30% to −37% on all recordings of the new object; OpenVLA −20% to −1%).",
+ "sum_new": "On an object never seen in training the gain over the constant shrinks or turns negative for every model; SmolVLA drops most at 100 ms (−30% to −37% on all recordings of the new object; OpenVLA −20% to −1%). Trained on another set of recordings, SmolVLA falls further (−33% to −64%).",
  "sum_word": "The word changes SmolVLA's first motion a little (4% closer with the right word), but not where its plan ends. For OpenVLA no benefit of the right word was detected. The scene layout already reveals the target.",
  "card1": "−9 to +13%",
  "card1_cap": "gain over the constant at 100 ms, common split, three models",
