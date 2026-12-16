@@ -1,5 +1,6 @@
 numpy==1.26.4
 opencv-python-headless==4.10.0.84
+zstandard==0.23.0
 Pillow==10.4.0
 matplotlib==3.8.4
 transformers==4.40.1

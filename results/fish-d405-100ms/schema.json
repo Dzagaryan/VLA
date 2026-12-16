@@ -1,0 +1,14 @@
+{
+  "camera": "d405",
+  "horizon_ms": 100,
+  "max_age_ms": 20,
+  "action": [
+    "delta_j1_rad",
+    "delta_j2_rad",
+    "delta_j3_rad",
+    "delta_j4_rad",
+    "delta_j5_rad",
+    "delta_j6_rad",
+    "future_grip_pos_raw"
+  ]
+}

@@ -1,2 +1,6 @@
 data/
 runs/
+results/study*/
+results/libero_arm/
+__pycache__/
+.study-deps/
