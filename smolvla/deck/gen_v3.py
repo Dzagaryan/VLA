@@ -374,12 +374,12 @@ S("cross", 4, f"""
 <tr><td>team series: test splits where the model beats the constant (comparable splits)</td><td class="n"></td>{"".join(f'<td class="n">{_count_pos(m)}</td>' for m in MODELS)}</tr>
 <tr><td>new object, all its episodes: gain over the constant</td><td class="n">0%</td><td class="n">{_gain_range("SmolVLA")}</td><td class="n"><span style="color:#8C877E">3-recording test only: −1 to +6%</span></td><td class="n">{_gain_range("OpenVLA")}</td></tr>
 <tr><td>right word gives the closest motion (same frames)</td><td class="n">chance 0.33</td><td class="n">{_word("SmolVLA")}</td><td class="n"><span style="color:#8C877E">not tested</span></td><td class="n">{_word("OpenVLA")}</td></tr>
-<tr><td>place error with / without the external camera, mm (val / test)</td><td class="n">hold still 73 / 66</td><td class="n">32 / 27 against 50 / 47</td><td class="n">{NA}</td><td class="n">{NA}</td></tr>
+<tr><td>place error with / without the external camera, mm (val / test)</td><td class="n">hold still 73 / 66</td><td class="n">32 / 27 against 50 / 47</td><td class="n">{NA}</td><td class="n">100 ms error: 16.5 → 14.4 mrad<br><span class="cap">14 of 20 recordings better</span></td></tr>
 <tr><td>command accuracy of the 1.7 s plan (val / test)</td><td class="n">chance 0.33</td><td class="n">0.40–0.43 / 0.32–0.36</td><td class="n">{NA}</td><td class="n">{NA}</td></tr>
 <tr><td>frame swap: share of the way to the other episode's place point</td><td class="n">control: none</td><td class="n">31 to 33%</td><td class="n">{NA}</td><td class="n">{NA}</td></tr>
 </table>
 <div class="take">{TXT.get("cross_take", "At 100 ms all three models stay close to a constant. The word changes SmolVLA's first motion a little, but not where its plan ends; for OpenVLA no benefit of the right word was detected (48 frames). Only SmolVLA was scored on whole plans, where the external camera lowers the mean place error by about 40%, mostly by removing a few large misses.")}</div>""",
-  "Rows 1 to 4: team protocol (slide @@team_protocol@@), each model's own validation-picked checkpoint, one seed. Rows 5 to 7: SmolVLA deep dive on its own split, mean of two seeds. TurboVLA's weights for the team series were deleted after scoring, so it has no new-object-on-all-episodes and no word-test numbers. OpenVLA predicts one 100 ms step and TurboVLA 1.2 s, so the 1.7 s plan measures apply to SmolVLA only.")
+  "Rows 1 to 4: team protocol (slide @@team_protocol@@), each model's own validation-picked checkpoint, one seed. Rows 5 to 7: SmolVLA deep dive on its own split, mean of two seeds. TurboVLA's weights for the team series were deleted after scoring, so it has no new-object-on-all-episodes and no word-test numbers. OpenVLA predicts one 100 ms step and TurboVLA 1.2 s, so the 1.7 s plan measures apply to SmolVLA only. OpenVLA camera cell: the teammates' camera20 test, adapter after epoch 1, 20 validation and test recordings weighted equally, Wilcoxon with Holm correction p = 0.011; after epochs 2 and 3 the gain is 22% and 18% (18 and 19 of 20 recordings).")
 
 # ---------------------------------------------------------------- 19 limits
 S("limits", 4, """
@@ -387,7 +387,7 @@ S("limits", 4, """
 <div class="cols" style="gap:48px;align-items:stretch">
 <div class="card col"><h4>Limitations</h4>
 <ul style="font-size:24px">
-<li>Offline only: no closed-loop runs, no task success rate. The teammates' MuJoCo set-up gave 0% success for every OpenVLA variant, the untrained one included, so it does not measure anything yet.</li>
+<li>Offline only: no runs on the real robot, no task success rate. The teammates' MuJoCo set-up gives 0% success for every OpenVLA variant, the untrained one included: in 80 control steps the arm never reaches the target. With an action head refitted on 40 simulated demonstrations success is 2 to 30%, and the base model does as well as the fine-tuned ones. The simulator does not yet measure our fine-tuning.</li>
 <li>Same recordings for all models, but each keeps its own recipe, frame sampling and checkpoint rule; one seed for most splits.</li>
 <li>Small test sets: 3 recordings per new object, 10 elsewhere; validation and test recordings come from the same recording days as training.</li>
 <li>The scene layout reveals the target, so our data cannot test command following properly (slide @@leak@@); edited images did not help (slide @@synth@@).</li>
@@ -399,6 +399,7 @@ S("limits", 4, """
 <li>Record about 3 layouts with all three commands, 2 or 3 demonstrations each.</li>
 <li>Score every model on whole plans and on the same frames; average over seeds.</li>
 <li>Validation and test from new recording days.</li>
+<li>Make the simulator usable for ranking: more control steps or starts closer to the target.</li>
 </ul></div>
 </div>""", "The place metric scores where the plan opens the gripper 1.0 to 1.5 s before the release; it does not score grasp quality or collisions. The group analysis and the pooled numbers are exploratory.")
 
@@ -454,7 +455,7 @@ S("team_common", 1, f"""
 <tr><th>Model</th><th class="n">validation, mrad<br>(vs baseline)</th><th class="n">test, mrad<br>(vs baseline)</th><th class="n">gripper error<br>test, 0 to 1</th><th>checkpoint picked</th></tr>
 {_crow}
 </table>
-<p class="cap" style="margin-top:10px">Old fish scenes, wrist camera only: 79 training, 10 validation, 10 test recordings. Joint error of the 100 ms motion in mrad; in parentheses + means better than the constant, − worse.</p>
+<p class="cap" style="margin-top:10px">Old fish scenes, wrist camera only: 79 training, 10 validation, 10 test recordings. Joint error of the 100 ms motion in mrad; in parentheses + means better than the constant, − worse. Fine-tuning matters: on these test frames OpenVLA without its adapter errs twice as much (teammates' check: 1.41° against 0.70°).</p>
 </div>
 <div class="col side">
 {blk("Question", "Trained on the same demonstrations, which model predicts the operator's next motion best?")}
@@ -490,12 +491,12 @@ S("team_series", 1, f"""
 <table class="t" style="font-size:21px">
 <tr><th>Split (test: 3 recordings per new object, 10 otherwise)</th><th class="n">SmolVLA</th><th class="n">TurboVLA</th><th class="n">OpenVLA</th></tr>
 {_srow}
-</table></div>
+</table>
+<div style="margin-top:22px">{blk("Caveat", "Test sets are small. <sup>*</sup>One two-plate test recording is broken (the gripper never closes) and long: two thirds of the frames. SmolVLA and OpenVLA are scored without it; TurboVLA saved no per-recording numbers, so its two rows include it.")}</div></div>
 <div class="col side">
 <h4 style="margin:0">New object, scored on all of its recordings</h4>
 <table class="t" style="font-size:21px"><tr><th>held-out object</th><th class="n">SmolVLA</th><th class="n">OpenVLA</th></tr>{_urow}</table>
 {blk("Result", TXT.get("series_result", "Filled in when the SmolVLA runs finish."))}
-{blk("Caveat", "Test sets are small. <sup>*</sup>One two-plate test recording is broken (the gripper never closes) and long: two thirds of the frames. SmolVLA and OpenVLA are scored without it; TurboVLA saved no per-recording numbers, so its two rows include it.")}
 </div></div>""",
   "Sessions per split as in the teammates' study_20261214 (OpenVLA) and its TurboVLA mirror; SmolVLA trained on the same lists (3 to 4 sessions missing in two splits: dropped when our dataset was built). TurboVLA has the 3-session test only; its weights for these splits were deleted after scoring. Broken recording: paired/session_20261212_153656 (254 of 381 OpenVLA test frames); with it OpenVLA scores 29.0 mrad (−52%) with two cameras and 34.1 mrad (−79%) wrist-only, without it 15.4 (+13%) and 16.9 (+4%). Old fish scenes: same sessions as the common split. Gain = 1 − model error / error of the strongest constant on the same frames.")
 

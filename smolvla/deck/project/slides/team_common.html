@@ -7,7 +7,7 @@
 <tr><th>Model</th><th class="n">validation, mrad<br>(vs baseline)</th><th class="n">test, mrad<br>(vs baseline)</th><th class="n">gripper error<br>test, 0 to 1</th><th>checkpoint picked</th></tr>
 <tr><td><b>SmolVLA</b></td><td class="n">15.9 <span style="color:#B5452F;font-weight:700">(-9%)</span></td><td class="n">14.1 <span style="color:#B5452F;font-weight:700">(-6%)</span></td><td class="n">0.026</td><td style="color:#5A5A5A">by validation (whole 1.7 s plan)</td></tr><tr><td><b>TurboVLA</b></td><td class="n">13.0 <span style="color:#2F6DB5;font-weight:700">(+13%)</span></td><td class="n">13.2 <span style="color:#2F6DB5;font-weight:700">(+7%)</span></td><td class="n">0.065</td><td style="color:#5A5A5A">by validation</td></tr><tr><td><b>OpenVLA</b></td><td class="n">16.8 <span style="color:#B5452F;font-weight:700">(-7%)</span></td><td class="n">12.8 <span style="color:#2F6DB5;font-weight:700">(+3%)</span></td><td class="n">0.081</td><td style="color:#5A5A5A">after 1 epoch, fixed</td></tr>
 </table>
-<p class="cap" style="margin-top:10px">Old fish scenes, wrist camera only: 79 training, 10 validation, 10 test recordings. Joint error of the 100 ms motion in mrad; in parentheses + means better than the constant, − worse.</p>
+<p class="cap" style="margin-top:10px">Old fish scenes, wrist camera only: 79 training, 10 validation, 10 test recordings. Joint error of the 100 ms motion in mrad; in parentheses + means better than the constant, − worse. Fine-tuning matters: on these test frames OpenVLA without its adapter errs twice as much (teammates' check: 1.41° against 0.70°).</p>
 </div>
 <div class="col side">
 <div class="blk"><h4>Question</h4><p>Trained on the same demonstrations, which model predicts the operator's next motion best?</p></div>
