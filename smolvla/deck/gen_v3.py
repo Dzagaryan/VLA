@@ -8,8 +8,8 @@ IMG = dict(abl="38f0d023df9c8fa2336f8886ce7c6117", abl0="f53f6e0c53635518d9a54bc
            cacc="21b9a8f8622841d61637820ca8aa64f3", shift="4131e768dc19be5f6fb066217873ae48", cwhere="920eda3ecbb349ec6b552497fd7d41be", text="21ab37a81d2ba71282edd56941951f41",
            cam_still="4763e77f6ac7d99f4a9e4c53a5dbff90", cam_vid="0edbba704d3a21c63e4a5cc18360ba92", proto_still="ca0d23c6830a51f69cfcfd5e97d85aff",
            cmd_still="c6cc76d5ec95bf555e6b17cdd65a092d", cmd_vid="90add11589c4bf4d08e4670d185c0e1b",
-           raw_still="b987f01b3d863bef0e6e7bd43971869a", raw_vid="0f4adf44c8f19827bdc15750551a5da5", paired2="0430a8ead6a0c1286792d7ec3c53b0af", groups2="7ebba5ebd7e9f06e2654701ea61ede40", text2="9e3d1d23ddb39331703fa90962bb8547", synth="753affd386a389a55abf5a14268e53d9")
-SECS = ["1 Task and data", "2 Models and scoring", "3 What the policy looks at", "4 Does it follow the command?", "5 Conclusions"]
+           raw_still="b987f01b3d863bef0e6e7bd43971869a", raw_vid="0f4adf44c8f19827bdc15750551a5da5", paired2="0430a8ead6a0c1286792d7ec3c53b0af", groups2="7ebba5ebd7e9f06e2654701ea61ede40", text2="9e3d1d23ddb39331703fa90962bb8547", synth="753affd386a389a55abf5a14268e53d9", horizon="1a3bf348cb2fb69a9f864bdbd67eabe1")
+SECS = ["1 Task and data", "2 Three models, one comparison", "3 SmolVLA: what it looks at", "4 Does it follow the command?", "5 Conclusions"]
 FOOT = "Imitation learning on a robot arm · Planning Algorithms in AI · Skoltech 2026"
 slides = []  # (id, sec index or None, body, aside)
 
@@ -37,17 +37,47 @@ def figslide(sid, sec, title, img, alt, side, take=None, cap=None, aside="", img
     S(sid, sec, body, aside)
 
 
+# ================================================================ team comparison (inserted into gen_v3.py)
+SCR = "/private/tmp/claude-501/s/855505978481/scratchpad"
+TT = json.load(open(f"{SCR}/team_tables.json")) if os.path.exists(f"{SCR}/team_tables.json") else {"main": {}, "unseen_all": {}}
+GR = json.load(open(f"{SCR}/team_grounding.json")) if os.path.exists(f"{SCR}/team_grounding.json") else {}
+TXT = json.load(open(f"{SCR}/team_text.json")) if os.path.exists(f"{SCR}/team_text.json") else {}
+MODELS = ["SmolVLA", "TurboVLA", "OpenVLA"]
+PEND = '<span class="planned">running</span>'
+
+
+def trow(key, model):
+    for r in TT["main"].get(key, []):
+        if r["model"] == model:
+            return r
+    return None
+
+
+def cell(r, grey_base=True):
+    if not r:
+        return PEND
+    sk = r["skill"] * 100
+    col = "#2F6DB5" if sk > 0 else "#B5452F"
+    return (f'{r["joints_mrad"]:.1f} <span style="color:{col};font-weight:700">({sk:+.0f}%)</span>')
+
+
+
+SER = [("all-objects", "three objects", "all objects in training"),
+       ("holdout-fish", "new object: fish", "trained on pig + corn"), ("holdout-pig", "new object: pig", "trained on fish + corn"),
+       ("holdout-corn", "new object: corn", "trained on fish + pig"), ("paired-both", "fish scenes, two cameras", "two plates"),
+       ("paired-wrist", "fish scenes, wrist only", "external view removed")]
+
 # ---------------------------------------------------------------- 1 title
 S("title", None, """
 <p style="font-size:24px;color:#4F5A68;margin-bottom:22px">Planning Algorithms in AI · final project · Skoltech, December 2026</p>
 <h1 style="max-width:1500px">Imitation learning on a robot arm</h1>
-<p style="font-size:36px;line-height:1.3;margin-top:22px;max-width:1450px;color:#2F6DB5;font-weight:600">A two-camera pick-and-place dataset and three fine-tuned vision-language-action policies</p>
+<p style="font-size:36px;line-height:1.3;margin-top:22px;max-width:1500px;color:#2F6DB5;font-weight:600">One pick-and-place dataset, three fine-tuned vision-language-action policies: SmolVLA, TurboVLA and OpenVLA</p>
 <table class="t" style="margin-top:40px;max-width:1150px">
 <tr><th>Team member</th><th>Contribution</th></tr>
 <tr><td>[name]</td><td>[dataset role]; SmolVLA fine-tuning and evaluation</td></tr>
-<tr><td>[name]</td><td>[dataset role]; model 2</td></tr>
-<tr><td>[name]</td><td>[dataset role]; model 3</td></tr>
-</table>""", "All results are offline: the policy sees a recorded frame and predicts the next 1.7 s of actions. Nothing was run on the robot in closed loop.",
+<tr><td>[name]</td><td>[dataset role]; TurboVLA fine-tuning, team comparison</td></tr>
+<tr><td>[name]</td><td>[dataset role]; OpenVLA fine-tuning</td></tr>
+</table>""", "All results are offline: a policy sees a recorded frame and predicts what the operator does next. Nothing was run on the robot in closed loop.",
   cls="title", style="justify-content:center;padding-top:80px")
 
 # ---------------------------------------------------------------- 2 overview
@@ -57,27 +87,27 @@ S("overview", 0, """
 <div class="col">
 <div class="card"><h4>Goal</h4><p>A robot arm picks the object named in the command (fish, pig or corn) and puts it on the plate with the cross. The policy is a pretrained vision-language-action model fine-tuned on our own demonstrations.</p></div>
 <div class="card"><h4>What we did</h4>
-<ul style="font-size:25px"><li>Recorded 188 pick-and-place demonstrations with two cameras; 180 kept.</li>
-<li>Fine-tuned SmolVLA with the wrist camera only and with both cameras, two seeds each; the teammates fine-tuned models 2 and 3.</li>
-<li>Scored offline, on recorded frames: where would the policy put the object?</li></ul></div>
+<ul style="font-size:25px"><li>Recorded 287 teleoperated demonstrations in three sets.</li>
+<li>Fine-tuned three models of very different size: SmolVLA (0.45B), TurboVLA (0.2B), OpenVLA (7B).</li>
+<li>Scored them offline on the same recordings, none of them used in training; then looked closer at SmolVLA.</li></ul></div>
 </div>
 <div class="col">
 <h3 style="margin-bottom:4px">What we tested</h3>
-<div class="item"><div class="num">1</div><p><b>Placing.</b> Does the external camera help the policy put the object in the right place?</p></div>
-<div class="item"><div class="num">2</div><p><b>Inputs.</b> How does the plan change when we remove or swap one input: an image or the command?</p></div>
-<div class="item"><div class="num">3</div><p><b>Command.</b> In a scene with three objects, does the plan go to the object named in the command?</p></div>
-<div class="item"><div class="num">4</div><p><b>Edited images.</b> Does training on images where the layout does not reveal the target help with the command?</p></div>
-<div class="item"><div class="num">5</div><p><b>Camera shift.</b> How do the policies work after the external camera was moved?</p></div>
+<div class="item"><div class="num">1</div><p><b>Comparison.</b> On the same recordings, which model best predicts the operator's next motion?</p></div>
+<div class="item"><div class="num">2</div><p><b>Horizon.</b> How does the error grow when a model plans further ahead?</p></div>
+<div class="item"><div class="num">3</div><p><b>New object.</b> Does a model trained on two objects handle the third?</p></div>
+<div class="item"><div class="num">4</div><p><b>Camera.</b> Does the external camera help SmolVLA put the object in the right place?</p></div>
+<div class="item"><div class="num">5</div><p><b>Command.</b> Does any model use the object word in the command?</p></div>
 </div>
 </div>
 <div style="margin-top:auto"><h4 style="margin-bottom:12px">Plan of the talk</h4>
 <div class="cols" style="gap:16px;align-items:stretch">
-<div class="card col" style="gap:4px;padding:14px 18px"><b style="font-size:24px">1 Task and data</b><span class="cap">slides 3 to 5</span></div>
-<div class="card col" style="gap:4px;padding:14px 18px"><b style="font-size:24px">2 Models and scoring</b><span class="cap">slides 6 and 7</span></div>
-<div class="card col" style="gap:4px;padding:14px 18px"><b style="font-size:24px">3 What the policy looks at</b><span class="cap">slides 8 to 12</span></div>
-<div class="card col" style="gap:4px;padding:14px 18px"><b style="font-size:24px">4 Does it follow the command?</b><span class="cap">slides 13 to 17</span></div>
-<div class="card col" style="gap:4px;padding:14px 18px"><b style="font-size:24px">5 Conclusions</b><span class="cap">slides 18 to 20</span></div>
-</div></div>""", "Place error, the main metric: distance between where the plan would release the object and where the operator released it. The test split was evaluated once, at the end.")
+<div class="card col" style="gap:4px;padding:14px 18px"><b style="font-size:24px">1 Task and data</b><span class="cap">slides @@il@@ to @@data@@</span></div>
+<div class="card col" style="gap:4px;padding:14px 18px"><b style="font-size:24px">2 Three models, one comparison</b><span class="cap">slides @@models@@ to @@team_series@@</span></div>
+<div class="card col" style="gap:4px;padding:14px 18px"><b style="font-size:24px">3 SmolVLA: what it looks at</b><span class="cap">slides @@splits@@ to @@swap@@</span></div>
+<div class="card col" style="gap:4px;padding:14px 18px"><b style="font-size:24px">4 Does it follow the command?</b><span class="cap">slides @@leak@@ to @@synth@@</span></div>
+<div class="card col" style="gap:4px;padding:14px 18px"><b style="font-size:24px">5 Conclusions</b><span class="cap">slides @@cross@@ to @@summary@@</span></div>
+</div></div>""", "Two metrics. Team comparison: error of the predicted joint motion over the next 100 ms against a constant baseline. SmolVLA deep dive: place error, the distance between where the 1.7 s plan would release the object and where the operator released it. Test recordings were scored once, at the end.")
 
 # ---------------------------------------------------------------- 3 il
 S("il", 0, """
@@ -88,9 +118,9 @@ S("il", 0, """
 <table class="t">
 <tr><td style="width:240px">state <i>s(t)</i></td><td>wrist image, external image, 6 joint angles and the gripper opening</td></tr>
 <tr><td>goal</td><td>the command, for example "put the corn on the plate"</td></tr>
-<tr><td>action</td><td>a chunk <i>a(t) … a(t+49)</i>: joint and gripper targets for the next 1.7 s, as offsets from the current joint angles</td></tr>
+<tr><td>action</td><td>a chunk of future joint and gripper targets: SmolVLA 50 steps (1.7 s), TurboVLA 12 steps of 100 ms, OpenVLA one 100 ms step</td></tr>
 <tr><td>policy <i>π</i></td><td>a pretrained vision-language-action model, fine-tuned on our data</td></tr>
-<tr><td>loss</td><td>flow matching, a denoising objective from the diffusion-policy family</td></tr>
+<tr><td>loss</td><td>SmolVLA: flow matching (denoising); TurboVLA: L1 on the chunk; OpenVLA: cross-entropy on action tokens</td></tr>
 </table>
 </div>
 <div class="col card" style="flex:1">
@@ -100,8 +130,8 @@ S("il", 0, """
 </div>
 </div>
 <div class="cols" style="gap:24px;margin-top:18px;align-items:stretch">
-<div class="card col" style="gap:4px"><h4>Training data</h4><p style="font-size:24px">126 training episodes at 30 Hz give about 28 thousand frames; each frame is one pair (state, next 50 actions).</p></div>
-<div class="card col" style="gap:4px"><h4>Training length</h4><p style="font-size:24px">8000 steps with batch 40, which is about 11 epochs over these 28 thousand frames.</p></div>
+<div class="card col" style="gap:4px"><h4>Training data (SmolVLA)</h4><p style="font-size:24px">126 training episodes at 30 Hz give about 28 thousand frames; each frame is one pair (state, next 50 actions).</p></div>
+<div class="card col" style="gap:4px"><h4>Training length (SmolVLA)</h4><p style="font-size:24px">8000 steps with batch 40, about 11 epochs over these 28 thousand frames.</p></div>
 <div class="card col" style="gap:4px"><h4>Correlated frames</h4><p style="font-size:24px">Neighbouring frames have almost the same targets, so the effective number of independent samples is closer to 126 episodes than to 28 thousand frames.</p></div>
 </div>
 """,
@@ -114,12 +144,12 @@ S("data", 0, f"""
 <p class="cap" style="margin-top:10px">One validation demonstration in real time: wrist camera on the left, external camera on the right. The operator picks up the pig and puts it on the plate.</p>
 <div class="cols" style="margin-top:24px;gap:36px;align-items:stretch">
 <div class="card col"><h4>Hardware</h4><p style="font-size:24px">6-joint arm with a parallel gripper, 30 Hz. Wrist camera RealSense D405, external camera D435, both stored at 448 × 252 px. A demonstration takes 6 to 10 s.</p></div>
-<div class="card col"><h4>Two kinds of scene</h4><p style="font-size:24px"><b>Fish scenes</b> (99): the fish, a plain plate and a plate with a black cross; the fish always goes onto the cross plate. Plates and fish move between blocks of ~10 recordings. <b>Three-object scenes</b> (89): fish, pig and corn and one plate that stays put; the command names the object to take.</p></div>
+<div class="card col"><h4>Three sets of recordings</h4><p style="font-size:22px"><b>Old fish scenes</b> (99): wrist camera only. <b>Fish scenes</b> (99): the fish, a plain plate and a plate with a black cross; the fish always goes onto the cross plate; plates and fish move between blocks of ~10 recordings. <b>Three-object scenes</b> (89): fish, pig and corn and one plate that stays put; the command names the object to take.</p></div>
 <div class="card col"><h4>Commands</h4><p style="font-size:22px">4 wordings per object, X = fish, pig or corn:<br>1. "pick up the X and put it on the plate"<br>2. "put the X on the plate"<br>3. "move the X onto the plate"<br>4. "place the X on a plate"</p></div>
-</div>""", "The clip is validation episode 153 in real time. An earlier fish-only, wrist-only dataset of 99 demonstrations was used for first tests and is not part of the 180.")
+</div>""", "The clip is validation episode 153 in real time. In the old fish scenes the external camera pointed at the ceiling, so only the wrist view is used there. The SmolVLA deep dive uses the two-camera sets (188 recordings, 180 kept); the team comparison uses all three sets.")
 
 # ---------------------------------------------------------------- 5 splits
-S("splits", 0, f"""
+S("splits", 2, f"""
 <h2>From 188 recordings to the training, validation and test splits</h2>
 <div class="cols" style="gap:52px">
 <div class="col" style="flex:1.35">
@@ -137,7 +167,7 @@ S("splits", 0, f"""
 <div class="col side">
 <div class="blk"><h4>Dropped: 8</h4><p>7 recordings have no grasp and release in the gripper log: the gripper stays open, stays closed, or never opens again. In 1 the external camera was misplaced.</p></div>
 <div class="blk"><h4>Camera moved: 14</h4><p>The last 14 fish-scene recordings were made after the external camera moved. The pictures show the shift: left, the last training episode; right, the first after the move; the dashed lines mark the same pixels. These 14 are kept apart as a test of camera shift and never used for training.</p></div>
-<div class="blk"><h4>Sessions and splits</h4><p>Each three-object group was recorded in a session of its own, so layouts inside a group look alike (see slide 13). Episodes were assigned to the splits at random within each group.</p></div>
+<div class="blk"><h4>Sessions and splits</h4><p>Each three-object group was recorded in a session of its own, so layouts inside a group look alike (see slide @@leak@@). Episodes were assigned to the splits at random within each group.</p></div>
 </div>
 </div>
 """,
@@ -146,27 +176,27 @@ S("splits", 0, f"""
 # ---------------------------------------------------------------- 6 models
 S("models", 1, """
 <h2>Three pretrained VLA models, one per team member</h2>
-<table class="t" style="font-size:22px">
-<tr><th style="width:280px"></th><th>Model 1: SmolVLA</th><th>Model 2: [name]</th><th>Model 3: [name]</th></tr>
-<tr><td>fine-tuned by</td><td>[name]</td><td class="planned">[name]</td><td class="planned">[name]</td></tr>
-<tr><td>size, source</td><td>about 450M parameters, lerobot/smolvla_base</td><td class="planned">[size, source]</td><td class="planned">[size, source]</td></tr>
-<tr><td>fine-tuning</td><td>LoRA rank 16 on the vision-language model; the action expert trained in full</td><td class="planned">[method]</td><td class="planned">[method]</td></tr>
-<tr><td>actions</td><td>chunks of 50 steps (1.7 s): 6 joints and the gripper, given as offsets from the current joint angles</td><td class="planned">[chunk, action space]</td><td class="planned">[chunk, action space]</td></tr>
-<tr><td>conditions</td><td>wrist camera only, and wrist + external camera; 2 training seeds each; one extra two-camera run, the <b>balanced run</b>: more weight on three-object frames near the grasp, a random wording for every sample</td><td class="planned">[conditions, seeds]</td><td class="planned">[conditions, seeds]</td></tr>
-<tr><td>schedule</td><td>batch 40, 8000 steps, one GPU, 1.3 to 2.5 h per run</td><td class="planned">[schedule]</td><td class="planned">[schedule]</td></tr>
+<table class="t" style="font-size:21px">
+<tr><th style="width:250px"></th><th>SmolVLA</th><th>TurboVLA</th><th>OpenVLA</th></tr>
+<tr><td>size, start point</td><td>0.45B, lerobot/smolvla_base</td><td>0.2B, its LIBERO checkpoint</td><td>7B, openvla/openvla-7b</td></tr>
+<tr><td>inputs</td><td>wrist + external image, joint angles, command</td><td>wrist + external image (256 px), joint angles, command</td><td>one 224 px image: wrist above, external below (two 224 × 112 halves); command; <b>no joint angles</b></td></tr>
+<tr><td>output</td><td><b>plan of 50 steps, 1.7 s</b>: joint and gripper targets</td><td><b>plan of 12 steps</b>: joint change per 100 ms, gripper</td><td><b>one step</b>: joint change over the next 100 ms, gripper</td></tr>
+<tr><td>fine-tuning</td><td>LoRA rank 16 on the language model; action expert in full; flow matching</td><td>all weights</td><td>LoRA rank 16; actions as tokens</td></tr>
+<tr><td>schedule</td><td>batch 40, about 9 epochs (deep dive: 11), one L40</td><td>batch 32, 3 to 7 epochs, one A100</td><td>batch 16, 1 to 3 epochs, one A100</td></tr>
+<tr><td>inference</td><td>0.2 to 0.27 s per 1.7 s plan, 2 GB (our shared L40)</td><td>31 ms, 0.9 GB on an RTX 4090 (paper)</td><td>about 6 actions/s, 15 GB on an RTX 4090 (paper)</td></tr>
 </table>
-<h4 style="margin-top:18px;margin-bottom:8px">How SmolVLA turns inputs into a chunk</h4>
+<h4 style="margin-top:16px;margin-bottom:8px">How SmolVLA turns inputs into a plan</h4>
 <div class="flow">
 <div class="box">wrist image<br>external image<br>command text</div><span class="arr">→</span>
 <div class="box wide"><b>vision-language model</b> SmolVLM2, 16 layers<br>frozen; LoRA adds small rank-16 matrices to attention</div><span class="arr">→</span>
-<div class="box wide"><b>action expert</b>, trained in full<br>turns random start noise into a chunk in 10 steps (flow matching); also sees the joint state</div><span class="arr">→</span>
-<div class="box">chunk: 50 steps<br>× (6 joints + gripper)</div>
+<div class="box wide"><b>action expert</b>, trained in full<br>turns random start noise into a plan in 10 steps (flow matching); also sees the joint angles</div><span class="arr">→</span>
+<div class="box">plan: 50 steps<br>× (6 joints + gripper)</div>
 </div>
 """,
-  "SmolVLA: the SmolVLM2 vision-language model cut to 16 layers, plus an action expert that turns random start noise into an action chunk by flow matching. LoRA targets the attention projections. Light image augmentation (brightness, contrast, ±4 px shift). Batch 64 and 48 ran out of memory with two cameras, so every compared run uses batch 40, scored at its last checkpoint. Balanced sampling: three-object frames near the grasp weighted 1 to 7, the three objects weighted equally, fish2cam x0.5, a new wording for every training item.")
+  "SmolVLA is trained on offsets from the current joint angles and scored on absolute targets. Its inference time was measured at batch 1 on an L40 that another job was using at the same time, so it is an upper bound. TurboVLA and OpenVLA inference numbers come from their papers (RTX 4090), not from our hardware; the team did not measure them. TurboVLA starts from its LIBERO checkpoint; OpenVLA keeps the language model frozen and trains LoRA adapters. SmolVLA: light image augmentation (brightness, contrast, ±4 px shift).")
 
 # ---------------------------------------------------------------- 7 protocol
-S("protocol", 1, f"""
+S("protocol", 2, f"""
 <h2>How a plan is scored: where would the policy put the object?</h2>
 <div class="split">
 <div class="figbox"><img class="fig" src="{B(IMG['proto_still'])}" alt="External camera view of a fish scene with two plans drawn on the table and the operator's release point marked" style="transform:translate(0, 2px)">
@@ -224,7 +254,7 @@ S("camvideo", 2, f"""
 <div class="figbox vbox"><img class="vid" src="{B(IMG['cam_still'])}" data-video="{B(IMG['cam_vid'])}" alt="Video: external camera view of a fish scene with a plain plate and a cross plate; the two-camera plan in blue ends near the plate the operator uses, the wrist-only plan in orange ends near the other plate" style="width:1200px;height:600px;transform:translate(0, 1px)"></div>
 <div class="side">
 {blk("Videos", "Two fish-scene validation episodes in real time, external camera, seed 1. At every frame both policies plan the next 1.7 s from the same start noise.")}
-{blk("Legend", "Colours, X and rings as on slide 7. Cards: error of the current plan and the episode score.")}
+{blk("Legend", "Colours, X and rings as on slide @@protocol@@. Cards: error of the current plan and the episode score.")}
 {blk("Result", "Episode scores: wrist-only 100 and 125 mm, two-camera 16 and 51 mm. The blue badge marks the scoring window.")}
 </div></div>
 <div class="take">Plans are drawn on the table under the gripper. The white dot is the gripper point the plans are computed for; the dashed line drops it to the table, where the lines start. Drawing error typically 2 to 4 cm; the mm numbers are computed in robot coordinates.</div>""",
@@ -285,7 +315,7 @@ S("cmdvideo", 3, f"""
 {blk("Result", "At 0.3 s in the first episode all three plans head to the corn, while the operator takes the pig. The three plans stay close together.")}
 </div></div>
 <div class="take">Not hand-picked: the first validation episode of the pig and of the fish group.</div>""",
-  "Paths are drawn on the table plane with the fitted camera model (typically 2 to 4 cm off). Object rings sit at the detected colour blobs (the fish in the second episode was placed by hand: the detector missed it); the cards use these positions on the table, so they can differ slightly from the command test of slide 14, which uses the table homography. All three plans share one start noise per frame, so the differences between them come from the command alone.")
+  "Paths are drawn on the table plane with the fitted camera model (typically 2 to 4 cm off). Object rings sit at the detected colour blobs (the fish in the second episode was placed by hand: the detector missed it); the cards use these positions on the table, so they can differ slightly from the command test of slide @@cmd@@, which uses the table homography. All three plans share one start noise per frame, so the differences between them come from the command alone.")
 
 # ---------------------------------------------------------------- 17 text
 figslide("text", 3, "The command text changes the plan, but not towards the named object", "text2",
@@ -304,7 +334,7 @@ S("synth", 3, f"""
 <div class="figbox"><img class="fig" src="{B(IMG['synth'])}" alt="Four external camera frames of one scene: the recorded frame and three edited versions where the fish, pig, corn and the cross plate are cut out and pasted at new places; grey fill patches remain where objects were removed" style="max-height:560px">
 <p class="figcap"><b>One recorded frame and three edited versions.</b> SAM 2 cuts out the objects and the cross plate; the holes are filled from the empty table; everything is pasted where it stood in other episodes. Each version gets its own command. Grey patches and rough edges remain.</p></div>
 <div class="side">
-{blk("Setup", "Train on images where the layout does not give the target away. 289 edited images from 15 three-object episodes (164 for training). The named object is pasted where the operator grasped; the guess of slide 13 falls to 0.33. 2500 more steps; an edited image replaces the real one in 60% of the frames that have edited versions. Control: the same steps on real images.")}
+{blk("Setup", "Train on images where the layout does not give the target away. 289 edited images from 15 three-object episodes (164 for training). The named object is pasted where the operator grasped; the guess of slide @@leak@@ falls to 0.33. 2500 more steps; an edited image replaces the real one in 60% of the frames that have edited versions. Control: the same steps on real images.")}
 <table class="t" style="font-size:22px">
 <tr><th>Measure</th><th class="n">edited</th><th class="n">control</th></tr>
 <tr><td>command accuracy, real frames, val / test</td><td class="n">0.39 / 0.31</td><td class="n">0.38 / 0.29</td></tr>
@@ -314,66 +344,200 @@ S("synth", 3, f"""
 {blk("Why", "On its own training frames the edited run is also at chance (0.34), and its plans for the three commands end closer together than in the control (23 against 49 mm); on held-out frames they do not (42 against 47 mm). Likely reason: the three versions of a frame share one arm pose and one recorded motion, so the policy can fit them without the word.")}
 </div></div>
 <div class="take">No measurable change (164 training images, one run). A fair test still needs real recordings of the same scene with each command.</div>""",
-  "Command accuracy as on slide 14 (chance 0.33); the wrist image is black before the grasp in training and test. 95% intervals on real frames: edited val 0.39 [0.35, 0.44], test 0.31 [0.27, 0.34]; control val 0.38 [0.27, 0.50], test 0.29 [0.25, 0.32]. On held-out edited frames 65 to 69% of the plans for a wrong command still go to the true target (control 67 to 88%; 89% on the edited run's training frames), so the arm still reveals it. The leak check covers only object and plate positions. A first version moved only the objects, not the plate; the plate still gave the target away and the policy learned that instead. Only 15 episodes gave usable cut-outs.")
+  "Command accuracy as on slide @@cmd@@ (chance 0.33); the wrist image is black before the grasp in training and test. 95% intervals on real frames: edited val 0.39 [0.35, 0.44], test 0.31 [0.27, 0.34]; control val 0.38 [0.27, 0.50], test 0.29 [0.25, 0.32]. On held-out edited frames 65 to 69% of the plans for a wrong command still go to the true target (control 67 to 88%; 89% on the edited run's training frames), so the arm still reveals it. The leak check covers only object and plate positions. A first version moved only the objects, not the plate; the plate still gave the target away and the policy learned that instead. Only 15 episodes gave usable cut-outs.")
 
 # ---------------------------------------------------------------- 19 cross
-S("cross", 4, """
-<h2>Results of the three models</h2>
-<table class="t" style="font-size:23px">
-<tr><th style="width:600px">Measure (validation unless noted)</th><th class="n">reference</th><th class="n">SmolVLA</th><th class="n">Model 2</th><th class="n">Model 3</th><th class="n">slide</th></tr>
-<tr><td>place error, two cameras, mm (val / test)</td><td class="n">hold still 73.0 / 65.8</td><td class="n">32.2 / 26.7</td><td class="n planned">[ ]</td><td class="n planned">[ ]</td><td class="n">8</td></tr>
-<tr><td>place error, wrist camera only, mm (val / test)</td><td class="n">hold still 73.0 / 65.8</td><td class="n">50.0 / 47.4</td><td class="n planned">[ ]</td><td class="n planned">[ ]</td><td class="n">8</td></tr>
-<tr><td>episodes better with the external camera (val / test)</td><td class="n">half</td><td class="n">13 of 17 / 16 of 23</td><td class="n planned">[ ]</td><td class="n planned">[ ]</td><td class="n">8</td></tr>
-<tr><td>two cameras, external image removed, mm</td><td class="n">hold still 73.0</td><td class="n">92.2</td><td class="n planned">[ ]</td><td class="n planned">[ ]</td><td class="n">11</td></tr>
-<tr><td>two cameras, command text removed, mm</td><td class="n">all inputs 32.2</td><td class="n">31.8</td><td class="n planned">[ ]</td><td class="n planned">[ ]</td><td class="n">11</td></tr>
-<tr><td>frame swap: share of the way to the other place point</td><td class="n">control: no direction</td><td class="n">31 to 33%</td><td class="n planned">[ ]</td><td class="n planned">[ ]</td><td class="n">12</td></tr>
-<tr><td>command accuracy (val / test)</td><td class="n">chance 0.33</td><td class="n">0.40–0.43 / 0.32–0.33</td><td class="n planned">[ ]</td><td class="n planned">[ ]</td><td class="n">14</td></tr>
-<tr><td>test plans to the operator's object when another is named</td><td class="n">when named: 0.79</td><td class="n">0.75 to 0.78</td><td class="n planned">[ ]</td><td class="n planned">[ ]</td><td class="n">14</td></tr>
-<tr><td>camera-moved episodes (14), place error, mm</td><td class="n">hold still 98</td><td class="n">173 (wrist-only 235)</td><td class="n planned">[ ]</td><td class="n planned">[ ]</td><td class="n">5</td></tr>
+def _count_pos(m):
+    ks = [k + "/test" for k, _, _ in SER if not (m == "TurboVLA" and k.startswith("paired"))]
+    rs = [trow(k, m) for k in ks]; rs = [r for r in rs if r]
+    return f"{sum(r['skill'] > 0 for r in rs)} of {len(rs)}" if rs else PEND
+
+
+def _gain_range(m):
+    rs = [next((r for r in TT.get("unseen_all", {}).get(f"holdout-{o}", []) if r["model"] == m), None) for o in ("fish", "pig", "corn")]
+    rs = [r for r in rs if r]
+    return (f"{min(r['skill'] for r in rs) * 100:+.0f} to {max(r['skill'] for r in rs) * 100:+.0f}%" if rs else PEND)
+
+
+def _word(m):
+    d = GR.get(m.lower(), {}).get("all-objects", {}).get("heldout")
+    return f"{d['right_word_closest_tie_aware']:.2f} [{d['closest_ci95'][0]:.2f}, {d['closest_ci95'][1]:.2f}]" if d else PEND
+
+
+_ct = {m: trow("common/test", m) for m in MODELS}
+NA = '<span style="color:#8C877E">not scored: no 1.7 s plan</span>'
+S("cross", 4, f"""
+<h2>Results at a glance</h2>
+<table class="t" style="font-size:22px">
+<tr><th style="width:560px">Measure</th><th class="n">reference</th><th class="n">SmolVLA</th><th class="n">TurboVLA</th><th class="n">OpenVLA</th></tr>
+<tr><td>common split, test: joint error of the 100 ms motion, mrad (gain over the constant)</td><td class="n">constant</td>{"".join(f'<td class="n">{cell(_ct[m])}</td>' for m in MODELS)}</tr>
+<tr><td>team series: test splits where the model beats the constant (comparable splits)</td><td class="n"></td>{"".join(f'<td class="n">{_count_pos(m)}</td>' for m in MODELS)}</tr>
+<tr><td>new object, all its episodes: gain over the constant</td><td class="n">0%</td><td class="n">{_gain_range("SmolVLA")}</td><td class="n"><span style="color:#8C877E">3-recording test only: −1 to +6%</span></td><td class="n">{_gain_range("OpenVLA")}</td></tr>
+<tr><td>right word gives the closest motion (same frames)</td><td class="n">chance 0.33</td><td class="n">{_word("SmolVLA")}</td><td class="n"><span style="color:#8C877E">not tested</span></td><td class="n">{_word("OpenVLA")}</td></tr>
+<tr><td>place error with / without the external camera, mm (val / test)</td><td class="n">hold still 73 / 66</td><td class="n">32 / 27 against 50 / 47</td><td class="n">{NA}</td><td class="n">{NA}</td></tr>
+<tr><td>command accuracy of the 1.7 s plan (val / test)</td><td class="n">chance 0.33</td><td class="n">0.40–0.43 / 0.32–0.36</td><td class="n">{NA}</td><td class="n">{NA}</td></tr>
+<tr><td>frame swap: share of the way to the other episode's place point</td><td class="n">control: none</td><td class="n">31 to 33%</td><td class="n">{NA}</td><td class="n">{NA}</td></tr>
 </table>
-<p class="note" style="margin-top:14px">SmolVLA: two-camera condition, mean or range over two seeds. Camera-moved: 14 fish episodes recorded after the external camera was shifted; every policy is worse than holding still there. Balanced run (slide 6): place error 27.5 / 26.0 mm, command accuracy still at chance.</p>
-<div class="take">SmolVLA places the object within about 3 cm with both cameras and does not follow the object word. All models are evaluated with the same code.</div>""",
-  "A model trained without the external camera has only the wrist-only row.")
+<div class="take">{TXT.get("cross_take", "At 100 ms all three models stay close to a constant. The word changes SmolVLA's first motion a little, but not where its plan ends; for OpenVLA no benefit of the right word was detected (48 frames). Only SmolVLA was scored on whole plans, where the external camera lowers the mean place error by about 40%, mostly by removing a few large misses.")}</div>""",
+  "Rows 1 to 4: team protocol (slide @@team_protocol@@), each model's own validation-picked checkpoint, one seed. Rows 5 to 7: SmolVLA deep dive on its own split, mean of two seeds. TurboVLA's weights for the team series were deleted after scoring, so it has no new-object-on-all-episodes and no word-test numbers. OpenVLA predicts one 100 ms step and TurboVLA 1.2 s, so the 1.7 s plan measures apply to SmolVLA only.")
 
 # ---------------------------------------------------------------- 19 limits
 S("limits", 4, """
 <h2>Limitations and next steps</h2>
 <div class="cols" style="gap:48px;align-items:stretch">
 <div class="card col"><h4>Limitations</h4>
-<ul style="font-size:26px">
-<li>Offline plans only: no closed-loop runs, no task success rate.</li>
-<li>Validation and test come from the training sessions. On the 14 camera-moved episodes every policy is worse than holding still (173 and 235 mm against 98 mm).</li>
-<li>17 + 23 episodes for placing, 9 + 15 scenes for commands. Episodes cluster by session, so the intervals are too narrow.</li>
-<li>Two training seeds and one start-noise draw per plan.</li>
-<li>The layout reveals the target, so our data cannot test command following properly. Training on edited images did not change this (slide 17).</li>
-<li>Approximate geometry: learned kinematics; object positions from an image-to-table mapping with a median error of 5.5 cm.</li>
+<ul style="font-size:24px">
+<li>Offline only: no closed-loop runs, no task success rate. The teammates' MuJoCo set-up gave 0% success for every OpenVLA variant, the untrained one included, so it does not measure anything yet.</li>
+<li>Same recordings for all models, but each keeps its own recipe, frame sampling and checkpoint rule; one seed for most splits.</li>
+<li>Small test sets: 3 recordings per new object, 10 elsewhere; validation and test recordings come from the same recording days as training.</li>
+<li>The scene layout reveals the target, so our data cannot test command following properly (slide @@leak@@); edited images did not help (slide @@synth@@).</li>
+<li>Approximate geometry for the plan scores: learned kinematics, a fitted camera model.</li>
 </ul></div>
 <div class="card col"><h4>Next steps</h4>
-<ul style="font-size:26px">
-<li>Record about 3 layouts with all three commands, 2 or 3 demonstrations each (18 to 27 episodes).</li>
-<li>Move the plate in the three-object scenes too, to test whether the camera gain follows plate variation.</li>
-<li>Run both policies on the robot from the same start layouts.</li>
-<li>Validation and test from new sessions; a third seed; several noise draws.</li>
+<ul style="font-size:24px">
+<li>Run the models on the robot from the same start layouts, at least 25 episodes each, and report success with intervals.</li>
+<li>Record about 3 layouts with all three commands, 2 or 3 demonstrations each.</li>
+<li>Score every model on whole plans and on the same frames; average over seeds.</li>
+<li>Validation and test from new recording days.</li>
 </ul></div>
 </div>""", "The place metric scores where the plan opens the gripper 1.0 to 1.5 s before the release; it does not score grasp quality or collisions. The group analysis and the pooled numbers are exploratory.")
 
 # ---------------------------------------------------------------- 20 summary
-S("summary", 4, """
+S("summary", 4, f"""
 <h2>Summary</h2>
-<div class="col" style="gap:18px;max-width:1700px">
-<div class="item"><div class="num">1</div><p class="big"><b>Dataset.</b> 180 demonstrations with a wrist and an external camera: 126 for training, 17 validation, 23 test, 14 with a moved camera.</p></div>
-<div class="item"><div class="num">2</div><p class="big"><b>Camera.</b> With the external camera SmolVLA's mean place error drops from 50 to 32 mm (validation) and from 47 to 27 mm (test). The gain comes mostly from the fish scenes, where the cross plate moves; the typical episode gains 3 to 4 mm, sign test on test: p&nbsp;=&nbsp;0.09.</p></div>
-<div class="item"><div class="num">3</div><p class="big"><b>Inputs.</b> Placing depends on both images. An image from another episode moves the plan about 110 mm, almost all of it towards that episode's plate.</p></div>
-<div class="item"><div class="num">4</div><p class="big"><b>Command.</b> No run goes to the named object clearly more often than chance. The plate and the layout reveal the target, so the data rarely require reading the word. Training on edited images did not change this.</p></div>
-<div class="item"><div class="num">5</div><p class="big"><b>Limitations.</b> All results are offline plans on the recorded sessions; nothing was run on the robot in closed loop.</p></div>
+<div class="col" style="gap:16px;max-width:1720px">
+<div class="item"><div class="num">1</div><p class="big"><b>Data.</b> 287 teleoperated demonstrations in three sets, shared by three fine-tuned models: SmolVLA, TurboVLA and OpenVLA.</p></div>
+<div class="item"><div class="num">2</div><p class="big"><b>Comparison.</b> {TXT.get("sum_compare", "On the same recordings the three models are close to a constant baseline at 100 ms.")}</p></div>
+<div class="item"><div class="num">3</div><p class="big"><b>Horizon and camera.</b> Over a 1.7 s plan SmolVLA beats the constant by 41% (common split) and halves the hold-still error (deep dive); with the external camera its place error drops from 50 to 32 mm (validation) and 47 to 27 mm (test).</p></div>
+<div class="item"><div class="num">4</div><p class="big"><b>New object.</b> {TXT.get("sum_new", "On an object never seen in training the gain over the constant shrinks or disappears.")}</p></div>
+<div class="item"><div class="num">5</div><p class="big"><b>Command.</b> {TXT.get("sum_word", "Neither OpenVLA nor SmolVLA uses the object word; the scene layout already reveals the target.")}</p></div>
+<div class="item"><div class="num">6</div><p class="big"><b>Limitations.</b> All results are offline; the next step is the robot in closed loop.</p></div>
 </div>
-<div class="cols" style="gap:24px;margin-top:48px;align-items:stretch">
-<div class="card col" style="gap:2px"><span style="font-size:50px;font-weight:700;color:#2F6DB5">50 → 32 mm</span><span class="cap">mean place error with the external camera (validation)</span></div>
-<div class="card col" style="gap:2px"><span style="font-size:50px;font-weight:700;color:#2F6DB5">110 to 118 mm</span><span class="cap">plan shift when the external image comes from another episode</span></div>
-<div class="card col" style="gap:2px"><span style="font-size:50px;font-weight:700;color:#2F6DB5">0.32 to 0.43</span><span class="cap">command accuracy; chance is 0.33</span></div>
-</div>""", "Numbers behind each point: (1) slide 5; (2) slides 8 and 9; (3) slides 11 and 12; (4) slides 13 to 17; (5) slides 18 and 19.")
+<div class="cols" style="gap:24px;margin-top:40px;align-items:stretch">
+<div class="card col" style="gap:2px"><span style="font-size:50px;font-weight:700;color:#2F6DB5">{TXT.get("card1", "±10%")}</span><span class="cap">{TXT.get("card1_cap", "gap to the constant at 100 ms, all models")}</span></div>
+<div class="card col" style="gap:2px"><span style="font-size:50px;font-weight:700;color:#2F6DB5">50 → 32 mm</span><span class="cap">SmolVLA place error with the external camera (validation)</span></div>
+<div class="card col" style="gap:2px"><span style="font-size:50px;font-weight:700;color:#2F6DB5">{TXT.get("card3", "≈ 0.33")}</span><span class="cap">{TXT.get("card3_cap", "right word gives the closest motion; chance is 0.33")}</span></div>
+</div>""", "Numbers: comparison slides @@team_common@@ to @@team_series@@; horizon slide @@horizon@@; camera slides @@paired@@ and @@groups@@; command slides @@cmd@@ to @@synth@@.")
+
+# ---------------------------------------------------------------- team protocol
+S("team_protocol", 1, f"""
+<h2>One comparison for three models: same recordings, same metric</h2>
+<div class="cols" style="gap:40px">
+<div class="col" style="flex:1.15">
+<table class="t" style="font-size:22px">
+<tr><th>Recordings (one arm, 12 Dec)</th><th class="n">count</th><th>cameras</th><th>used for</th></tr>
+<tr><td>old fish scenes</td><td class="n">99</td><td>wrist only</td><td>common split</td></tr>
+<tr><td>fish scenes, two plates</td><td class="n">99</td><td>wrist + external</td><td>camera test; SmolVLA deep dive</td></tr>
+<tr><td>three objects: fish, pig, corn</td><td class="n">29 + 29 + 31</td><td>wrist + external</td><td>new-object and command tests</td></tr>
+</table>
+<div class="card" style="margin-top:20px"><h4>The team metric</h4>
+<p style="font-size:24px">From a recorded frame each model predicts how the six joints move in the next <b>100 ms</b>. Error: the mean absolute difference from what the operator did, in milliradians (mrad; 10 mrad ≈ 0.6°). The gripper is scored separately.</p></div>
+</div>
+<div class="col side">
+{blk("Same recordings", "Every model is trained and tested on the same lists of recordings: about 80% train, 10% validation, 10% test, split by recording, never by frame. SmolVLA and TurboVLA keep the checkpoint their validation picks; OpenVLA uses a fixed 1-epoch checkpoint. Test recordings are scored once.")}
+{blk("Baseline: the constant", "A fake policy that outputs the same motion for every frame: the median motion of the training set, gripper held. In tables, in parentheses: how much lower the model's error is than the constant's on the same frames; + better, − worse.")}
+{blk("What differs", "Each model keeps its own training recipe and frame sampling (slide @@models@@). One training seed per model.")}
+</div></div>""",
+  "Metric code: OpenVLA src/evaluate.py, TurboVLA report_claude/quality_metrics.py, SmolVLA scripts/eval_compare.py, written to the same definitions: change of the six joints over 100 ms in rad, gripper reading at +100 ms on a 0..1 scale (raw / 66640). Labels: the teammates take the nearest telemetry sample (at most 20 ms old); SmolVLA interpolates the log on a 30 Hz grid. On the frames of the teammates' word test the two labelings differ by 0.26 mrad on average (labels average 16.7 mrad). Baselines on each model's own frames; OpenVLA reports only the train median, so its column uses that one.")
+
+# ---------------------------------------------------------------- common split
+_c = {m: (trow("common/val", m), trow("common/test", m)) for m in MODELS}
+_pick = {"SmolVLA": "by validation (whole 1.7 s plan)", "TurboVLA": "by validation", "OpenVLA": "after 1 epoch, fixed"}
+_crow = "".join(f'<tr><td><b>{m}</b></td><td class="n">{cell(_c[m][0])}</td><td class="n">{cell(_c[m][1])}</td>'
+                f'<td class="n">{(f"{_c[m][1]["grip"]:.3f}" if _c[m][1] and _c[m][1]["grip"] is not None else PEND)}</td>'
+                f'<td style="color:#5A5A5A">{_pick[m]}</td></tr>' for m in MODELS)
+S("team_common", 1, f"""
+<h2>{TXT.get("common_title", "Common split: the three models on the same 10 + 10 sessions")}</h2>
+<div class="cols" style="gap:40px">
+<div class="col" style="flex:1.35">
+<table class="t" style="font-size:23px">
+<tr><th>Model</th><th class="n">validation, mrad<br>(vs baseline)</th><th class="n">test, mrad<br>(vs baseline)</th><th class="n">gripper error<br>test, 0 to 1</th><th>checkpoint picked</th></tr>
+{_crow}
+</table>
+<p class="cap" style="margin-top:10px">Old fish scenes, wrist camera only: 79 training, 10 validation, 10 test recordings. Joint error of the 100 ms motion in mrad; in parentheses + means better than the constant, − worse.</p>
+</div>
+<div class="col side">
+{blk("Question", "Trained on the same demonstrations, which model predicts the operator's next motion best?")}
+{blk("Result", TXT.get("common_result", "Filled in when the SmolVLA run finishes."))}
+</div></div>
+<div class="take">{TXT.get("common_take", "At 100 ms all three models are close to the constant baseline. The next slide shows why this horizon is hard to win and where the models differ.")}</div>""",
+  "TurboVLA: step 1200, picked by its validation masked L1; the best test checkpoint (step 1000) would give 12.6 mrad. OpenVLA: the 1-epoch adapter fish-d405-1epoch. SmolVLA: run team_common, checkpoint picked by the validation error of the whole 1.7 s plan. Frames: TurboVLA and OpenVLA 939 / 841, SmolVLA every 30 Hz frame of the same recordings. The gripper error of OpenVLA is its raw reading error divided by 66640.")
+
+# ---------------------------------------------------------------- horizon
+HZ = json.load(open(f"{SCR}/v9fig/d_horizon.json")) if os.path.exists(f"{SCR}/v9fig/d_horizon.json") else None
+_h = HZ or {"at_33ms": {}, "at_100ms": {}, "at_1p7s": {}}
+_hg = lambda k, m: (f"{_h[k][m]:.2f}°" if m in _h[k] else "")
+figslide("horizon", 1, "At 100 ms doing nothing is almost right; over 1.7 s SmolVLA halves the error", "horizon",
+         "Line chart of SmolVLA's mean joint error against how far ahead in the plan, from 33 ms to 1.7 s, with hold-still and median baselines; the baselines grow to 12.7 degrees, the two-camera policy to 6.6 and the wrist-only policy to 7.1 degrees",
+         [blk("Question", "Why are all models so close to the constant at 100 ms?"),
+          blk("Setup", "SmolVLA plans 1.7 s ahead, so its error can be read at every step of the plan. Test split of the SmolVLA deep dive (slide @@splits@@), not the common split, mean of two seeds; baseline: hold still. 1° = 17.5 mrad."),
+          blk("Result", f"In 100 ms the arm moves little, so doing nothing is almost right: {_hg('at_100ms','hold')} against {_hg('at_100ms','cam')} for the policy. At the first step (33 ms) the policy is even slightly worse ({_hg('at_33ms','cam')} against {_hg('at_33ms','hold')}). At 1.7 s the policy's error is half the baseline's: {_hg('at_1p7s','cam')} against {_hg('at_1p7s','hold')}. The external camera helps most late in the plan."),
+          blk("Other models", "TurboVLA's own curve (team report, validation): for its longest-trained checkpoint the gain over the constant is largest at 100 ms and turns into a loss by 1.2 s; the checkpoint. OpenVLA predicts one step only, so it has no curve.")],
+         take="A single 100 ms number cannot rank these models well. For SmolVLA the deep dive therefore scores the whole plan: where it would put the object.",
+         aside="Mean joint error over the six joints in degrees, test split of things_v2 (23 episodes), every second frame. Baselines: hold still = the current joint angles for every future step; median = current angles plus the median training motion over the same horizon, gripper held. 1 degree = 17.5 mrad.")
+
+# ---------------------------------------------------------------- series
+_star = lambda k, m: ('<sup>*</sup>' if m == "TurboVLA" and k.startswith("paired") else "")
+_srow = "".join(f'<tr><td><b>{n}</b><br><span class="cap">{d}</span></td>' + "".join(f'<td class="n">{cell(trow(k + "/test", m))}{_star(k, m)}</td>' for m in MODELS) + "</tr>"
+                for k, n, d in SER)
+_un = TT.get("unseen_all", {})
+_urow = "".join(f'<tr><td>{o}</td>' + "".join(f'<td class="n">{cell(next((r for r in _un.get("holdout-" + o, []) if r["model"] == m), None))}</td>' for m in ("SmolVLA", "OpenVLA")) + "</tr>"
+                for o in ("fish", "pig", "corn"))
+S("team_series", 1, f"""
+<h2>{TXT.get("series_title", "Seven splits of the team series: test error, mrad (gain over the constant)")}</h2>
+<div class="cols" style="gap:36px">
+<div class="col" style="flex:1.5">
+<table class="t" style="font-size:21px">
+<tr><th>Split (test: 3 recordings per new object, 10 otherwise)</th><th class="n">SmolVLA</th><th class="n">TurboVLA</th><th class="n">OpenVLA</th></tr>
+{_srow}
+</table></div>
+<div class="col side">
+<h4 style="margin:0">New object, scored on all of its recordings</h4>
+<table class="t" style="font-size:21px"><tr><th>held-out object</th><th class="n">SmolVLA</th><th class="n">OpenVLA</th></tr>{_urow}</table>
+{blk("Result", TXT.get("series_result", "Filled in when the SmolVLA runs finish."))}
+{blk("Caveat", "Test sets are small. <sup>*</sup>One two-plate test recording is broken (the gripper never closes) and long: two thirds of the frames. SmolVLA and OpenVLA are scored without it; TurboVLA saved no per-recording numbers, so its two rows include it.")}
+</div></div>""",
+  "Sessions per split as in the teammates' study_20261214 (OpenVLA) and its TurboVLA mirror; SmolVLA trained on the same lists (3 to 4 sessions missing in two splits: dropped when our dataset was built). TurboVLA has the 3-session test only; its weights for these splits were deleted after scoring. Broken recording: paired/session_20261212_153656 (254 of 381 OpenVLA test frames); with it OpenVLA scores 29.0 mrad (−52%) with two cameras and 34.1 mrad (−79%) wrist-only, without it 15.4 (+13%) and 16.9 (+4%). Old fish scenes: same sessions as the common split. Gain = 1 − model error / error of the strongest constant on the same frames.")
+
+# ---------------------------------------------------------------- word test on the same frames
+def _wr(label, d, extra=""):
+    if not d:
+        return f'<tr><td>{label}</td><td class="n" colspan="4">{PEND}</td></tr>'
+    ci = d["closest_ci95"]
+    return (f'<tr><td>{label}{extra}</td><td class="n">{d["right_word_mrad"]:.1f} / {d["wrong_word_mrad"]:.1f}<br><span class="cap">gap {d["wrong_word_mrad"] - d["right_word_mrad"]:.2f} [{d["wrong_minus_right_mrad_ci95"][0]:.2f}, {d["wrong_minus_right_mrad_ci95"][1]:.2f}]</span></td>'
+            f'<td class="n"><b>{d["right_word_closest_tie_aware"]:.2f}</b> [{ci[0]:.2f}, {ci[1]:.2f}]</td>'
+            f'<td class="n">{d["identical_share"] * 100:.0f}%</td><td class="n">{d["frames"]} / {d["sessions"]}</td></tr>')
+_w = "".join([_wr("OpenVLA, all objects", GR.get("openvla", {}).get("all-objects", {}).get("heldout")),
+              _wr("SmolVLA, all objects", GR.get("smolvla", {}).get("all-objects", {}).get("heldout"))])
+S("team_word", 3, f"""
+<h2>{TXT.get("word_title", "Same frames, three commands: neither model uses the object word")}</h2>
+<div class="cols" style="gap:36px">
+<div class="col" style="flex:1.45">
+<table class="t" style="font-size:22px">
+<tr><th style="width:290px">Model (trained on all three objects)</th><th class="n">error, right / wrong word, mrad</th><th class="n">right word gives the closest motion<br>(chance 0.33) [95%]</th><th class="n">all three predictions equal</th><th class="n">frames / recordings</th></tr>
+{_w}
+</table>
+<p class="cap" style="margin-top:10px">The teammates' word test: real frames from the first second of held-out three-object episodes; each frame is run three times, with "fish", "pig" and "corn". Ties count as chance. Interval: bootstrap over recordings.</p>
+</div>
+<div class="col side">
+{blk("Question", "Does the word change the predicted motion at all, measured without our plan-scoring rule?")}
+{blk("Result", TXT.get("word_result", "Filled in when the SmolVLA run finishes."))}
+</div></div>
+<div class="take">{TXT.get("word_take", "Two models, two different tests (100 ms motion here, 1.7 s plan on the previous slide), the same answer: the scene, not the word, decides where the arm goes.")}</div>""",
+  "OpenVLA numbers recomputed from the teammates' saved predictions (prompts/grounding/all-objects.jsonl, selected checkpoint 282). SmolVLA: run team_all-objects on the same frames, our training wording for each object, one start noise per frame shared by the three commands. Held-out = validation and test episodes of the split. On training frames OpenVLA reaches 0.50 with the right word (memorised frames).")
 
 # ---------------------------------------------------------------- write
+ORDER = ["title", "overview", "il", "data", "models", "team_protocol", "team_common", "horizon", "team_series",
+         "splits", "protocol", "paired", "groups", "camvideo", "abl", "swap",
+         "leak", "cmd", "team_word", "cmdvideo", "text", "synth", "cross", "limits", "summary"]
+byid = {x[0]: x for x in slides}
+assert set(ORDER) == set(byid), (set(ORDER) ^ set(byid))
+slides = [byid[i] for i in ORDER]
+NUM = {x[0]: i for i, x in enumerate(slides, 1)}
+import re as _re
+def _refs(t):
+    return _re.sub(r"@@([a-z_]+)@@", lambda m: str(NUM[m.group(1)]), t)
+slides = [(sid, sec, _refs(body), _refs(aside), cls, style) for sid, sec, body, aside, cls, style in slides]
 N = len(slides)
 old = [f for f in os.listdir(f"{D}/slides") if f.endswith(".html")]
 for f in old:
@@ -386,12 +550,12 @@ for i, (sid, sec, body, aside, cls, style) in enumerate(slides, 1):
     open(f"{D}/slides/{sid}.html", "w").write(html)
 dj = json.load(open(f"{D}/deck.json"))
 dj["order"] = [s[0] for s in slides]
-dj["title"] = "Imitation learning on a robot arm: dataset and fine-tuned VLA policies"
-dj["sections"] = {"s1": {"description": "Task and data: the project, behaviour cloning, the dataset and its splits.", "start": "title"},
-                  "s2": {"description": "Models and scoring.", "start": "models"},
-                  "s3": {"description": "What the policy looks at: the external camera, input ablation, frame swap.", "start": "paired"},
-                  "s4": {"description": "Does it follow the command: layout leak, command test, words, edited images.", "start": "leak"},
-                  "s5": {"description": "Results table for the three models, limits, summary.", "start": "cross"}}
+dj["title"] = "Imitation learning on a robot arm: one dataset, three fine-tuned VLA policies"
+dj["sections"] = {"s1": {"description": "Task and data: the project, behaviour cloning, the shared recordings.", "start": "title"},
+                  "s2": {"description": "Three models, one comparison: model card, protocol, common split, horizon, team series.", "start": "models"},
+                  "s3": {"description": "SmolVLA deep dive: its split, place error, external camera, input ablation, frame swap.", "start": "splits"},
+                  "s4": {"description": "Does it follow the command: layout leak, command test, word test on shared frames, words, edited images.", "start": "leak"},
+                  "s5": {"description": "Results at a glance, limits, summary.", "start": "cross"}}
 dj["faces"] = {k: v for k, v in dj["faces"].items() if "sans" in k}
 json.dump(dj, open(f"{D}/deck.json", "w"), ensure_ascii=False)
 print(N, "slides")

@@ -20,8 +20,8 @@ from multiprocessing import Pool
 
 import numpy as np
 
-SRC = "/nas/Manipulator/Dataset/fish_anton_artem"
-OUT = "/storage/fish_vla/extracted"
+SRC = os.environ.get("EXTRACT_SRC", "/nas/Manipulator/Dataset/fish_anton_artem")
+OUT = os.environ.get("EXTRACT_OUT", "/storage/fish_vla/extracted")
 OWNER = (4200401, 4200401)  # host user amir.sadreev, so files can be removed outside the container
 
 

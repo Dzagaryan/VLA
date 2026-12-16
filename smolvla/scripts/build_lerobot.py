@@ -13,8 +13,8 @@ import argparse, glob, json, os, shutil
 
 import numpy as np
 
-SRC = "/storage/fish_vla/extracted"
-TASK = "pick up the fish and put it on the plate"
+SRC = os.environ.get("BUILD_SRC", "/storage/fish_vla/extracted")
+TASK = os.environ.get("BUILD_TASK", "pick up the fish and put it on the plate")
 JOINTS = [f"j{i}_mdeg" for i in range(1, 7)]
 POSE = ["x_um", "y_um", "z_um", "rx_mdeg", "ry_mdeg", "rz_mdeg"]
 STATE_NAMES = [f"joint{i}_deg" for i in range(1, 7)] + ["gripper_mm"]
@@ -51,6 +51,7 @@ def main():
     ap.add_argument("--skip-s", type=float, default=0.5)
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--val-frac", type=float, default=0.1)
+    ap.add_argument("--val-sessions", default="", help="comma-separated session names: use them as val instead of a random draw")
     a = ap.parse_args()
 
     from lerobot.datasets.lerobot_dataset import LeRobotDataset
@@ -89,6 +90,10 @@ def main():
     n = len(report)
     rng = np.random.default_rng(0)
     val = sorted(rng.choice(n, max(1, int(round(n * a.val_frac))), replace=False).tolist())
+    if a.val_sessions:
+        names = [r["session"] for r in report]; want = a.val_sessions.split(",")
+        assert all(w in names for w in want), [w for w in want if w not in names]
+        val = sorted(names.index(w) for w in want)
     split = {"train": [i for i in range(n) if i not in val], "val": val,
              "sessions": [r["session"] for r in report], "task": TASK, "fps": a.fps, "skip_s": a.skip_s}
     json.dump({"split": split, "episodes": report}, open(os.path.join(a.root, "fish_build_report.json"), "w"), indent=1)
