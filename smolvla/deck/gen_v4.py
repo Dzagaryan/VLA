@@ -250,26 +250,19 @@ S("exp_sets", 1, f"""
 
 # ---------------------------------------------------------------- OpenVLA in simulation
 S("exp_sim", 1, f"""
-<h2>OpenVLA in simulation</h2>
-<div class="cols" style="gap:56px">
-<div class="col" style="flex:0.75;gap:16px;font-size:28px">
-{H("Setup")}
-{P("MuJoCo copy of the arm and table. The model controls the arm; success if the object ends on the plate (within 85 mm of its centre).")}
-{P("150 scenes per variant, simplified start positions.")}
-{P("Full scene spread: 0 of 450 for all fine-tuned epochs.", "cap")}
-</div>
-<div class="col" style="flex:1.25;gap:16px">
-<table class="t" style="font-size:27px">
-<tr><th>control</th><th class="n">success, of 150</th></tr>
-<tr><td>OpenVLA fine-tuned on our recordings, its own action output</td><td class="n">0</td></tr>
-<tr><td>the same, further trained in simulation</td><td class="n">5</td></tr>
-<tr><td>regression head on OpenVLA features, 10 steps at once</td><td class="n">41</td></tr>
-<tr><td>regression of the whole trajectory on OpenVLA features</td><td class="n"><b>132</b></td></tr>
-<tr><td>whole trajectory from image colours and the command, no VLA</td><td class="n">136</td></tr>
-<tr><td>planner with known object positions</td><td class="n">146</td></tr>
+<h2>OpenVLA in simulation, by dataset</h2>
+<div class="col" style="gap:20px">
+{P("MuJoCo copy of the arm and table. Success: the object's centre ends inside the plate (85 mm radius). 50 scenes per dataset, each with its own fine-tuned OpenVLA.", style="font-size:28px")}
+<table class="t" style="font-size:28px">
+<tr><th>dataset</th><th class="n">offline 100 ms error, mrad<br>(median baseline)</th><th class="n">success, OpenVLA's<br>own action output</th><th class="n">success, trajectory read<br>from OpenVLA features</th><th class="n">distance to plate<br>centre, mm</th></tr>
+<tr><td>1: old fish scenes, wrist camera</td><td class="n">12.1 (12.5)</td><td class="n">0 / 50</td><td class="n"><b>39 / 50</b></td><td class="n">53</td></tr>
+<tr><td>2: fish scenes, both cameras</td><td class="n">17.5 (17.8)</td><td class="n">0 / 50</td><td class="n"><b>45 / 50</b></td><td class="n">45</td></tr>
+<tr><td>3: three objects, both cameras</td><td class="n">15.0 (16.1)</td><td class="n">0 / 50</td><td class="n"><b>48 / 50</b></td><td class="n">32</td></tr>
+<tr><td><b>all</b></td><td class="n"></td><td class="n">0 / 150</td><td class="n"><b>132 / 150</b></td><td class="n">43</td></tr>
 </table>
-{P("OpenVLA's own output stops near the object and does not lift it. A trajectory read from its features succeeds, about as often as a simple colour-based method.", style="font-size:28px")}
-</div></div>""", "Original scenes: three fine-tuned epochs, 150 attempts each, the arm never lifted the object above 20 mm. Simplified scenes use the same test layouts in every row. With joint telemetry the 10-step regression reaches 64 of 150. The whole-trajectory regression on the base (not fine-tuned) OpenVLA features gives 127. In 42 of 50 simplified scenes OpenVLA output almost zero motion; after simulation training both fingers touched the fish in 47 of 50, but the model did not start the lift. SmolVLA and TurboVLA were not run in the simulator.")
+{P("Own action output: the model drives the arm step by step for 8 s. Trajectory read from features: a regression head on the frozen fine-tuned OpenVLA predicts the whole 88-step trajectory from the first image; simplified start positions. Distance: mean final distance of the object, regression rows.", "cap")}
+{P("OpenVLA's own output never lifts the object. The same model's features are enough to place it in 88% of scenes.", style="font-size:28px")}
+</div>""", "Offline errors are from OpenVLA's own evaluation of the adapters used in simulation (10, 10 and 9 test recordings). With the pretrained, not fine-tuned, OpenVLA features the regression reaches 36, 43 and 48 of 50; a method using only image colours and the command category reaches 136 of 150, a planner with known object positions 146. With the own action output the arm stays 357 to 382 mm from the plate centre. Further training in simulation lifted the own-output success to 5 of 150. SmolVLA and TurboVLA were not run in the simulator.")
 
 # ---------------------------------------------------------------- 11 SmolVLA place error + video
 S("smol_place", 2, f"""
@@ -338,7 +331,7 @@ S("summary", 4, """
 <li>A new object or a new recording set lowers the gain of every model.</li>
 <li>The external camera lowers the error of every model.</li>
 <li>The scene layout reveals the target; the command word has little effect.</li>
-<li>In simulation OpenVLA's own output fails; a trajectory read from its features succeeds in 132 of 150 scenes.</li>
+<li>In simulation OpenVLA's own output fails (0 of 150); a trajectory read from its features succeeds in 132 of 150.</li>
 </ul></div>
 <div class="col" style="flex:1;gap:16px">
 <h4>Limitations and next steps</h4>
