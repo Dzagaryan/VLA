@@ -1,0 +1,19 @@
+<section id="smol_place">
+<div class="nav"><span class="">Task and data</span><span class="">Three models</span><span class="on">SmolVLA analysis</span><span class="">Command following</span><span class="">Summary</span></div>
+<h2>SmolVLA: where the 1.7 s plan puts the object</h2>
+<div class="split"><div class="figbox vbox"><img class="vid" src="/_blob/4763e77f6ac7d99f4a9e4c53a5dbff90" data-video="/_blob/0edbba704d3a21c63e4a5cc18360ba92" alt="Video: external camera view of a fish scene with a plain plate and a cross plate; the two-camera plan in blue ends near the plate the operator uses, the wrist-only plan in orange ends near the other plate" style="width:1200px;height:600px"></div>
+<div class="side" style="font-size:27px;gap:18px">
+<h4 style="margin-bottom:6px">Place error</h4>
+<p>Where the plan opens the gripper vs where the operator released the object, on the table, from frames 1.0 to 1.5 s before the release.</p>
+<h4 style="margin-bottom:6px">Result</h4>
+<table class="t" style="font-size:26px">
+<tr><th>mm</th><th class="n">val</th><th class="n">test</th></tr>
+<tr><td>hold still</td><td class="n">73</td><td class="n">66</td></tr>
+<tr><td>wrist only</td><td class="n">50</td><td class="n">47</td></tr>
+<tr><td>both cameras</td><td class="n"><b>32</b></td><td class="n"><b>27</b></td></tr>
+</table>
+<p class="cap">Video: orange wrist only, blue both cameras, white the operator, X the release point.</p>
+</div></div>
+<div class="foot"><span>Imitation learning on a robot arm · Planning Algorithms in AI · Skoltech 2026</span><span>12 / 15</span></div>
+<aside>A small network fitted on the robot's pose logs turns joint angles into the gripper position; plans are drawn on the table with a fitted camera model (2 to 4 cm off), the numbers are computed in robot coordinates. SmolVLA split: 180 two-camera recordings, 126 training, 17 validation, 23 test; 14 recordings made after the external camera moved are kept out. Mean of two seeds. The camera helps most in the fish scenes, where after the grasp the wrist camera often does not show which plate has the cross. Episode scores in the video: wrist-only 100 and 125 mm, both cameras 16 and 51 mm.</aside>
+</section>

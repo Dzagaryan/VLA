@@ -1,0 +1,19 @@
+<section id="exp_finetune">
+<div class="nav"><span class="">Task and data</span><span class="on">Three models</span><span class="">SmolVLA analysis</span><span class="">Command following</span><span class="">Summary</span></div>
+<h2>Pretrained vs fine-tuned</h2>
+<div class="col" style="gap:20px">
+<p style="font-size:28px">The same test frames of the shared split, scored once with the pretrained weights and once after fine-tuning on our recordings.</p>
+<table class="t" style="font-size:29px">
+<tr><th>model</th><th class="n">pretrained</th><th class="n">fine-tuned</th><th class="n">constant</th></tr>
+<tr><td><b>TurboVLA</b>, joint error, mrad</td><td class="n">19.6</td><td class="n"><b>13.2</b></td><td class="n">14.2</td></tr>
+<tr><td><b>TurboVLA</b>, gripper error</td><td class="n">0.56</td><td class="n"><b>0.065</b></td><td class="n">0.24</td></tr>
+<tr><td><b>OpenVLA</b>, joint error, °<sup>*</sup></td><td class="n">1.41</td><td class="n"><b>0.70</b></td><td class="n">0.76</td></tr>
+<tr><td><b>OpenVLA</b>, gripper error<sup>*</sup></td><td class="n">0.34</td><td class="n"><b>0.079</b></td><td class="n">0.31</td></tr>
+<tr><td><b>SmolVLA</b></td><td class="n" colspan="3" style="text-align:left;color:#5F6875">not measured: the pretrained model expects another robot's 6-value state and action</td></tr>
+</table>
+<p class="cap"><sup>*</sup>OpenVLA scored with its own averaging over 4 frames, so the numbers differ slightly from the previous slide.</p>
+<p style="font-size:28px;margin-top:10px">Before fine-tuning both models are worse than the constant. Fine-tuning halves the joint error and makes the gripper prediction usable.</p>
+</div>
+<div class="foot"><span>Imitation learning on a robot arm · Planning Algorithms in AI · Skoltech 2026</span><span>6 / 15</span></div>
+<aside>TurboVLA pretrained = its LIBERO checkpoint, step 0; fine-tuned = step 1200, picked by validation. Longer training overfits: after 32000 steps the validation gain over the constant drops to +4%. OpenVLA pretrained = openvla-7b without adapter; fine-tuned = LoRA after one epoch. Gripper error = mean absolute error of the gripper reading on a 0 to 1 scale (raw units / 66640).</aside>
+</section>

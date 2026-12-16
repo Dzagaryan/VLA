@@ -1,0 +1,25 @@
+<section id="exp_sim">
+<div class="nav"><span class="">Task and data</span><span class="on">Three models</span><span class="">SmolVLA analysis</span><span class="">Command following</span><span class="">Summary</span></div>
+<h2>OpenVLA in simulation</h2>
+<div class="cols" style="gap:56px">
+<div class="col" style="flex:0.75;gap:16px;font-size:28px">
+<h4 style="margin-bottom:6px">Setup</h4>
+<p>MuJoCo copy of the arm and table. The model controls the arm; success if the object ends on the plate (within 85 mm of its centre).</p>
+<p>150 scenes per variant, simplified start positions.</p>
+<p class="cap">Full scene spread: 0 of 450 for all fine-tuned epochs.</p>
+</div>
+<div class="col" style="flex:1.25;gap:16px">
+<table class="t" style="font-size:27px">
+<tr><th>control</th><th class="n">success, of 150</th></tr>
+<tr><td>OpenVLA fine-tuned on our recordings, its own action output</td><td class="n">0</td></tr>
+<tr><td>the same, further trained in simulation</td><td class="n">5</td></tr>
+<tr><td>regression head on OpenVLA features, 10 steps at once</td><td class="n">41</td></tr>
+<tr><td>regression of the whole trajectory on OpenVLA features</td><td class="n"><b>132</b></td></tr>
+<tr><td>whole trajectory from image colours and the command, no VLA</td><td class="n">136</td></tr>
+<tr><td>planner with known object positions</td><td class="n">146</td></tr>
+</table>
+<p style="font-size:28px">OpenVLA's own output stops near the object and does not lift it. A trajectory read from its features succeeds, about as often as a simple colour-based method.</p>
+</div></div>
+<div class="foot"><span>Imitation learning on a robot arm · Planning Algorithms in AI · Skoltech 2026</span><span>11 / 15</span></div>
+<aside>Original scenes: three fine-tuned epochs, 150 attempts each, the arm never lifted the object above 20 mm. Simplified scenes use the same test layouts in every row. With joint telemetry the 10-step regression reaches 64 of 150. The whole-trajectory regression on the base (not fine-tuned) OpenVLA features gives 127. In 42 of 50 simplified scenes OpenVLA output almost zero motion; after simulation training both fingers touched the fish in 47 of 50, but the model did not start the lift. SmolVLA and TurboVLA were not run in the simulator.</aside>
+</section>

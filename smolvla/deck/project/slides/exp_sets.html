@@ -1,0 +1,15 @@
+<section id="exp_sets">
+<div class="nav"><span class="">Task and data</span><span class="on">Three models</span><span class="">SmolVLA analysis</span><span class="">Command following</span><span class="">Summary</span></div>
+<h2>Training on one recording set, testing on another</h2>
+<div class="col" style="gap:20px">
+<p style="font-size:28px">SmolVLA only. Each model is scored on the test recordings of every other set. Sets: A old fish scenes, B fish scenes with two plates, C three-object scenes.</p>
+<table class="t" style="font-size:29px">
+<tr><th>trained on ↓ / tested on →</th><th class="n">A</th><th class="n">B</th><th class="n">C</th></tr>
+<tr><td>A: old fish scenes, wrist</td><td class="n" style="background:#F2F4F7"><b>−6%</b> · +41%</td><td class="n"><b>−36%</b> · +13%</td><td class="n"><b>−64%</b> · +20%</td></tr><tr><td>B: fish scenes, wrist</td><td class="n"><b>−52%</b> · −5%</td><td class="n" style="background:#F2F4F7"><b>+2%</b> · +45%</td><td class="n"><b>−61%</b> · +5%</td></tr><tr><td>B: fish scenes, both cameras</td><td class="n" style="color:#8A93A0">–</td><td class="n" style="background:#F2F4F7"><b>+6%</b> · +48%</td><td class="n"><b>−60%</b> · 0%</td></tr><tr><td>C: three objects, both cameras</td><td class="n" style="color:#8A93A0">–</td><td class="n"><b>−33%</b> · +3%</td><td class="n" style="background:#F2F4F7"><b>+2%</b> · +44%</td></tr>
+</table>
+<p class="cap">Each cell: gain over the constant at 100 ms · at 1.7 s. Grey cells: tested on its own set. –: not tested (A has no usable external camera).</p>
+<p style="font-size:28px">On a new set the 100 ms gain drops to −33% to −64%, lower than for a new object within one set. At 1.7 s the gain falls from +41% to +48% to between −5% and +20%.</p>
+</div>
+<div class="foot"><span>Imitation learning on a robot arm · Planning Algorithms in AI · Skoltech 2026</span><span>10 / 15</span></div>
+<aside>Constant: median motion of the tested set's training recordings. Every 30 Hz frame of the 9 or 10 test recordings, one seed, checkpoint picked on the training set's own validation. OpenVLA and TurboVLA were not tested this way.</aside>
+</section>

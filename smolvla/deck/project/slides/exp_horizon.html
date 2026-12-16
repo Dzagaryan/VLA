@@ -1,0 +1,19 @@
+<section id="exp_horizon">
+<div class="nav"><span class="">Task and data</span><span class="on">Three models</span><span class="">SmolVLA analysis</span><span class="">Command following</span><span class="">Summary</span></div>
+<h2>Error over the prediction horizon</h2>
+<div class="split"><div class="figbox"><img class="fig" src="/_blob/1a3bf348cb2fb69a9f864bdbd67eabe1" alt="Joint error against prediction horizon for SmolVLA and two constants on the common test split; the policy is close to the constants at 100 ms and far better at 1.7 s" style="max-height:640px"></div>
+<div class="side" style="font-size:28px;gap:20px">
+<p><b>SmolVLA</b> (figure), common split: gain over the constant +11% at 0.33 s, +41% at 1.7 s.</p>
+<p><b>OpenVLA</b> features with a regression head, 89 three-object recordings, error in mrad:</p>
+<table class="t" style="font-size:25px">
+<tr><th></th><th class="n">100 ms</th><th class="n">300 ms</th><th class="n">500 ms</th></tr>
+<tr><td>median motion</td><td class="n">13.7</td><td class="n">40.4</td><td class="n">65.4</td></tr>
+<tr><td>keep current velocity</td><td class="n"><b>5.5</b></td><td class="n">25.6</td><td class="n">52.0</td></tr>
+<tr><td>OpenVLA</td><td class="n">12.4</td><td class="n">34.8</td><td class="n">53.9</td></tr>
+<tr><td>OpenVLA + joint angles</td><td class="n">6.1</td><td class="n"><b>23.2</b></td><td class="n"><b>40.2</b></td></tr>
+</table>
+<p style="margin-top:6px">At 100 ms continuing the current motion beats every model.</p>
+</div></div>
+<div class="foot"><span>Imitation learning on a robot arm · Planning Algorithms in AI · Skoltech 2026</span><span>7 / 15</span></div>
+<aside>SmolVLA figure: joint error in degrees (1° = 17.5 mrad). Baselines: hold still = current joint angles at every future step; median = current angles plus the median training motion over the same horizon. TurboVLA (validation): its gain is largest at 100 ms and gone by 1.2 s. OpenVLA table: a regression head trained on frozen OpenVLA features, cross-validated over blocks of recordings; keep current velocity = extrapolate the last 100 ms of joint motion. OpenVLA's own token decoder at 500 ms beat the median by 11.8% but not the velocity baseline (67.4 against 54.6 mrad).</aside>
+</section>

@@ -1,0 +1,18 @@
+<section id="exp_camera">
+<div class="nav"><span class="">Task and data</span><span class="on">Three models</span><span class="">SmolVLA analysis</span><span class="">Command following</span><span class="">Summary</span></div>
+<h2>Wrist camera only vs both cameras</h2>
+<div class="col" style="gap:20px">
+<p style="font-size:28px">Fish scenes with two plates. Each model is trained twice on the same recordings: with the wrist image only and with both images. Scored on validation and test recordings, each recording weighted equally.</p>
+<table class="t" style="font-size:29px">
+<tr><th>model</th><th class="n">wrist only</th><th class="n">both cameras</th><th class="n">recordings better<br>with both</th><th class="n">p</th></tr>
+<tr><td><b>SmolVLA</b>, 100 ms error, mrad</td><td class="n">16.1</td><td class="n"><b>14.8</b></td><td class="n">17 of 19</td><td class="n">&lt; 0.001</td></tr>
+<tr><td><b>OpenVLA</b>, 100 ms error, mrad</td><td class="n">16.5</td><td class="n"><b>14.4</b></td><td class="n">14 of 20</td><td class="n">0.011</td></tr>
+<tr><td><b>TurboVLA</b>, 100 ms error, mrad<sup>*</sup></td><td class="n">26.9</td><td class="n"><b>19.7</b></td><td class="n">–</td><td class="n">–</td></tr>
+<tr><td><b>SmolVLA</b>, place error of the 1.7 s plan, mm</td><td class="n">50 / 47</td><td class="n"><b>32 / 27</b></td><td class="n">29 of 40</td><td class="n">0.049 / 0.093</td></tr>
+</table>
+<p class="cap">p: Wilcoxon test over recordings (sign test for the place error, validation / test). <sup>*</sup>TurboVLA: test only, including one broken recording (the gripper never closes). Place error: next slide.</p>
+<p style="font-size:28px">The external camera lowers the error of every model.</p>
+</div>
+<div class="foot"><span>Imitation learning on a robot arm · Planning Algorithms in AI · Skoltech 2026</span><span>9 / 15</span></div>
+<aside>SmolVLA rows: 19 recordings, the broken one left out; OpenVLA: 20 recordings, broken one included, Holm-corrected; after epochs 2 and 3 its gain is 22% and 18%. TurboVLA has no per-recording scores. Place error: 17 validation and 23 test episodes of the SmolVLA split, mean of two seeds; most of the gain comes from a few fish-scene episodes where the wrist-only policy misses by 100 mm or more.</aside>
+</section>

@@ -1,0 +1,15 @@
+<section id="exp_object">
+<div class="nav"><span class="">Task and data</span><span class="on">Three models</span><span class="">SmolVLA analysis</span><span class="">Command following</span><span class="">Summary</span></div>
+<h2>Held-out object</h2>
+<div class="col" style="gap:22px">
+<p style="font-size:28px">Three-object scenes. Train on two objects, test on recordings of the third. Reference: all three objects in training.</p>
+<table class="t" style="font-size:29px">
+<tr><th>model</th><th class="n">all objects<br>in training</th><th class="n">fish<br>held out</th><th class="n">pig<br>held out</th><th class="n">corn<br>held out</th></tr>
+<tr><td><b>SmolVLA</b></td><td class="n">16.2 <span class="g">(+2%)</span></td><td class="n">19.7 <span class="g">(−30%)</span></td><td class="n">19.4 <span class="g">(−37%)</span></td><td class="n">17.9 <span class="g">(−35%)</span></td></tr><tr><td><b>TurboVLA</b></td><td class="n">14.3 <span class="g">(+8%)</span></td><td class="n">15.8 <span class="g">(+3%)</span><sup>*</sup></td><td class="n">14.6 <span class="g">(+6%)</span><sup>*</sup></td><td class="n">13.3 <span class="g">(−1%)</span><sup>*</sup></td></tr><tr><td><b>OpenVLA</b></td><td class="n">14.5 <span class="g">(+13%)</span></td><td class="n">14.3 <span class="g">(−1%)</span></td><td class="n">13.8 <span class="g">(−1%)</span></td><td class="n">15.7 <span class="g">(−20%)</span></td></tr>
+</table>
+<p class="cap">Joint error of the 100 ms motion in mrad; in brackets the gain over the constant. Held-out columns: all recordings of the held-out object. <sup>*</sup>TurboVLA: 3 test recordings per object only.</p>
+<p style="font-size:28px">With all objects in training every model beats the constant. On a new object the gain falls for every model, most for SmolVLA. Over its 1.7 s plan SmolVLA still beats the constant on the new fish (+31%), not on the new pig (−7%).</p>
+</div>
+<div class="foot"><span>Imitation learning on a robot arm · Planning Algorithms in AI · Skoltech 2026</span><span>8 / 15</span></div>
+<aside>Recording lists as in the teammates' study series. TurboVLA's weights for these splits were deleted after scoring, so it has only the 3-recording tests: +3% (fish), +6% (pig), −1% (corn). OpenVLA on the 3-recording tests: +12%, −1%, −15%; SmolVLA: −17%, −52%, −21%.</aside>
+</section>

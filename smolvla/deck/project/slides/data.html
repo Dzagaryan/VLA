@@ -1,13 +1,19 @@
 <section id="data">
-<div class="nav"><span class="on">1 Task and data</span><span class="">2 Three models, one comparison</span><span class="">3 SmolVLA: what it looks at</span><span class="">4 Does it follow the command?</span><span class="">5 Conclusions</span></div>
-<h2>Data: 287 teleoperated demonstrations</h2>
-<img class="vid" src="/_blob/b987f01b3d863bef0e6e7bd43971869a" data-video="/_blob/0f4adf44c8f19827bdc15750551a5da5" alt="Video of one demonstration from the dataset: wrist camera on the left, external camera on the right; the arm picks up the pig and puts it on the plate" style="width:1720px;height:444px;transform:translate(0, 8px)">
-<p class="cap" style="margin-top:10px">One validation demonstration in real time: wrist camera on the left, external camera on the right. The operator picks up the pig and puts it on the plate.</p>
-<div class="cols" style="margin-top:24px;gap:36px;align-items:stretch">
-<div class="card col"><h4>Hardware</h4><p style="font-size:24px">6-joint arm with a parallel gripper, 30 Hz. Wrist camera RealSense D405, external camera D435, both stored at 448 × 252 px. A demonstration takes 6 to 10 s.</p></div>
-<div class="card col"><h4>Three sets of recordings</h4><ul style="font-size:22px;margin-top:4px"><li>Old fish scenes (99). Wrist camera only.</li><li>Fish scenes (99). The fish, a plain plate and a plate with a black cross. The fish always goes onto the cross plate. Plates and fish are moved every 10 recordings or so.</li><li>Three-object scenes (89). Fish, pig and corn, one cross plate in a fixed place. The command names the object to take.</li></ul></div>
-<div class="card col"><h4>Commands</h4><p style="font-size:22px">4 wordings per object, X = fish, pig or corn:<br>1. "pick up the X and put it on the plate"<br>2. "put the X on the plate"<br>3. "move the X onto the plate"<br>4. "place the X on a plate"</p></div>
-</div>
-<div class="foot"><span>Imitation learning on a robot arm · Planning Algorithms in AI · Skoltech 2026</span><span>4 / 26</span></div>
-<aside>The clip is validation episode 153 in real time. In the old fish scenes the external camera pointed at the ceiling, so only the wrist view is used there. The SmolVLA experiments use the two-camera sets (188 recordings, 180 kept). The three-model comparison uses all three sets.</aside>
+<div class="nav"><span class="on">Task and data</span><span class="">Three models</span><span class="">SmolVLA analysis</span><span class="">Command following</span><span class="">Summary</span></div>
+<h2>Datasets</h2>
+<img class="vid" src="/_blob/b987f01b3d863bef0e6e7bd43971869a" data-video="/_blob/0f4adf44c8f19827bdc15750551a5da5" alt="Video of one demonstration from the dataset: wrist camera on the left, external camera on the right; the arm picks up the pig and puts it on the plate" style="width:1720px;height:420px">
+<div class="cols" style="margin-top:26px;gap:48px;align-items:flex-start">
+<table class="t" style="font-size:28px;flex:1.6">
+<tr><th>set</th><th class="n">recordings</th><th>cameras</th><th>scene</th></tr>
+<tr><td>old fish scenes</td><td class="n">99</td><td>wrist</td><td>fish onto a plate</td></tr>
+<tr><td>fish scenes</td><td class="n">99</td><td>wrist + external</td><td>fish, plain plate, cross plate</td></tr>
+<tr><td>three-object scenes</td><td class="n">89</td><td>wrist + external</td><td>fish, pig, corn; the command names one</td></tr>
+</table>
+<div class="col" style="flex:1;gap:14px;font-size:27px">
+<p>Teleoperated, 30 Hz, 6 to 10 s each.</p>
+<p>Recorded: 6 joint angles, gripper opening, both camera images.</p>
+<p>4 command wordings per object, e.g. "put the pig on the plate".</p>
+</div></div>
+<div class="foot"><span>Imitation learning on a robot arm · Planning Algorithms in AI · Skoltech 2026</span><span>3 / 15</span></div>
+<aside>Wrist camera RealSense D405, external camera D435, frames stored at 448 x 252. In the old fish scenes the external camera pointed at the ceiling, so only the wrist view is used there. The clip is a validation demonstration in real time.</aside>
 </section>

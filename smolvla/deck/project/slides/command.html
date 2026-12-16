@@ -1,0 +1,15 @@
+<section id="command">
+<div class="nav"><span class="">Task and data</span><span class="">Three models</span><span class="">SmolVLA analysis</span><span class="on">Command following</span><span class="">Summary</span></div>
+<h2>Command following</h2>
+<div class="split"><div class="figbox vbox"><img class="vid" src="/_blob/c6cc76d5ec95bf555e6b17cdd65a092d" data-video="/_blob/90add11589c4bf4d08e4670d185c0e1b" alt="Video: external camera view of a three-object scene with the plans for the commands fish, pig and corn drawn on the table; the plans bunch together regardless of the command" style="width:1200px;height:600px"></div>
+<div class="side" style="font-size:27px;gap:18px">
+<h4 style="margin-bottom:6px">Does the scene give the target away?</h4>
+<p>Guessing the object from the scene alone, without any model: plate position 79%, object positions 77%; chance 33%.</p>
+<h4 style="margin-bottom:6px">Does the word change the motion?</h4>
+<p>Same frames, three words. Right word gives the motion closest to the operator: SmolVLA 0.50, OpenVLA 0.31; chance 0.33.</p>
+<p>SmolVLA's 1.7 s plans head to the named object at chance level: 0.32 to 0.36 on test.</p>
+<p class="cap">Video: SmolVLA, one plan per command, white the operator.</p>
+</div></div>
+<div class="foot"><span>Imitation learning on a robot arm · Planning Algorithms in AI · Skoltech 2026</span><span>14 / 15</span></div>
+<aside>Each object was recorded in its own session, with the plate and objects in similar places, so the layout reveals the target. A clean test needs the same scene recorded with each command. Command test: 9 validation and 15 test scenes, frames from the first 0.3 s of motion, all three plans from the same start noise. Training on edited images that hide the layout did not change command accuracy (0.39 / 0.31 against 0.38 / 0.29 for the control).</aside>
+</section>

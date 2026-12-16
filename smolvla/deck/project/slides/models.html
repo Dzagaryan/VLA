@@ -1,22 +1,15 @@
 <section id="models">
-<div class="nav"><span class="">1 Task and data</span><span class="on">2 Three models, one comparison</span><span class="">3 SmolVLA: what it looks at</span><span class="">4 Does it follow the command?</span><span class="">5 Conclusions</span></div>
-<h2>Three pretrained VLA models</h2>
-<table class="t" style="font-size:21px">
+<div class="nav"><span class="">Task and data</span><span class="on">Three models</span><span class="">SmolVLA analysis</span><span class="">Command following</span><span class="">Summary</span></div>
+<h2>Models</h2>
+<table class="t" style="font-size:27px">
 <tr><th style="width:250px"></th><th>SmolVLA</th><th>TurboVLA</th><th>OpenVLA</th></tr>
-<tr><td>size, start point</td><td>0.45B, lerobot/smolvla_base</td><td>0.2B, its LIBERO checkpoint</td><td>7B, openvla/openvla-7b</td></tr>
-<tr><td>inputs</td><td>wrist + external image, joint angles, command</td><td>wrist + external image (256 px), joint angles, command</td><td>one 224 px image: wrist above, external below (two 224 × 112 halves); command; <b>no joint angles</b></td></tr>
-<tr><td>output</td><td><b>plan of 50 steps, 1.7 s</b>: joint and gripper targets</td><td><b>plan of 12 steps</b>: joint change per 100 ms, gripper</td><td><b>one step</b>: joint change over the next 100 ms, gripper</td></tr>
-<tr><td>fine-tuning</td><td>LoRA rank 16 on the language model; action expert in full; flow matching</td><td>all weights</td><td>LoRA rank 16; actions as tokens</td></tr>
-<tr><td>schedule</td><td>batch 40, 9 to 11 epochs, one L40</td><td>batch 32, 3 to 7 epochs, one A100</td><td>batch 16, 1 to 3 epochs, one A100</td></tr>
-<tr><td>inference</td><td>0.20 to 0.27 s per 1.7 s plan, 2 GB (L40, measured)</td><td>31 ms, 0.9 GB on an RTX 4090 (paper)</td><td>about 6 actions/s, 15 GB on an RTX 4090 (paper)</td></tr>
+<tr><td>size, start point</td><td>0.45B, smolvla_base</td><td>0.2B, LIBERO checkpoint</td><td>7B, openvla-7b</td></tr>
+<tr><td>inputs</td><td>both images, joint angles, command</td><td>both images, joint angles, command</td><td>both images stacked into one, command; <b>no joint angles</b></td></tr>
+<tr><td>output</td><td>50 steps of 33 ms (1.7 s)</td><td>12 steps of 100 ms (1.2 s)</td><td>one step of 100 ms</td></tr>
+<tr><td>fine-tuning</td><td>LoRA on the language model, action head in full</td><td>all weights</td><td>LoRA, actions as tokens</td></tr>
+<tr><td>training</td><td>batch 40, 9 to 11 epochs</td><td>batch 32, 3 to 7 epochs</td><td>batch 16, 1 to 3 epochs</td></tr>
+<tr><td>inference</td><td>0.2 to 0.27 s per plan, 2 GB</td><td>31 ms, 0.9 GB</td><td>about 6 actions/s, 15 GB</td></tr>
 </table>
-<h4 style="margin-top:16px;margin-bottom:8px">How SmolVLA turns inputs into a plan</h4>
-<div class="flow">
-<div class="box">wrist image<br>external image<br>command text</div><span class="arr">→</span>
-<div class="box wide"><b>vision-language model</b> SmolVLM2, 16 layers<br>frozen; LoRA adds small rank-16 matrices to attention</div><span class="arr">→</span>
-<div class="box wide"><b>action expert</b>, trained in full<br>turns random start noise into a plan in 10 steps (flow matching); also sees the joint angles</div><span class="arr">→</span>
-<div class="box">plan: 50 steps<br>× (6 joints + gripper)</div>
-</div>
-<div class="foot"><span>Imitation learning on a robot arm · Planning Algorithms in AI · Skoltech 2026</span><span>5 / 26</span></div>
-<aside>SmolVLA is trained on offsets from the current joint angles and scored on absolute targets. Its inference time was measured at batch 1 on an L40 that another job was using at the same time, so it is an upper bound. TurboVLA and OpenVLA inference numbers are from their papers (RTX 4090). We did not measure them. TurboVLA starts from its LIBERO checkpoint; OpenVLA keeps the language model frozen and trains LoRA adapters. SmolVLA: light image augmentation (brightness, contrast, ±4 px shift).</aside>
+<div class="foot"><span>Imitation learning on a robot arm · Planning Algorithms in AI · Skoltech 2026</span><span>4 / 15</span></div>
+<aside>SmolVLA: SmolVLM2 vision-language model (16 layers, frozen, LoRA rank 16 on attention) plus an action expert trained in full that turns noise into a 50-step plan by flow matching; it is trained on offsets from the current joint angles. TurboVLA trains all weights with an L1 loss on its 12-step chunk. OpenVLA predicts discretised action tokens with cross-entropy and keeps the language model frozen with LoRA adapters. SmolVLA inference was measured on a shared L40; TurboVLA and OpenVLA numbers are from their papers (RTX 4090).</aside>
 </section>

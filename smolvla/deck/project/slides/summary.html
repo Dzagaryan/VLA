@@ -1,14 +1,25 @@
 <section id="summary">
-<div class="nav"><span class="">1 Task and data</span><span class="">2 Three models, one comparison</span><span class="">3 SmolVLA: what it looks at</span><span class="">4 Does it follow the command?</span><span class="on">5 Conclusions</span></div>
-<h2>Summary</h2>
-<div class="col" style="gap:16px;max-width:1720px">
-<div class="item"><div class="num">1</div><p class="big">We recorded 287 teleoperated demonstrations in three sets and fine-tuned SmolVLA, TurboVLA and OpenVLA on them.</p></div>
-<div class="item"><div class="num">2</div><p class="big">At 100 ms all three models stay within 13% of a constant baseline. TurboVLA is above the constant on both validation and test. The differences between models are as small as those between the baselines.</p></div>
-<div class="item"><div class="num">3</div><p class="big">Over a 1.7 s plan SmolVLA beats the constant by 41% on the common split and halves the hold-still error on its own split. With the external camera its place error drops from 50 to 32 mm on validation and from 47 to 27 mm on test.</p></div>
-<div class="item"><div class="num">4</div><p class="big">On an object never seen in training every model loses part or all of its gain. SmolVLA loses most at 100 ms: −30% to −37% on all recordings of the new object, against −1% to −20% for OpenVLA. On another set of recordings SmolVLA is at −33% to −64%.</p></div>
-<div class="item"><div class="num">5</div><p class="big">With the right word SmolVLA's first 100 ms of motion is 4% closer to the operator's, and its plan still ends at the same object. For OpenVLA no benefit of the right word was detected. The scene layout already reveals the target.</p></div>
-<div class="item"><div class="num">6</div><p class="big">All results are offline. The next step is the robot in closed loop.</p></div>
+<div class="nav"><span class="">Task and data</span><span class="">Three models</span><span class="">SmolVLA analysis</span><span class="">Command following</span><span class="on">Summary</span></div>
+<h2>Summary and limitations</h2>
+<div class="cols" style="gap:64px">
+<div class="col" style="flex:1.2;gap:16px">
+<h4>Results</h4>
+<ul style="font-size:28px;line-height:1.4">
+<li>Fine-tuning halves the error of TurboVLA and OpenVLA; without it both are worse than a constant.</li>
+<li>At 100 ms all three models are within 13% of a constant; over 1.7 s SmolVLA beats it by 41%.</li>
+<li>A new object or a new recording set lowers the gain of every model.</li>
+<li>The external camera lowers the error of every model.</li>
+<li>The scene layout reveals the target; the command word has little effect.</li>
+<li>In simulation OpenVLA's own output fails; a trajectory read from its features succeeds in 132 of 150 scenes.</li>
+</ul></div>
+<div class="col" style="flex:1;gap:16px">
+<h4>Limitations and next steps</h4>
+<ul style="font-size:28px;line-height:1.4">
+<li>Offline only: next, run the models on the robot and measure success.</li>
+<li>Small test sets from the same recording days as training.</li>
+<li>Record the same scene with each command to test command following.</li>
+</ul></div>
 </div>
-<div class="foot"><span>Imitation learning on a robot arm · Planning Algorithms in AI · Skoltech 2026</span><span>26 / 26</span></div>
-<aside>Numbers: comparison slides 7 to 10; horizon slide 8; camera slides 13 and 14; command slides 19 to 23.</aside>
+<div class="foot"><span>Imitation learning on a robot arm · Planning Algorithms in AI · Skoltech 2026</span><span>15 / 15</span></div>
+<aside>The teammates' MuJoCo set-up gave 0% success for every OpenVLA variant, the base model included, in 80 control steps; it does not rank models yet. One seed for most splits; a second SmolVLA seed changed the gains by 1 to 2 points.</aside>
 </section>

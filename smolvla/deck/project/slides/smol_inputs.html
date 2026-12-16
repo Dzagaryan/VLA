@@ -1,0 +1,12 @@
+<section id="smol_inputs">
+<div class="nav"><span class="">Task and data</span><span class="">Three models</span><span class="on">SmolVLA analysis</span><span class="">Command following</span><span class="">Summary</span></div>
+<h2>SmolVLA: input ablation and image swap</h2>
+<div class="two">
+<div class="figbox"><img class="fig" src="/_blob/38f0d023df9c8fa2336f8886ce7c6117" alt="Bar chart of place error when one input is removed at evaluation" style="max-height:470px">
+<p style="font-size:26px"><b>Remove one input.</b> Black external image: 32 → 92 mm, worse than holding still (73 mm). Black wrist image: 59 mm. Empty command: no change.</p></div>
+<div class="figbox"><img class="fig" src="/_blob/57d7fbb287768be4e7bcf3aebcb72617" alt="Bar chart of how far the place point moves when the external image comes from another episode" style="max-height:470px">
+<p style="font-size:26px"><b>Swap the external image</b> for one from another episode. The place point moves 110 to 118 mm, towards the other episode's plate. Control (same episode, other moment): 19 to 42 mm.</p></div>
+</div>
+<div class="foot"><span>Imitation learning on a robot arm · Planning Algorithms in AI · Skoltech 2026</span><span>13 / 15</span></div>
+<aside>Validation, 17 episodes, mean of two seeds. A black image is an input the policy never saw in training, so the bars show how much this policy relies on each input. Every object goes to the same plate, so placing needs no command. Swap donors: another episode of the same group whose place point is at least 80 mm away; the move covers about a third of the way. With the donor's first frame, where the arm is still far away, the point still moves 95 mm.</aside>
+</section>

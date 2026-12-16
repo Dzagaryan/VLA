@@ -113,3 +113,10 @@ table.t th, table.t td { border-left: none; border-right: none; }
 table.t th { border-top: none; }
 .g { color: var(--ink2); }
 .take { margin-top: 40px; }
+/* v4: larger text */
+section { font-size: 28px; }
+.cap { font-size: 23px; }
+h4 { font-size: 23px; }
+h2 { font-size: 44px; margin-bottom: 36px; }
+.foot { font-size: 20px; }
+.nav { font-size: 20px; }

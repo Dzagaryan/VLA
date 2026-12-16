@@ -1,0 +1,27 @@
+<section id="task">
+<div class="nav"><span class="on">Task and data</span><span class="">Three models</span><span class="">SmolVLA analysis</span><span class="">Command following</span><span class="">Summary</span></div>
+<h2>Task and approach</h2>
+<div class="cols" style="gap:56px">
+<div class="col" style="flex:1;gap:26px">
+<p style="font-size:30px">A 6-joint arm picks up the object named in a text command (fish, pig or corn) and puts it on the plate with the cross. We teach it from human demonstrations by fine-tuning pretrained vision-language-action (VLA) models.</p>
+<div><h4 style="margin-bottom:6px">Plan</h4>
+<ol style="font-size:29px;line-height:1.45">
+<li>Record teleoperated demonstrations with a wrist and an external camera.</li>
+<li>Fine-tune three VLA models on the same recordings.</li>
+<li>Score all three offline on held-out recordings with one metric.</li>
+<li>Test what they rely on: horizon, new object, camera, command.</li>
+</ol></div>
+</div>
+<div class="col" style="flex:1;gap:22px">
+<img class="fig" src="/_blob/b987f01b3d863bef0e6e7bd43971869a" alt="Two camera views of one demonstration: the wrist camera close to the pig, the external camera showing the arm, the objects and the cross plate" style="width:820px;height:256px;object-fit:contain">
+<table class="t" style="font-size:27px">
+<tr><th colspan="2">Behaviour cloning</th></tr>
+<tr><td>input</td><td>two camera images, joint angles, command</td></tr>
+<tr><td>output</td><td>future joint and gripper targets</td></tr>
+<tr><td>training</td><td>supervised: match the demonstrated actions</td></tr>
+<tr><td>evaluation</td><td>offline: compare with the recorded motion</td></tr>
+</table>
+</div></div>
+<div class="foot"><span>Imitation learning on a robot arm · Planning Algorithms in AI · Skoltech 2026</span><span>2 / 15</span></div>
+<aside>Behaviour cloning fits the policy to expert actions and treats frames as independent. Offline scores miss distribution shift: in closed loop small errors take the arm to states the expert never visited. Action chunks (several future steps at once) reduce the number of decisions but do not remove this. DAgger would fix it but needs the robot.</aside>
+</section>
