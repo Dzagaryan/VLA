@@ -1,5 +1,10 @@
 data/
+# Большие веса и состояния обучения
 runs/**/*.safetensors
 runs/**/*.pt
+# Сырые траектории и архивы симуляций
+results/**/*.npz
+results/**/*.zip
+results/**/*.mp4
 __pycache__/
 .study-deps/
