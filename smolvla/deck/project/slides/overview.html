@@ -1,0 +1,31 @@
+<section id="overview">
+<div class="nav"><span class="on">1 Task and data</span><span class="">2 Three models, one comparison</span><span class="">3 SmolVLA: what it looks at</span><span class="">4 Does it follow the command?</span><span class="">5 Conclusions</span></div>
+<h2>Overview</h2>
+<div class="cols" style="gap:56px">
+<div class="col">
+<div class="card"><h4>Goal</h4><p>A robot arm picks the object named in the command (fish, pig or corn) and puts it on the plate with the cross. The policy is a pretrained vision-language-action model fine-tuned on our own demonstrations.</p></div>
+<div class="card"><h4>What we did</h4>
+<ul style="font-size:25px"><li>Recorded 287 teleoperated demonstrations in three sets.</li>
+<li>Fine-tuned three models of very different size: SmolVLA (0.45B), TurboVLA (0.2B), OpenVLA (7B).</li>
+<li>Scored them offline on the same recordings, none of them used in training; then looked closer at SmolVLA.</li></ul></div>
+</div>
+<div class="col">
+<h3 style="margin-bottom:4px">What we tested</h3>
+<div class="item"><div class="num">1</div><p><b>Comparison.</b> On the same recordings, which model best predicts the operator's next motion?</p></div>
+<div class="item"><div class="num">2</div><p><b>Horizon.</b> How does the error grow when a model plans further ahead?</p></div>
+<div class="item"><div class="num">3</div><p><b>New object, new set.</b> Does a model handle an object, or a set of recordings, it never saw in training?</p></div>
+<div class="item"><div class="num">4</div><p><b>Camera.</b> Does the external camera help SmolVLA put the object in the right place?</p></div>
+<div class="item"><div class="num">5</div><p><b>Command.</b> Does any model use the object word in the command?</p></div>
+</div>
+</div>
+<div style="margin-top:auto"><h4 style="margin-bottom:12px">Plan of the talk</h4>
+<div class="cols" style="gap:16px;align-items:stretch">
+<div class="card col" style="gap:4px;padding:14px 18px"><b style="font-size:24px">1 Task and data</b><span class="cap">slides 3 to 4</span></div>
+<div class="card col" style="gap:4px;padding:14px 18px"><b style="font-size:24px">2 Three models, one comparison</b><span class="cap">slides 5 to 10</span></div>
+<div class="card col" style="gap:4px;padding:14px 18px"><b style="font-size:24px">3 SmolVLA: what it looks at</b><span class="cap">slides 11 to 17</span></div>
+<div class="card col" style="gap:4px;padding:14px 18px"><b style="font-size:24px">4 Does it follow the command?</b><span class="cap">slides 18 to 23</span></div>
+<div class="card col" style="gap:4px;padding:14px 18px"><b style="font-size:24px">5 Conclusions</b><span class="cap">slides 24 to 26</span></div>
+</div></div>
+<div class="foot"><span>Imitation learning on a robot arm · Planning Algorithms in AI · Skoltech 2026</span><span>2 / 26</span></div>
+<aside>Two metrics. Team comparison: error of the predicted joint motion over the next 100 ms against a constant baseline. SmolVLA deep dive: place error, the distance between where the 1.7 s plan would release the object and where the operator released it. Test recordings were scored once, at the end.</aside>
+</section>

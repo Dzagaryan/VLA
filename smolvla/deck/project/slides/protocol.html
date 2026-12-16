@@ -1,0 +1,24 @@
+<section id="protocol">
+<div class="nav"><span class="">1 Task and data</span><span class="">2 Three models, one comparison</span><span class="on">3 SmolVLA: what it looks at</span><span class="">4 Does it follow the command?</span><span class="">5 Conclusions</span></div>
+<h2>How a plan is scored: where would the policy put the object?</h2>
+<div class="split">
+<div class="figbox"><img class="fig" src="/_blob/ca0d23c6830a51f69cfcfd5e97d85aff" alt="External camera view of a fish scene with two plans drawn on the table and the operator's release point marked" style="transform:translate(0, 2px)">
+<p class="figcap">One frame of a fish-scene validation episode, inside the scoring window. Ring: each plan's place point. Large number: error of the plan made at this frame. Episode score: mean error of the plans made in the scoring window.</p>
+<div class="tl">
+<div class="tl-axis"></div>
+<div class="tl-win" style="left:400px;width:108px"></div><p class="tl-lab" style="left:354px;top:-34px;width:200px;text-align:center">scoring window</p>
+<div class="tl-tick" style="left:145px"></div><p class="tl-lab" style="left:96px;top:26px;width:100px;text-align:center">grasp</p>
+<div class="tl-tick" style="left:723px"></div><p class="tl-lab" style="left:674px;top:-34px;width:100px;text-align:center">release</p>
+<div class="tl-plan" style="left:400px;width:356px"></div><x-shape kind="arrow-right" style="position:absolute;left:752px;top:38px;width:28px;height:16px;background:#2F6DB5"></x-shape>
+<p class="tl-lab" style="left:430px;top:54px;width:300px;text-align:center;color:#2F6DB5">a plan covers 1.7 s</p>
+<p class="tl-lab" style="left:0;top:26px;width:60px">0 s</p>
+</div></div>
+<div class="side">
+<div class="blk"><h4>1. Plan</h4><p>From one recorded frame (two images, joint angles, command) the policy predicts the next 50 actions, 1.7 s: one plan. A small network fitted on the robot's pose logs turns joint angles into the gripper position. Pictures and videos draw this path on the table, under the gripper, through a camera model fitted on hand-marked gripper positions (typically 2 to 4 cm off). The scores are computed in robot coordinates, not from the picture.</p></div>
+<div class="blk"><h4>2. Place error, the main metric</h4><p>Scoring window: the frames 1.0 to 1.5 s before the operator opens the gripper: the object is already held, and a 1.7 s plan includes the release. The plan's place point is where it opens the gripper. Place error is the distance on the table from this point to where the operator released the object, averaged over these frames.</p></div>
+<div class="blk"><h4>3. Baseline</h4><p>Hold still: the error of a policy that does nothing, 73 mm on validation and 66 mm on test. A policy with a larger error has learned nothing useful about placing.</p></div>
+<div class="blk"><h4>4. Statistics</h4><p>Each condition is the per-episode mean of two training seeds. Sign test: count the episodes where one policy is better; with no real difference this behaves like coin flips. Intervals: bootstrap over episodes; too narrow, since episodes of one session are alike.</p></div>
+</div></div>
+<div class="foot"><span>Imitation learning on a robot arm · Planning Algorithms in AI · Skoltech 2026</span><span>12 / 26</span></div>
+<aside>The kinematics network was fitted on stage-0 sessions. Object positions on the table come from colour blobs in the external image and a table homography (median error 5.5 cm). The camera model for the drawings: a pinhole camera per camera position (it moved between the fish and the three-object sessions), fitted on 10 and 20 frames where the gripper was marked by hand; mean error 5 to 8 px in the 448 × 252 frame, 6 to 19 px on an episode left out of the fit. A second start-noise draw moves the plan end by 9 to 12 mm on average. Episodes cluster by session, so the bootstrap intervals are optimistic.</aside>
+</section>

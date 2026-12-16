@@ -95,7 +95,7 @@ S("overview", 0, """
 <h3 style="margin-bottom:4px">What we tested</h3>
 <div class="item"><div class="num">1</div><p><b>Comparison.</b> On the same recordings, which model best predicts the operator's next motion?</p></div>
 <div class="item"><div class="num">2</div><p><b>Horizon.</b> How does the error grow when a model plans further ahead?</p></div>
-<div class="item"><div class="num">3</div><p><b>New object.</b> Does a model trained on two objects handle the third?</p></div>
+<div class="item"><div class="num">3</div><p><b>New object, new set.</b> Does a model handle an object, or a set of recordings, it never saw in training?</p></div>
 <div class="item"><div class="num">4</div><p><b>Camera.</b> Does the external camera help SmolVLA put the object in the right place?</p></div>
 <div class="item"><div class="num">5</div><p><b>Command.</b> Does any model use the object word in the command?</p></div>
 </div>
@@ -103,7 +103,7 @@ S("overview", 0, """
 <div style="margin-top:auto"><h4 style="margin-bottom:12px">Plan of the talk</h4>
 <div class="cols" style="gap:16px;align-items:stretch">
 <div class="card col" style="gap:4px;padding:14px 18px"><b style="font-size:24px">1 Task and data</b><span class="cap">slides @@il@@ to @@data@@</span></div>
-<div class="card col" style="gap:4px;padding:14px 18px"><b style="font-size:24px">2 Three models, one comparison</b><span class="cap">slides @@models@@ to @@team_series@@</span></div>
+<div class="card col" style="gap:4px;padding:14px 18px"><b style="font-size:24px">2 Three models, one comparison</b><span class="cap">slides @@models@@ to @@team_cross@@</span></div>
 <div class="card col" style="gap:4px;padding:14px 18px"><b style="font-size:24px">3 SmolVLA: what it looks at</b><span class="cap">slides @@splits@@ to @@swap@@</span></div>
 <div class="card col" style="gap:4px;padding:14px 18px"><b style="font-size:24px">4 Does it follow the command?</b><span class="cap">slides @@leak@@ to @@synth@@</span></div>
 <div class="card col" style="gap:4px;padding:14px 18px"><b style="font-size:24px">5 Conclusions</b><span class="cap">slides @@cross@@ to @@summary@@</span></div>
@@ -417,7 +417,7 @@ S("summary", 4, f"""
 <div class="card col" style="gap:2px"><span style="font-size:50px;font-weight:700;color:#2F6DB5">{TXT.get("card1", "±10%")}</span><span class="cap">{TXT.get("card1_cap", "gap to the constant at 100 ms, all models")}</span></div>
 <div class="card col" style="gap:2px"><span style="font-size:50px;font-weight:700;color:#2F6DB5">50 → 32 mm</span><span class="cap">SmolVLA place error with the external camera (validation)</span></div>
 <div class="card col" style="gap:2px"><span style="font-size:50px;font-weight:700;color:#2F6DB5">{TXT.get("card3", "≈ 0.33")}</span><span class="cap">{TXT.get("card3_cap", "right word gives the closest motion; chance is 0.33")}</span></div>
-</div>""", "Numbers: comparison slides @@team_common@@ to @@team_series@@; horizon slide @@horizon@@; camera slides @@paired@@ and @@groups@@; command slides @@cmd@@ to @@synth@@.")
+</div>""", "Numbers: comparison slides @@team_common@@ to @@team_cross@@; horizon slide @@horizon@@; camera slides @@paired@@ and @@groups@@; command slides @@cmd@@ to @@synth@@.")
 
 # ---------------------------------------------------------------- team protocol
 S("team_protocol", 1, f"""
@@ -436,7 +436,7 @@ S("team_protocol", 1, f"""
 <div class="col side">
 {blk("Same recordings", "Every model is trained and tested on the same lists of recordings: about 80% train, 10% validation, 10% test, split by recording, never by frame. SmolVLA and TurboVLA keep the checkpoint their validation picks; OpenVLA uses a fixed 1-epoch checkpoint. Test recordings are scored once.")}
 {blk("Baseline: the constant", "A fake policy that outputs the same motion for every frame: the median motion of the training set, gripper held. In tables, in parentheses: how much lower the model's error is than the constant's on the same frames; + better, − worse.")}
-{blk("What differs", "Each model keeps its own training recipe and frame sampling (slide @@models@@). One training seed per model.")}
+{blk("What differs", "Each model keeps its own training recipe and frame sampling (slide @@models@@). One training seed per model; a second SmolVLA seed gives −8% instead of −6% on the common test and +5% instead of +6% with two cameras.")}
 </div></div>""",
   "Metric code: OpenVLA src/evaluate.py, TurboVLA report_claude/quality_metrics.py, SmolVLA scripts/eval_compare.py, written to the same definitions: change of the six joints over 100 ms in rad, gripper reading at +100 ms on a 0..1 scale (raw / 66640). Labels: the teammates take the nearest telemetry sample (at most 20 ms old); SmolVLA interpolates the log on a 30 Hz grid. On the frames of the teammates' word test the two labelings differ by 0.26 mrad on average (labels average 16.7 mrad). Baselines on each model's own frames; OpenVLA reports only the train median, so its column uses that one.")
 
@@ -472,7 +472,7 @@ figslide("horizon", 1, "At 100 ms doing nothing is almost right; over 1.7 s Smol
          [blk("Question", "Why are all models so close to the constant at 100 ms?"),
           blk("Setup", "SmolVLA plans 1.7 s ahead, so its error can be read at every step of the plan. Test split of the SmolVLA deep dive (slide @@splits@@), not the common split, mean of two seeds; baseline: hold still. 1° = 17.5 mrad."),
           blk("Result", f"In 100 ms the arm moves little, so doing nothing is almost right: {_hg('at_100ms','hold')} against {_hg('at_100ms','cam')} for the policy. At the first step (33 ms) the policy is even slightly worse ({_hg('at_33ms','cam')} against {_hg('at_33ms','hold')}). At 1.7 s the policy's error is half the baseline's: {_hg('at_1p7s','cam')} against {_hg('at_1p7s','hold')}. The external camera helps most late in the plan."),
-          blk("Other models", "TurboVLA's own curve (team report, validation): for its longest-trained checkpoint the gain over the constant is largest at 100 ms and turns into a loss by 1.2 s; the checkpoint. OpenVLA predicts one step only, so it has no curve.")],
+          blk("Other models", "TurboVLA's own curve (team report, validation): for its longest-trained checkpoint the gain over the constant is largest at 100 ms and turns into a loss by 1.2 s. OpenVLA predicts one step only, so it has no curve.")],
          take="A single 100 ms number cannot rank these models well. For SmolVLA the deep dive therefore scores the whole plan: where it would put the object.",
          aside="Mean joint error over the six joints in degrees, test split of things_v2 (23 episodes), every second frame. Baselines: hold still = the current joint angles for every future step; median = current angles plus the median training motion over the same horizon, gripper held. 1 degree = 17.5 mrad.")
 
@@ -498,6 +498,53 @@ S("team_series", 1, f"""
 {blk("Caveat", "Test sets are small. <sup>*</sup>One two-plate test recording is broken (the gripper never closes) and long: two thirds of the frames. SmolVLA and OpenVLA are scored without it; TurboVLA saved no per-recording numbers, so its two rows include it.")}
 </div></div>""",
   "Sessions per split as in the teammates' study_20261214 (OpenVLA) and its TurboVLA mirror; SmolVLA trained on the same lists (3 to 4 sessions missing in two splits: dropped when our dataset was built). TurboVLA has the 3-session test only; its weights for these splits were deleted after scoring. Broken recording: paired/session_20261212_153656 (254 of 381 OpenVLA test frames); with it OpenVLA scores 29.0 mrad (−52%) with two cameras and 34.1 mrad (−79%) wrist-only, without it 15.4 (+13%) and 16.9 (+4%). Old fish scenes: same sessions as the common split. Gain = 1 − model error / error of the strongest constant on the same frames.")
+
+
+# ---------------------------------------------------------------- cross check: trained on one set, tested on another
+CR = f"{SCR}/cross_results"
+def _cr(f):
+    d = json.load(open(f"{CR}/{f}"))
+    j = d["team_metric_100ms"]["joints_mean_rad"]
+    return j["policy"] * 1000, 1 - j["policy"] / j["median_hold"], d["skill_vs_median_hold"]["50"]
+def _pc(x):
+    col = "#2F6DB5" if x > 0 else "#B5452F"
+    return f'<span style="color:{col};font-weight:700">({x * 100:+.0f}%)</span>'.replace("-", "−")
+def _sk(x):
+    if round(x * 100) == 0:
+        return '<span style="font-weight:700">0%</span>'
+    col = "#2F6DB5" if x > 0 else "#B5452F"
+    return f'<span style="color:{col};font-weight:700">{x * 100:+.0f}%</span>'.replace("-", "−")
+OWN = {"common": "team_common", "paired-wrist": "team_paired-wrist", "paired-both": "team_paired-both", "all-objects": "team_all-objects"}
+NAME = {"common": "old fish scenes, wrist", "paired-wrist": "fish scenes, wrist only", "paired-both": "fish scenes, two cameras", "all-objects": "three objects, two cameras"}
+TGT = {"common": "old fish scenes", "paired-wrist": "fish scenes", "paired-both": "fish scenes", "all-objects": "three objects"}
+PAIRS = [("common", "paired-wrist"), ("common", "all-objects"), ("paired-wrist", "common"), ("paired-wrist", "all-objects"), ("paired-both", "all-objects"), ("all-objects", "paired-both")]
+_rows = ""
+CROSS_ST = []
+for s_, t_ in PAIRS:
+    m, g, s50 = _cr(f"cross/{s_}__{t_}.json")
+    om, og, os50 = _cr(f"{OWN[t_]}/compare_test_best.json")
+    CROSS_ST.append((g, s50, og, os50))
+    _rows += (f'<tr><td>{NAME[s_]}</td><td>{TGT[t_]}</td><td class="n">{m:.1f} {_pc(g)}</td><td class="n">{_sk(s50)}</td>'
+              f'<td class="n" style="color:#5A5A5A">{om:.1f} {_pc(og)}, {_sk(os50)}</td></tr>')
+_g = [x[0] for x in CROSS_ST]; _s = [x[1] for x in CROSS_ST]; _os = [x[3] for x in CROSS_ST]
+def _r(a, b):
+    return f"{a * 100:+.0f} to {b * 100:+.0f}%".replace("-", "−")
+S("team_cross", 1, f"""
+<h2>Trained on one set of recordings, tested on another: SmolVLA falls far below the constant</h2>
+<div class="cols" style="gap:36px">
+<div class="col" style="flex:1.6">
+<table class="t" style="font-size:21px">
+<tr><th>trained on</th><th>tested on</th><th class="n">100 ms, mrad<br>(vs constant)</th><th class="n">1.7 s plan<br>vs constant</th><th class="n">model trained on the tested set:<br>100 ms (vs constant), 1.7 s</th></tr>
+{_rows}
+</table>
+<p class="cap" style="margin-top:10px">SmolVLA models of the team series, each scored on the test recordings of another set. Constant: from the training recordings of the tested set. Wrist-only models see only the wrist image.</p>
+</div>
+<div class="col side">
+{blk("Question", "Does a policy trained on one set of recordings work on another set with the same arm?")}
+{blk("Result", f"On another set the 100 ms error is {_r(min(_g), max(_g))} against the constant, worse than a new object inside the same set (slide @@team_series@@). Over the 1.7 s plan the gain drops to {_r(min(_s), max(_s))}, against {_r(min(_os), max(_os))} for a model trained on the tested set. The model trained on the old fish scenes keeps the most: {_sk(_s[0])} and {_sk(_s[1])} at 1.7 s.")}
+</div></div>
+<div class="take">A new scene set hurts more than a new object: each policy fits the set it was trained on.</div>""",
+  "Run with scripts/cross_eval.sh; every 30 Hz frame of the 9 or 10 test recordings, one seed, checkpoint picked on the training set's own validation. Two-camera models are not tested on the old fish scenes: there the external camera points at the ceiling. The reference for three objects is the two-camera model, the only one trained there. OpenVLA and TurboVLA were not tested this way. 1.7 s gain = 1 − error at step 50 / error of the median-motion constant at step 50.")
 
 # ---------------------------------------------------------------- word test on the same frames
 def _wr(label, d, extra=""):
@@ -527,7 +574,7 @@ S("team_word", 3, f"""
   "OpenVLA numbers recomputed from the teammates' saved predictions (prompts/grounding/all-objects.jsonl, selected checkpoint 282). SmolVLA: run team_all-objects on the same frames, our training wording for each object, one start noise per frame shared by the three commands. Held-out = validation and test episodes of the split. On training frames OpenVLA reaches 0.50 with the right word (memorised frames).")
 
 # ---------------------------------------------------------------- write
-ORDER = ["title", "overview", "il", "data", "models", "team_protocol", "team_common", "horizon", "team_series",
+ORDER = ["title", "overview", "il", "data", "models", "team_protocol", "team_common", "horizon", "team_series", "team_cross",
          "splits", "protocol", "paired", "groups", "camvideo", "abl", "swap",
          "leak", "cmd", "team_word", "cmdvideo", "text", "synth", "cross", "limits", "summary"]
 byid = {x[0]: x for x in slides}

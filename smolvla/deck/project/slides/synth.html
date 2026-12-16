@@ -1,0 +1,20 @@
+<section id="synth">
+<div class="nav"><span class="">1 Task and data</span><span class="">2 Three models, one comparison</span><span class="">3 SmolVLA: what it looks at</span><span class="on">4 Does it follow the command?</span><span class="">5 Conclusions</span></div>
+<h2>Training on edited images did not make the policy read the word</h2>
+<div class="split">
+<div class="figbox"><img class="fig" src="/_blob/753affd386a389a55abf5a14268e53d9" alt="Four external camera frames of one scene: the recorded frame and three edited versions where the fish, pig, corn and the cross plate are cut out and pasted at new places; grey fill patches remain where objects were removed" style="max-height:560px">
+<p class="figcap"><b>One recorded frame and three edited versions.</b> SAM 2 cuts out the objects and the cross plate; the holes are filled from the empty table; everything is pasted where it stood in other episodes. Each version gets its own command. Grey patches and rough edges remain.</p></div>
+<div class="side">
+<div class="blk"><h4>Setup</h4><p>Train on images where the layout does not give the target away. 289 edited images from 15 three-object episodes (164 for training). The named object is pasted where the operator grasped; the guess of slide 18 falls to 0.33. 2500 more steps; an edited image replaces the real one in 60% of the frames that have edited versions. Control: the same steps on real images.</p></div>
+<table class="t" style="font-size:22px">
+<tr><th>Measure</th><th class="n">edited</th><th class="n">control</th></tr>
+<tr><td>command accuracy, real frames, val / test</td><td class="n">0.39 / 0.31</td><td class="n">0.38 / 0.29</td></tr>
+<tr><td>command accuracy, held-out edited frames, val / test</td><td class="n">0.28 / 0.29</td><td class="n">0.27 / 0.30</td></tr>
+<tr><td>place error, mm, val / test</td><td class="n">27.9 / 24.9</td><td class="n">28.2 / 25.1</td></tr>
+</table>
+<div class="blk"><h4>Why</h4><p>On its own training frames the edited run is also at chance (0.34), and its plans for the three commands end closer together than in the control (23 against 49 mm); on held-out frames they do not (42 against 47 mm). Likely reason: the three versions of a frame share one arm pose and one recorded motion, so the policy can fit them without the word.</p></div>
+</div></div>
+<div class="take">No measurable change (164 training images, one run). A fair test still needs real recordings of the same scene with each command.</div>
+<div class="foot"><span>Imitation learning on a robot arm · Planning Algorithms in AI · Skoltech 2026</span><span>23 / 26</span></div>
+<aside>Command accuracy as on slide 19 (chance 0.33); the wrist image is black before the grasp in training and test. 95% intervals on real frames: edited val 0.39 [0.35, 0.44], test 0.31 [0.27, 0.34]; control val 0.38 [0.27, 0.50], test 0.29 [0.25, 0.32]. On held-out edited frames 65 to 69% of the plans for a wrong command still go to the true target (control 67 to 88%; 89% on the edited run's training frames), so the arm still reveals it. The leak check covers only object and plate positions. A first version moved only the objects, not the plate; the plate still gave the target away and the policy learned that instead. Only 15 episodes gave usable cut-outs.</aside>
+</section>

@@ -1,0 +1,23 @@
+<section id="limits">
+<div class="nav"><span class="">1 Task and data</span><span class="">2 Three models, one comparison</span><span class="">3 SmolVLA: what it looks at</span><span class="">4 Does it follow the command?</span><span class="on">5 Conclusions</span></div>
+<h2>Limitations and next steps</h2>
+<div class="cols" style="gap:48px;align-items:stretch">
+<div class="card col"><h4>Limitations</h4>
+<ul style="font-size:24px">
+<li>Offline only: no closed-loop runs, no task success rate. The teammates' MuJoCo set-up gave 0% success for every OpenVLA variant, the untrained one included, so it does not measure anything yet.</li>
+<li>Same recordings for all models, but each keeps its own recipe, frame sampling and checkpoint rule; one seed for most splits.</li>
+<li>Small test sets: 3 recordings per new object, 10 elsewhere; validation and test recordings come from the same recording days as training.</li>
+<li>The scene layout reveals the target, so our data cannot test command following properly (slide 18); edited images did not help (slide 23).</li>
+<li>Approximate geometry for the plan scores: learned kinematics, a fitted camera model.</li>
+</ul></div>
+<div class="card col"><h4>Next steps</h4>
+<ul style="font-size:24px">
+<li>Run the models on the robot from the same start layouts, at least 25 episodes each, and report success with intervals.</li>
+<li>Record about 3 layouts with all three commands, 2 or 3 demonstrations each.</li>
+<li>Score every model on whole plans and on the same frames; average over seeds.</li>
+<li>Validation and test from new recording days.</li>
+</ul></div>
+</div>
+<div class="foot"><span>Imitation learning on a robot arm · Planning Algorithms in AI · Skoltech 2026</span><span>25 / 26</span></div>
+<aside>The place metric scores where the plan opens the gripper 1.0 to 1.5 s before the release; it does not score grasp quality or collisions. The group analysis and the pooled numbers are exploratory.</aside>
+</section>

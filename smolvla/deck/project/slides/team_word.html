@@ -1,0 +1,19 @@
+<section id="team_word">
+<div class="nav"><span class="">1 Task and data</span><span class="">2 Three models, one comparison</span><span class="">3 SmolVLA: what it looks at</span><span class="on">4 Does it follow the command?</span><span class="">5 Conclusions</span></div>
+<h2>Same frames, three commands: the word nudges SmolVLA's first motion a little; the right word does not bring OpenVLA closer to the operator</h2>
+<div class="cols" style="gap:36px">
+<div class="col" style="flex:1.45">
+<table class="t" style="font-size:22px">
+<tr><th style="width:290px">Model (trained on all three objects)</th><th class="n">error, right / wrong word, mrad</th><th class="n">right word gives the closest motion<br>(chance 0.33) [95%]</th><th class="n">all three predictions equal</th><th class="n">frames / recordings</th></tr>
+<tr><td>OpenVLA, all objects</td><td class="n">17.1 / 17.6<br><span class="cap">gap 0.47 [-1.30, 2.41]</span></td><td class="n"><b>0.31</b> [0.18, 0.48]</td><td class="n">12%</td><td class="n">48 / 17</td></tr><tr><td>SmolVLA, all objects</td><td class="n">17.3 / 18.1<br><span class="cap">gap 0.75 [0.34, 1.13]</span></td><td class="n"><b>0.50</b> [0.33, 0.66]</td><td class="n">0%</td><td class="n">48 / 17</td></tr>
+</table>
+<p class="cap" style="margin-top:10px">The teammates' word test: real frames from the first second of held-out three-object episodes; each frame is run three times, with "fish", "pig" and "corn". Ties count as chance. Interval: bootstrap over recordings.</p>
+</div>
+<div class="col side">
+<div class="blk"><h4>Question</h4><p>Does the word change the predicted motion at all, measured without our plan-scoring rule?</p></div>
+<div class="blk"><h4>Result</h4><p>OpenVLA: its prediction changes with the word in 88% of frames, but the right word does not make it closer to the operator (closest in 0.31 of frames, chance 0.33; error gap within noise). SmolVLA: with the right word its first 100 ms is 0.75 mrad (4%) closer to the operator's motion, and the gap's interval excludes zero. Yet its 1.7 s plans still end at the same object whatever the word (slide 19).</p></div>
+</div></div>
+<div class="take">The word changes SmolVLA's first motion a little, but not where its plan ends. For OpenVLA no benefit of the right word was detected (48 frames).</div>
+<div class="foot"><span>Imitation learning on a robot arm · Planning Algorithms in AI · Skoltech 2026</span><span>20 / 26</span></div>
+<aside>OpenVLA numbers recomputed from the teammates' saved predictions (prompts/grounding/all-objects.jsonl, selected checkpoint 282). SmolVLA: run team_all-objects on the same frames, our training wording for each object, one start noise per frame shared by the three commands. Held-out = validation and test episodes of the split. On training frames OpenVLA reaches 0.50 with the right word (memorised frames).</aside>
+</section>

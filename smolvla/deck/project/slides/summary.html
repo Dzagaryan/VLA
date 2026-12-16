@@ -1,0 +1,19 @@
+<section id="summary">
+<div class="nav"><span class="">1 Task and data</span><span class="">2 Three models, one comparison</span><span class="">3 SmolVLA: what it looks at</span><span class="">4 Does it follow the command?</span><span class="on">5 Conclusions</span></div>
+<h2>Summary</h2>
+<div class="col" style="gap:16px;max-width:1720px">
+<div class="item"><div class="num">1</div><p class="big"><b>Data.</b> 287 teleoperated demonstrations in three sets, shared by three fine-tuned models: SmolVLA, TurboVLA and OpenVLA.</p></div>
+<div class="item"><div class="num">2</div><p class="big"><b>Comparison.</b> On the same recordings all three models stay within 13% of a constant baseline at 100 ms. TurboVLA is above the constant on both validation and test; the differences between models are as small as those between the baselines.</p></div>
+<div class="item"><div class="num">3</div><p class="big"><b>Horizon and camera.</b> Over a 1.7 s plan SmolVLA beats the constant by 41% (common split) and halves the hold-still error (deep dive); with the external camera its place error drops from 50 to 32 mm (validation) and 47 to 27 mm (test).</p></div>
+<div class="item"><div class="num">4</div><p class="big"><b>New object.</b> On an object never seen in training the gain over the constant shrinks or turns negative for every model; SmolVLA drops most at 100 ms (−30% to −37% on all recordings of the new object; OpenVLA −20% to −1%). Trained on another set of recordings, SmolVLA falls further (−33% to −64%).</p></div>
+<div class="item"><div class="num">5</div><p class="big"><b>Command.</b> The word changes SmolVLA's first motion a little (4% closer with the right word), but not where its plan ends. For OpenVLA no benefit of the right word was detected. The scene layout already reveals the target.</p></div>
+<div class="item"><div class="num">6</div><p class="big"><b>Limitations.</b> All results are offline; the next step is the robot in closed loop.</p></div>
+</div>
+<div class="cols" style="gap:24px;margin-top:40px;align-items:stretch">
+<div class="card col" style="gap:2px"><span style="font-size:50px;font-weight:700;color:#2F6DB5">−9 to +13%</span><span class="cap">gain over the constant at 100 ms, common split, three models</span></div>
+<div class="card col" style="gap:2px"><span style="font-size:50px;font-weight:700;color:#2F6DB5">50 → 32 mm</span><span class="cap">SmolVLA place error with the external camera (validation)</span></div>
+<div class="card col" style="gap:2px"><span style="font-size:50px;font-weight:700;color:#2F6DB5">0.31 / 0.50</span><span class="cap">right word gives the closest motion, OpenVLA / SmolVLA; chance 0.33</span></div>
+</div>
+<div class="foot"><span>Imitation learning on a robot arm · Planning Algorithms in AI · Skoltech 2026</span><span>26 / 26</span></div>
+<aside>Numbers: comparison slides 7 to 10; horizon slide 8; camera slides 13 and 14; command slides 19 to 23.</aside>
+</section>
