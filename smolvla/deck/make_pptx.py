@@ -8,7 +8,6 @@ VIDEO_DIR the videos and stills named by their asset ids.
 import html, json, os, re, sys, zipfile
 from xml.sax.saxutils import escape
 
-SHOTS, PROJ, VID, OUT = sys.argv[1:5]
 W, H = 12192000, 6858000
 PX = W // 1920  # 6350 EMU per px
 
@@ -91,6 +90,7 @@ def notes_xml(text):
 
 
 def main():
+    SHOTS, PROJ, VID, OUT = sys.argv[1:5]
     order = json.load(open(f"{PROJ}/deck.json"))["order"]
     shots = {re.sub(r"^s\d+_|\.png$", "", f): f for f in os.listdir(SHOTS) if re.match(r"s\d+_.*\.png$", f)}
     z = zipfile.ZipFile(OUT, "w", zipfile.ZIP_DEFLATED)
