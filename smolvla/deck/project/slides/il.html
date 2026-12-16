@@ -1,27 +1,25 @@
 <section id="il">
 <div class="nav"><span class="on">1 Task and data</span><span class="">2 Three models, one comparison</span><span class="">3 SmolVLA: what it looks at</span><span class="">4 Does it follow the command?</span><span class="">5 Conclusions</span></div>
-<h2>Problem setup: behaviour cloning with action chunks</h2>
+<h2>Behaviour cloning with action chunks</h2>
 <div class="cols" style="gap:56px">
 <div class="col" style="flex:1.25">
 <p>A person teleoperates the arm; these demonstrations are the expert data. The policy is fitted to them by supervised learning.</p>
 <table class="t">
 <tr><td style="width:240px">state <i>s(t)</i></td><td>wrist image, external image, 6 joint angles and the gripper opening</td></tr>
 <tr><td>goal</td><td>the command, for example "put the corn on the plate"</td></tr>
-<tr><td>action</td><td>a chunk of future joint and gripper targets: SmolVLA 50 steps (1.7 s), TurboVLA 12 steps of 100 ms, OpenVLA one 100 ms step</td></tr>
+<tr><td>action</td><td>a chunk of future joint and gripper targets: SmolVLA 50 steps (1.7 s), TurboVLA 12 steps of 100 ms, OpenVLA one 100 ms step</td></tr>
 <tr><td>policy <i>π</i></td><td>a pretrained vision-language-action model, fine-tuned on our data</td></tr>
 <tr><td>loss</td><td>SmolVLA: flow matching (denoising); TurboVLA: L1 on the chunk; OpenVLA: cross-entropy on action tokens</td></tr>
 </table>
 </div>
 <div class="col card" style="flex:1">
 <h4>Consequences for evaluation</h4>
-<p style="font-size:25px">Without the robot in the loop, a policy can only be scored open loop: from each recorded state, compare its predicted chunk with what the expert did next.</p>
-<p style="font-size:25px">Open-loop scores miss distribution shift. In closed loop, small errors take the arm to states the expert never visited, and the errors compound. Action chunks make the policy decide less often but do not remove this.</p>
+<p style="font-size:25px">Without the robot, a policy can only be scored open loop. From each recorded state its predicted chunk is compared with what the expert did next.</p>
+<p style="font-size:25px">Open-loop scores miss distribution shift. In closed loop small errors take the arm to states the expert never visited, and the errors add up. Action chunks reduce the number of decisions but do not remove the problem.</p>
 </div>
 </div>
 <div class="cols" style="gap:24px;margin-top:18px;align-items:stretch">
-<div class="card col" style="gap:4px"><h4>Training data (SmolVLA)</h4><p style="font-size:24px">126 training episodes at 30 Hz give about 28 thousand frames; each frame is one pair (state, next 50 actions).</p></div>
-<div class="card col" style="gap:4px"><h4>Training length (SmolVLA)</h4><p style="font-size:24px">8000 steps with batch 40, about 11 epochs over these 28 thousand frames.</p></div>
-<div class="card col" style="gap:4px"><h4>Correlated frames</h4><p style="font-size:24px">Neighbouring frames have almost the same targets, so the effective number of independent samples is closer to 126 episodes than to 28 thousand frames.</p></div>
+<div class="card col" style="gap:4px"><h4>SmolVLA training data</h4><p style="font-size:24px">126 training episodes at 30 Hz give about 28 thousand frames, each one pair (state, next 50 actions). 8000 steps with batch 40 make about 11 epochs. Neighbouring frames have almost the same targets, so the number of independent samples is closer to 126 than to 28 thousand.</p></div>
 </div>
 <div class="foot"><span>Imitation learning on a robot arm · Planning Algorithms in AI · Skoltech 2026</span><span>3 / 26</span></div>
 <aside>Behaviour cloning minimises the distance between the policy's action and the expert's action over the demonstrations and treats the samples as i.i.d., which consecutive frames are not. DAgger would fix the shift by asking the expert to label states the policy visits; that needs the robot and was not done. The 50-step chunk at 30 Hz is SmolVLA's default.</aside>

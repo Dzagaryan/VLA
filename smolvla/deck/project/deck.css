@@ -90,3 +90,26 @@ table.t tr.tot td { font-weight: 700; border-top: 2px solid var(--ink); border-b
 .tl-tick { position: absolute; top: 0; width: 3px; height: 23px; background: #1B2430; }
 .tl-plan { position: absolute; top: 44px; height: 4px; background: #2F6DB5; }
 .tl-lab { position: absolute; font-size: 20px; line-height: 1.2; color: #1B2430; }
+
+/* ---- minimal theme: fewer boxes, quieter labels ---- */
+section { --accent: #2B5C9E; padding-top: 104px; }
+.nav { background: none; border-bottom: none; height: 56px; font-size: 18px; color: var(--mute); }
+.nav span { display: none; border-bottom: none; padding: 0; }
+.nav span.on { display: flex; color: var(--mute); font-weight: 400; letter-spacing: 0.02em; }
+h2 { font-size: 40px; font-weight: 600; margin-bottom: 34px; }
+h4 { font-size: 21px; text-transform: none; letter-spacing: 0; color: var(--ink2); font-weight: 600; margin-bottom: 4px; }
+.take { background: none; border-left: none; border-top: 1px solid var(--rule); border-radius: 0; padding: 16px 0 0 0; color: var(--ink); }
+.take b { color: inherit; }
+.card { background: none; border: none; border-radius: 0; padding: 0; }
+.figbox { background: none; border: none; padding: 0; border-radius: 0; }
+table.t th { background: none; border-bottom: 1.5px solid var(--ink); font-weight: 600; }
+table.t td { border-bottom: 1px solid #ECEEF1; }
+.num { background: none; color: var(--accent); width: auto; height: auto; border-radius: 0; font-size: 27px; font-weight: 600; min-width: 26px; justify-content: flex-start; }
+.flow .box { background: none; }
+.foot span:first-child { visibility: hidden; }
+.card { padding: 0 !important; }
+table.t { border: none; }
+table.t th, table.t td { border-left: none; border-right: none; }
+table.t th { border-top: none; }
+.g { color: var(--ink2); }
+.take { margin-top: 40px; }

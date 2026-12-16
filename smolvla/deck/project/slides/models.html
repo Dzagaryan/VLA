@@ -1,14 +1,14 @@
 <section id="models">
 <div class="nav"><span class="">1 Task and data</span><span class="on">2 Three models, one comparison</span><span class="">3 SmolVLA: what it looks at</span><span class="">4 Does it follow the command?</span><span class="">5 Conclusions</span></div>
-<h2>Three pretrained VLA models, one per team member</h2>
+<h2>Three pretrained VLA models</h2>
 <table class="t" style="font-size:21px">
 <tr><th style="width:250px"></th><th>SmolVLA</th><th>TurboVLA</th><th>OpenVLA</th></tr>
 <tr><td>size, start point</td><td>0.45B, lerobot/smolvla_base</td><td>0.2B, its LIBERO checkpoint</td><td>7B, openvla/openvla-7b</td></tr>
-<tr><td>inputs</td><td>wrist + external image, joint angles, command</td><td>wrist + external image (256 px), joint angles, command</td><td>one 224 px image: wrist above, external below (two 224 × 112 halves); command; <b>no joint angles</b></td></tr>
-<tr><td>output</td><td><b>plan of 50 steps, 1.7 s</b>: joint and gripper targets</td><td><b>plan of 12 steps</b>: joint change per 100 ms, gripper</td><td><b>one step</b>: joint change over the next 100 ms, gripper</td></tr>
+<tr><td>inputs</td><td>wrist + external image, joint angles, command</td><td>wrist + external image (256 px), joint angles, command</td><td>one 224 px image: wrist above, external below (two 224 × 112 halves); command; <b>no joint angles</b></td></tr>
+<tr><td>output</td><td><b>plan of 50 steps, 1.7 s</b>: joint and gripper targets</td><td><b>plan of 12 steps</b>: joint change per 100 ms, gripper</td><td><b>one step</b>: joint change over the next 100 ms, gripper</td></tr>
 <tr><td>fine-tuning</td><td>LoRA rank 16 on the language model; action expert in full; flow matching</td><td>all weights</td><td>LoRA rank 16; actions as tokens</td></tr>
-<tr><td>schedule</td><td>batch 40, about 9 epochs (deep dive: 11), one L40</td><td>batch 32, 3 to 7 epochs, one A100</td><td>batch 16, 1 to 3 epochs, one A100</td></tr>
-<tr><td>inference</td><td>0.2 to 0.27 s per 1.7 s plan, 2 GB (our shared L40)</td><td>31 ms, 0.9 GB on an RTX 4090 (paper)</td><td>about 6 actions/s, 15 GB on an RTX 4090 (paper)</td></tr>
+<tr><td>schedule</td><td>batch 40, 9 to 11 epochs, one L40</td><td>batch 32, 3 to 7 epochs, one A100</td><td>batch 16, 1 to 3 epochs, one A100</td></tr>
+<tr><td>inference</td><td>0.20 to 0.27 s per 1.7 s plan, 2 GB (L40, measured)</td><td>31 ms, 0.9 GB on an RTX 4090 (paper)</td><td>about 6 actions/s, 15 GB on an RTX 4090 (paper)</td></tr>
 </table>
 <h4 style="margin-top:16px;margin-bottom:8px">How SmolVLA turns inputs into a plan</h4>
 <div class="flow">
@@ -18,5 +18,5 @@
 <div class="box">plan: 50 steps<br>× (6 joints + gripper)</div>
 </div>
 <div class="foot"><span>Imitation learning on a robot arm · Planning Algorithms in AI · Skoltech 2026</span><span>5 / 26</span></div>
-<aside>SmolVLA is trained on offsets from the current joint angles and scored on absolute targets. Its inference time was measured at batch 1 on an L40 that another job was using at the same time, so it is an upper bound. TurboVLA and OpenVLA inference numbers come from their papers (RTX 4090), not from our hardware; the team did not measure them. TurboVLA starts from its LIBERO checkpoint; OpenVLA keeps the language model frozen and trains LoRA adapters. SmolVLA: light image augmentation (brightness, contrast, ±4 px shift).</aside>
+<aside>SmolVLA is trained on offsets from the current joint angles and scored on absolute targets. Its inference time was measured at batch 1 on an L40 that another job was using at the same time, so it is an upper bound. TurboVLA and OpenVLA inference numbers are from their papers (RTX 4090). We did not measure them. TurboVLA starts from its LIBERO checkpoint; OpenVLA keeps the language model frozen and trains LoRA adapters. SmolVLA: light image augmentation (brightness, contrast, ±4 px shift).</aside>
 </section>

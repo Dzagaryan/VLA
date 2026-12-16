@@ -4,19 +4,20 @@
 <div class="cols" style="gap:48px;align-items:stretch">
 <div class="card col"><h4>Limitations</h4>
 <ul style="font-size:24px">
-<li>Offline only: no runs on the real robot, no task success rate. The teammates' MuJoCo set-up gives 0% success for every OpenVLA variant, the untrained one included: in 80 control steps the arm never reaches the target. With an action head refitted on 40 simulated demonstrations success is 2 to 30%, and the base model does as well as the fine-tuned ones. The simulator does not yet measure our fine-tuning.</li>
-<li>Same recordings for all models, but each keeps its own recipe, frame sampling and checkpoint rule; one seed for most splits.</li>
-<li>Small test sets: 3 recordings per new object, 10 elsewhere; validation and test recordings come from the same recording days as training.</li>
-<li>The scene layout reveals the target, so our data cannot test command following properly (slide 18); edited images did not help (slide 23).</li>
-<li>Approximate geometry for the plan scores: learned kinematics, a fitted camera model.</li>
+<li>All reported results are offline. There are no runs on the real robot and no task success rate.</li>
+<li>A MuJoCo test of OpenVLA was inconclusive. Every variant, the base model included, has 0% success in 80 control steps. With an action head refitted on 40 simulated demonstrations success is 2 to 30% for base and fine-tuned models alike.</li>
+<li>The models share the recordings but differ in training recipe, frame sampling and checkpoint rule. Most splits have one seed.</li>
+<li>Test sets are small, 3 recordings per new object and 10 elsewhere. Validation and test come from the same recording days as training.</li>
+<li>The scene layout reveals the target, so our data cannot test command following (slide 18). Edited images did not help (slide 23).</li>
+<li>Plan scores rely on learned kinematics; the drawings rely on a fitted camera model.</li>
 </ul></div>
 <div class="card col"><h4>Next steps</h4>
 <ul style="font-size:24px">
 <li>Run the models on the robot from the same start layouts, at least 25 episodes each, and report success with intervals.</li>
 <li>Record about 3 layouts with all three commands, 2 or 3 demonstrations each.</li>
-<li>Score every model on whole plans and on the same frames; average over seeds.</li>
-<li>Validation and test from new recording days.</li>
-<li>Make the simulator usable for ranking: more control steps or starts closer to the target.</li>
+<li>Score every model on whole plans and on the same frames, averaged over seeds.</li>
+<li>Record validation and test on new days.</li>
+<li>Give the simulator more control steps or starts closer to the target, so that it can rank models.</li>
 </ul></div>
 </div>
 <div class="foot"><span>Imitation learning on a robot arm · Planning Algorithms in AI · Skoltech 2026</span><span>25 / 26</span></div>
