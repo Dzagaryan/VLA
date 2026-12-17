@@ -1,0 +1,54 @@
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /home/a-shangin/miniconda3/envs/turbovla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+PENDING simple-sim-lora 1 0
+PENDING simple-sim-lora 3 0
+PENDING original-sim-lora 1 0
+PENDING original-sim-lora 3 0
+PENDING chunk-h1-r1-state0 1 0
+PENDING chunk-h1-r1-state1 1 0
+PENDING chunk-h1-r1-state1 3 0
+PENDING chunk-h10-r1-state0 1 0
+PENDING chunk-h10-r1-state0 3 0
+PENDING chunk-h10-r1-state1 1 0
+PENDING chunk-h10-r1-state1 3 0
+PENDING chunk-h10-r10-state0 1 0
+PENDING chunk-h10-r10-state1 1 0
+PENDING chunk-h10-r10-state1 3 0
+REPLAYED ../trials 1 0 382.29018488466136
+REPLAYED ../trials 2 0 369.6719260586991
+REPLAYED ../trials 3 0 357.1841770229372
+REPLAYED ../trials-ep1 1 0 382.29018488466136
+REPLAYED ../trials-ep1 2 0 369.6719260586991
+REPLAYED ../trials-ep1 3 0 357.1841770229372
+REPLAYED ../adapted 1 2 52.61855342047572
+REPLAYED ../adapted 2 2 44.7166592206019
+REPLAYED ../adapted 3 14 32.10430532990033
+REPLAYED ../adapted-base 1 4 57.05866335613025
+REPLAYED ../adapted-base 2 3 49.81457868733921
+REPLAYED ../adapted-base 3 15 26.082770713530635
+REPLAYED simple-selected 1 0 272.5134870200302
+REPLAYED simple-selected 2 0 272.5134870200202
+REPLAYED simple-selected 3 0 272.51503901923587
+REPLAYED simple-sim-lora 2 0 268.7117484457682
+REPLAYED original-sim-lora 2 0 366.46688494841356
+REPLAYED pixels 1 2 37.486616937464426
+REPLAYED pixels 2 4 37.24220566494825
+REPLAYED pixels 3 13 24.913319593645657
+REPLAYED oracle 1 9 29.710313678412046
+REPLAYED oracle 2 9 29.710313678412046
+REPLAYED oracle 3 31 8.107076511075368
+REPLAYED oracle-quantized 1 5 31.031500440616107
+REPLAYED oracle-quantized 2 6 31.294054796620276
+REPLAYED oracle-quantized 3 25 13.832679464971896
+REPLAYED chunk-h1-r1-state0 2 0 260.1374879393099
+REPLAYED chunk-h1-r1-state0 3 0 231.19782493010413
+REPLAYED chunk-h1-r1-state1 2 0 508.619959540175
+REPLAYED chunk-h10-r1-state0 2 0 267.09538802125604
+REPLAYED chunk-h10-r1-state1 2 0 339.5923467817099
+REPLAYED chunk-h10-r10-state0 2 1 190.96583064196187
+REPLAYED chunk-h10-r10-state0 3 1 109.76610361748072
+REPLAYED chunk-h10-r10-state1 2 0 142.0000541101602

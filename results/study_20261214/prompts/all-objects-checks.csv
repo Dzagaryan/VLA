@@ -1,0 +1,10 @@
+model,session,frames,original_joint_difference_mrad,same_joints_pct
+all-objects,corn/session_20261212_163104,8,0.6612046404825952,75.0
+all-objects,corn/session_20261212_163202,8,0.011400080008320523,87.5
+all-objects,corn/session_20261212_163318,8,0.0,100.0
+all-objects,fish/session_20261212_163839,8,0.0,100.0
+all-objects,fish/session_20261212_164016,8,0.0,100.0
+all-objects,fish/session_20261212_164124,8,0.6910764639626109,87.5
+all-objects,pig/session_20261212_165033,8,0.15536921001253526,87.5
+all-objects,pig/session_20261212_165156,8,2.732016238024284,87.5
+all-objects,pig/session_20261212_165326,8,1.804912511181269,62.5

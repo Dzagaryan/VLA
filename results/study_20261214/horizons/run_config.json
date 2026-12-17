@@ -1,0 +1,20 @@
+{
+  "model": "openvla/openvla-7b",
+  "revision": "47a0ec7fc4ec123775a391911046cf33cf9ed83f",
+  "data": "/home/a-shangin/vla/OpenVla/study_20261214/results/horizon-500-data",
+  "out": "/home/a-shangin/vla/OpenVla/study_20261214/runs/horizon-500-all",
+  "seed": 42,
+  "lr": 0.0002,
+  "batch_size": 8,
+  "accumulation": 2,
+  "lora_rank": 16,
+  "lora_alpha": 16,
+  "planned_epochs": 3,
+  "stop_after": 1,
+  "train_samples": 4505,
+  "val_samples": 797,
+  "test_samples": 463,
+  "horizon_ms": 500,
+  "start_step": 0,
+  "planned_steps": 846
+}

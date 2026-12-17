@@ -1,0 +1,895 @@
+/home/a-shangin/vla/OpenVla/study_20261214/../.venv/bin/python -u /home/a-shangin/vla/OpenVla/study_20261214/src/prepare.py --data-root /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam --out /home/a-shangin/vla/OpenVla/study_20261214/data/study-source-paired --instruction pick up the fish from its plate and place it on the plate marked with a cross --val-fraction 0.1 --test-fraction 0.1 --seed 42 --second-camera d435 --max-view-lag-ms 40
+[1/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160950
+session_20261212_160950: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160950/d435.db3
+session_20261212_160950: processing 223 d435 images
+session_20261212_160950: d435 matched 208/223 images; unmatched CSV rows: 0; frame number absent from CSV: 15
+session_20261212_160950: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160950/d405.db3
+session_20261212_160950: processing 69 d405 images
+session_20261212_160950: d405 matched 15/69 images; unmatched CSV rows: 59; ambiguous frame number: 28, frame number absent from CSV: 26
+session_20261212_160950: 11 samples, 0 outside telemetry coverage
+session_20261212_160950: skipped 4 unpaired d405 frames
+[2/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160447
+session_20261212_160447: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160447/d435.db3
+session_20261212_160447: processing 223 d435 images
+session_20261212_160447: d435 matched 205/223 images; unmatched CSV rows: 0; frame number absent from CSV: 18
+session_20261212_160447: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160447/d405.db3
+session_20261212_160447: processing 60 d405 images
+session_20261212_160447: d405 matched 22/60 images; unmatched CSV rows: 51; ambiguous frame number: 25, frame number absent from CSV: 13
+session_20261212_160447: 18 samples, 0 outside telemetry coverage
+session_20261212_160447: skipped 4 unpaired d405 frames
+[3/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161520
+session_20261212_161520: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161520/d435.db3
+session_20261212_161520: processing 283 d435 images
+session_20261212_161520: d435 matched 265/283 images; unmatched CSV rows: 0; frame number absent from CSV: 18
+session_20261212_161520: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161520/d405.db3
+session_20261212_161520: processing 73 d405 images
+session_20261212_161520: d405 matched 16/73 images; unmatched CSV rows: 79; ambiguous frame number: 36, frame number absent from CSV: 21
+session_20261212_161520: 15 samples, 0 outside telemetry coverage
+session_20261212_161520: skipped 1 unpaired d405 frames
+[4/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154157
+session_20261212_154157: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154157/d435.db3
+session_20261212_154157: processing 193 d435 images
+session_20261212_154157: d435 matched 177/193 images; unmatched CSV rows: 0; frame number absent from CSV: 16
+session_20261212_154157: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154157/d405.db3
+session_20261212_154157: processing 64 d405 images
+session_20261212_154157: d405 matched 22/64 images; unmatched CSV rows: 48; ambiguous frame number: 24, frame number absent from CSV: 18
+session_20261212_154157: 18 samples, 0 outside telemetry coverage
+session_20261212_154157: skipped 4 unpaired d405 frames
+[5/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155358
+session_20261212_155358: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155358/d435.db3
+session_20261212_155358: processing 254 d435 images
+session_20261212_155358: d435 matched 236/254 images; unmatched CSV rows: 0; frame number absent from CSV: 18
+session_20261212_155358: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155358/d405.db3
+session_20261212_155358: processing 81 d405 images
+session_20261212_155358: d405 matched 20/81 images; unmatched CSV rows: 80; ambiguous frame number: 38, frame number absent from CSV: 23
+session_20261212_155358: 18 samples, 0 outside telemetry coverage
+session_20261212_155358: skipped 2 unpaired d405 frames
+[6/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154755
+session_20261212_154755: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154755/d435.db3
+session_20261212_154755: processing 313 d435 images
+session_20261212_154755: d435 matched 301/313 images; unmatched CSV rows: 0; frame number absent from CSV: 12
+session_20261212_154755: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154755/d405.db3
+session_20261212_154755: processing 85 d405 images
+session_20261212_154755: d405 matched 12/85 images; unmatched CSV rows: 101; frame number absent from CSV: 24, ambiguous frame number: 49
+session_20261212_154755: 8 samples, 0 outside telemetry coverage
+session_20261212_154755: skipped 4 unpaired d405 frames
+[7/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_153656
+session_20261212_153656: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_153656/d435.db3
+session_20261212_153656: processing 403 d435 images
+session_20261212_153656: d435 matched 392/403 images; unmatched CSV rows: 0; frame number absent from CSV: 11
+session_20261212_153656: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_153656/d405.db3
+session_20261212_153656: processing 293 d405 images
+session_20261212_153656: d405 matched 259/293 images; unmatched CSV rows: 38; frame number absent from CSV: 15, ambiguous frame number: 19
+session_20261212_153656: 254 samples, 0 outside telemetry coverage
+session_20261212_153656: skipped 5 unpaired d405 frames
+[8/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161015
+session_20261212_161015: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161015/d435.db3
+session_20261212_161015: processing 221 d435 images
+session_20261212_161015: d435 matched 217/221 images; unmatched CSV rows: 0; frame number absent from CSV: 4
+session_20261212_161015: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161015/d405.db3
+session_20261212_161015: processing 59 d405 images
+session_20261212_161015: d405 matched 10/59 images; unmatched CSV rows: 66; ambiguous frame number: 33, frame number absent from CSV: 16
+session_20261212_161015: 9 samples, 0 outside telemetry coverage
+session_20261212_161015: skipped 1 unpaired d405 frames
+[9/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154409
+session_20261212_154409: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154409/d435.db3
+session_20261212_154409: processing 193 d435 images
+session_20261212_154409: d435 matched 184/193 images; unmatched CSV rows: 0; frame number absent from CSV: 9
+session_20261212_154409: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154409/d405.db3
+session_20261212_154409: processing 56 d405 images
+session_20261212_154409: d405 matched 12/56 images; unmatched CSV rows: 46; ambiguous frame number: 22, frame number absent from CSV: 22
+session_20261212_154409: 11 samples, 0 outside telemetry coverage
+session_20261212_154409: skipped 1 unpaired d405 frames
+[10/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160521
+session_20261212_160521: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160521/d435.db3
+session_20261212_160521: processing 283 d435 images
+session_20261212_160521: d435 matched 274/283 images; unmatched CSV rows: 0; frame number absent from CSV: 9
+session_20261212_160521: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160521/d405.db3
+session_20261212_160521: processing 85 d405 images
+session_20261212_160521: d405 matched 24/85 images; unmatched CSV rows: 77; ambiguous frame number: 38, frame number absent from CSV: 23
+session_20261212_160521: 19 samples, 0 outside telemetry coverage
+session_20261212_160521: skipped 5 unpaired d405 frames
+[11/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161134
+session_20261212_161134: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161134/d435.db3
+session_20261212_161134: processing 374 d435 images
+session_20261212_161134: d435 matched 349/374 images; unmatched CSV rows: 0; frame number absent from CSV: 25
+session_20261212_161134: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161134/d405.db3
+session_20261212_161134: processing 112 d405 images
+session_20261212_161134: d405 matched 36/112 images; unmatched CSV rows: 86; ambiguous frame number: 43, frame number absent from CSV: 33
+session_20261212_161134: 34 samples, 0 outside telemetry coverage
+session_20261212_161134: skipped 2 unpaired d405 frames
+[12/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154211
+session_20261212_154211: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154211/d435.db3
+session_20261212_154211: processing 163 d435 images
+session_20261212_154211: d435 matched 153/163 images; unmatched CSV rows: 0; frame number absent from CSV: 10
+session_20261212_154211: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154211/d405.db3
+session_20261212_154211: processing 50 d405 images
+session_20261212_154211: d405 matched 15/50 images; unmatched CSV rows: 41; ambiguous frame number: 20, frame number absent from CSV: 15
+session_20261212_154211: 11 samples, 0 outside telemetry coverage
+session_20261212_154211: skipped 4 unpaired d405 frames
+[13/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160210
+session_20261212_160210: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160210/d435.db3
+session_20261212_160210: processing 224 d435 images
+session_20261212_160210: d435 matched 223/224 images; unmatched CSV rows: 0; frame number absent from CSV: 1
+session_20261212_160210: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160210/d405.db3
+session_20261212_160210: processing 182 d405 images
+session_20261212_160210: d405 matched 181/182 images; unmatched CSV rows: 0; frame number absent from CSV: 1
+session_20261212_160210: 181 samples, 0 outside telemetry coverage
+session_20261212_160210: skipped 0 unpaired d405 frames
+[14/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161506
+session_20261212_161506: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161506/d435.db3
+session_20261212_161506: processing 254 d435 images
+session_20261212_161506: d435 matched 238/254 images; unmatched CSV rows: 0; frame number absent from CSV: 16
+session_20261212_161506: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161506/d405.db3
+session_20261212_161506: processing 152 d405 images
+session_20261212_161506: d405 matched 120/152 images; unmatched CSV rows: 40; frame number absent from CSV: 12, ambiguous frame number: 20
+session_20261212_161506: 113 samples, 0 outside telemetry coverage
+session_20261212_161506: skipped 7 unpaired d405 frames
+[15/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160149
+session_20261212_160149: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160149/d435.db3
+session_20261212_160149: processing 224 d435 images
+session_20261212_160149: d435 matched 205/224 images; unmatched CSV rows: 0; frame number absent from CSV: 19
+session_20261212_160149: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160149/d405.db3
+session_20261212_160149: processing 55 d405 images
+session_20261212_160149: d405 matched 17/55 images; unmatched CSV rows: 54; ambiguous frame number: 24, frame number absent from CSV: 14
+session_20261212_160149: 12 samples, 0 outside telemetry coverage
+session_20261212_160149: skipped 5 unpaired d405 frames
+[16/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161536
+session_20261212_161536: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161536/d435.db3
+session_20261212_161536: processing 314 d435 images
+session_20261212_161536: d435 matched 292/314 images; unmatched CSV rows: 0; frame number absent from CSV: 22
+session_20261212_161536: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161536/d405.db3
+session_20261212_161536: processing 95 d405 images
+session_20261212_161536: d405 matched 29/95 images; unmatched CSV rows: 70; ambiguous frame number: 35, frame number absent from CSV: 31
+session_20261212_161536: 23 samples, 0 outside telemetry coverage
+session_20261212_161536: skipped 6 unpaired d405 frames
+[17/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160043
+session_20261212_160043: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160043/d435.db3
+session_20261212_160043: processing 284 d435 images
+session_20261212_160043: d435 matched 281/284 images; unmatched CSV rows: 0; frame number absent from CSV: 3
+session_20261212_160043: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160043/d405.db3
+session_20261212_160043: processing 234 d405 images
+session_20261212_160043: d405 matched 225/234 images; unmatched CSV rows: 10; frame number absent from CSV: 4, ambiguous frame number: 5
+session_20261212_160043: 223 samples, 0 outside telemetry coverage
+session_20261212_160043: skipped 2 unpaired d405 frames
+[18/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155655
+session_20261212_155655: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155655/d435.db3
+session_20261212_155655: processing 284 d435 images
+session_20261212_155655: d435 matched 258/284 images; unmatched CSV rows: 0; frame number absent from CSV: 26
+session_20261212_155655: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155655/d405.db3
+session_20261212_155655: processing 76 d405 images
+session_20261212_155655: d405 matched 30/76 images; unmatched CSV rows: 59; ambiguous frame number: 27, frame number absent from CSV: 19
+session_20261212_155655: 26 samples, 0 outside telemetry coverage
+session_20261212_155655: skipped 4 unpaired d405 frames
+[19/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160749
+session_20261212_160749: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160749/d435.db3
+session_20261212_160749: processing 314 d435 images
+session_20261212_160749: d435 matched 298/314 images; unmatched CSV rows: 0; frame number absent from CSV: 16
+session_20261212_160749: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160749/d405.db3
+session_20261212_160749: processing 85 d405 images
+session_20261212_160749: d405 matched 22/85 images; unmatched CSV rows: 88; ambiguous frame number: 40, frame number absent from CSV: 23
+session_20261212_160749: 17 samples, 0 outside telemetry coverage
+session_20261212_160749: skipped 5 unpaired d405 frames
+[20/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155239
+session_20261212_155239: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155239/d435.db3
+session_20261212_155239: processing 224 d435 images
+session_20261212_155239: d435 matched 206/224 images; unmatched CSV rows: 0; frame number absent from CSV: 18
+session_20261212_155239: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155239/d405.db3
+session_20261212_155239: processing 62 d405 images
+session_20261212_155239: d405 matched 22/62 images; unmatched CSV rows: 56; ambiguous frame number: 27, frame number absent from CSV: 13
+session_20261212_155239: 18 samples, 0 outside telemetry coverage
+session_20261212_155239: skipped 4 unpaired d405 frames
+[21/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160336
+session_20261212_160336: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160336/d435.db3
+session_20261212_160336: processing 254 d435 images
+session_20261212_160336: d435 matched 253/254 images; unmatched CSV rows: 0; frame number absent from CSV: 1
+session_20261212_160336: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160336/d405.db3
+session_20261212_160336: processing 236 d405 images
+session_20261212_160336: d405 matched 236/236 images; unmatched CSV rows: 0
+session_20261212_160336: 234 samples, 2 outside telemetry coverage
+session_20261212_160336: skipped 0 unpaired d405 frames
+[22/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161003
+session_20261212_161003: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161003/d435.db3
+session_20261212_161003: processing 193 d435 images
+session_20261212_161003: d435 matched 182/193 images; unmatched CSV rows: 0; frame number absent from CSV: 11
+session_20261212_161003: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161003/d405.db3
+session_20261212_161003: processing 62 d405 images
+session_20261212_161003: d405 matched 17/62 images; unmatched CSV rows: 56; ambiguous frame number: 28, frame number absent from CSV: 17
+session_20261212_161003: 14 samples, 0 outside telemetry coverage
+session_20261212_161003: skipped 3 unpaired d405 frames
+[23/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155925
+session_20261212_155925: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155925/d435.db3
+session_20261212_155925: processing 283 d435 images
+session_20261212_155925: d435 matched 271/283 images; unmatched CSV rows: 0; frame number absent from CSV: 12
+session_20261212_155925: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155925/d405.db3
+session_20261212_155925: processing 73 d405 images
+session_20261212_155925: d405 matched 18/73 images; unmatched CSV rows: 83; ambiguous frame number: 38, frame number absent from CSV: 17
+session_20261212_155925: 11 samples, 0 outside telemetry coverage
+session_20261212_155925: skipped 7 unpaired d405 frames
+[24/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155323
+session_20261212_155323: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155323/d435.db3
+session_20261212_155323: processing 254 d435 images
+session_20261212_155323: d435 matched 238/254 images; unmatched CSV rows: 0; frame number absent from CSV: 16
+session_20261212_155323: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155323/d405.db3
+session_20261212_155323: processing 71 d405 images
+session_20261212_155323: d405 matched 22/71 images; unmatched CSV rows: 64; ambiguous frame number: 31, frame number absent from CSV: 18
+session_20261212_155323: 17 samples, 0 outside telemetry coverage
+session_20261212_155323: skipped 5 unpaired d405 frames
+[25/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161224
+session_20261212_161224: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161224/d435.db3
+session_20261212_161224: processing 284 d435 images
+session_20261212_161224: d435 matched 271/284 images; unmatched CSV rows: 0; frame number absent from CSV: 13
+session_20261212_161224: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161224/d405.db3
+session_20261212_161224: processing 80 d405 images
+session_20261212_161224: d405 matched 23/80 images; unmatched CSV rows: 87; frame number absent from CSV: 17, ambiguous frame number: 40
+session_20261212_161224: 18 samples, 0 outside telemetry coverage
+session_20261212_161224: skipped 5 unpaired d405 frames
+[26/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160852
+session_20261212_160852: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160852/d435.db3
+session_20261212_160852: processing 280 d435 images
+session_20261212_160852: d435 matched 264/280 images; unmatched CSV rows: 0; frame number absent from CSV: 16
+session_20261212_160852: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160852/d405.db3
+session_20261212_160852: processing 125 d405 images
+session_20261212_160852: d405 matched 83/125 images; unmatched CSV rows: 56; ambiguous frame number: 28, frame number absent from CSV: 14
+session_20261212_160852: 77 samples, 0 outside telemetry coverage
+session_20261212_160852: skipped 6 unpaired d405 frames
+[27/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161608
+session_20261212_161608: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161608/d435.db3
+session_20261212_161608: processing 283 d435 images
+session_20261212_161608: d435 matched 263/283 images; unmatched CSV rows: 0; frame number absent from CSV: 20
+session_20261212_161608: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161608/d405.db3
+session_20261212_161608: processing 118 d405 images
+session_20261212_161608: d405 matched 65/118 images; unmatched CSV rows: 61; frame number absent from CSV: 23, ambiguous frame number: 30
+session_20261212_161608: 58 samples, 0 outside telemetry coverage
+session_20261212_161608: skipped 7 unpaired d405 frames
+[28/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154143
+session_20261212_154143: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154143/d435.db3
+session_20261212_154143: processing 223 d435 images
+session_20261212_154143: d435 matched 208/223 images; unmatched CSV rows: 0; frame number absent from CSV: 15
+session_20261212_154143: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154143/d405.db3
+session_20261212_154143: processing 70 d405 images
+session_20261212_154143: d405 matched 13/70 images; unmatched CSV rows: 70; ambiguous frame number: 33, frame number absent from CSV: 24
+session_20261212_154143: 9 samples, 0 outside telemetry coverage
+session_20261212_154143: skipped 4 unpaired d405 frames
+[29/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155514
+session_20261212_155514: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155514/d435.db3
+session_20261212_155514: processing 254 d435 images
+session_20261212_155514: d435 matched 242/254 images; unmatched CSV rows: 0; frame number absent from CSV: 12
+session_20261212_155514: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155514/d405.db3
+session_20261212_155514: processing 72 d405 images
+session_20261212_155514: d405 matched 16/72 images; unmatched CSV rows: 71; ambiguous frame number: 35, frame number absent from CSV: 21
+session_20261212_155514: 10 samples, 0 outside telemetry coverage
+session_20261212_155514: skipped 6 unpaired d405 frames
+[30/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161116
+session_20261212_161116: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161116/d435.db3
+session_20261212_161116: processing 312 d435 images
+session_20261212_161116: d435 matched 293/312 images; unmatched CSV rows: 0; frame number absent from CSV: 19
+session_20261212_161116: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161116/d405.db3
+session_20261212_161116: processing 91 d405 images
+session_20261212_161116: d405 matched 29/91 images; unmatched CSV rows: 90; ambiguous frame number: 40, frame number absent from CSV: 22
+session_20261212_161116: 24 samples, 0 outside telemetry coverage
+session_20261212_161116: skipped 5 unpaired d405 frames
+[31/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160547
+session_20261212_160547: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160547/d435.db3
+session_20261212_160547: processing 194 d435 images
+session_20261212_160547: d435 matched 191/194 images; unmatched CSV rows: 0; frame number absent from CSV: 3
+session_20261212_160547: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160547/d405.db3
+session_20261212_160547: processing 35 d405 images
+session_20261212_160547: d405 matched 7/35 images; unmatched CSV rows: 47; ambiguous frame number: 20, frame number absent from CSV: 8
+session_20261212_160547: 7 samples, 0 outside telemetry coverage
+session_20261212_160547: skipped 0 unpaired d405 frames
+[32/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160004
+session_20261212_160004: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160004/d435.db3
+session_20261212_160004: processing 284 d435 images
+session_20261212_160004: d435 matched 283/284 images; unmatched CSV rows: 0; frame number absent from CSV: 1
+session_20261212_160004: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160004/d405.db3
+session_20261212_160004: processing 262 d405 images
+session_20261212_160004: d405 matched 259/262 images; unmatched CSV rows: 2; ambiguous frame number: 1, frame number absent from CSV: 2
+session_20261212_160004: 259 samples, 0 outside telemetry coverage
+session_20261212_160004: skipped 0 unpaired d405 frames
+[33/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155905
+session_20261212_155905: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155905/d435.db3
+session_20261212_155905: processing 314 d435 images
+session_20261212_155905: d435 matched 304/314 images; unmatched CSV rows: 0; frame number absent from CSV: 10
+session_20261212_155905: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155905/d405.db3
+session_20261212_155905: processing 144 d405 images
+session_20261212_155905: d405 matched 101/144 images; unmatched CSV rows: 52; ambiguous frame number: 25, frame number absent from CSV: 18
+session_20261212_155905: 98 samples, 0 outside telemetry coverage
+session_20261212_155905: skipped 3 unpaired d405 frames
+[34/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155749
+session_20261212_155749: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155749/d435.db3
+session_20261212_155749: processing 224 d435 images
+session_20261212_155749: d435 matched 207/224 images; unmatched CSV rows: 0; frame number absent from CSV: 17
+session_20261212_155749: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155749/d405.db3
+session_20261212_155749: processing 61 d405 images
+session_20261212_155749: d405 matched 23/61 images; unmatched CSV rows: 51; frame number absent from CSV: 16, ambiguous frame number: 22
+session_20261212_155749: 17 samples, 0 outside telemetry coverage
+session_20261212_155749: skipped 6 unpaired d405 frames
+[35/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161747
+session_20261212_161747: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161747/d435.db3
+session_20261212_161747: processing 254 d435 images
+session_20261212_161747: d435 matched 246/254 images; unmatched CSV rows: 0; frame number absent from CSV: 8
+session_20261212_161747: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161747/d405.db3
+session_20261212_161747: processing 64 d405 images
+session_20261212_161747: d405 matched 23/64 images; unmatched CSV rows: 58; frame number absent from CSV: 12, ambiguous frame number: 29
+session_20261212_161747: 20 samples, 0 outside telemetry coverage
+session_20261212_161747: skipped 3 unpaired d405 frames
+[36/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160131
+session_20261212_160131: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160131/d435.db3
+session_20261212_160131: processing 253 d435 images
+session_20261212_160131: d435 matched 232/253 images; unmatched CSV rows: 0; frame number absent from CSV: 21
+session_20261212_160131: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160131/d405.db3
+session_20261212_160131: processing 58 d405 images
+session_20261212_160131: d405 matched 21/58 images; unmatched CSV rows: 61; frame number absent from CSV: 9, ambiguous frame number: 28
+session_20261212_160131: 20 samples, 0 outside telemetry coverage
+session_20261212_160131: skipped 1 unpaired d405 frames
+[37/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161259
+session_20261212_161259: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161259/d435.db3
+session_20261212_161259: processing 401 d435 images
+session_20261212_161259: d435 matched 382/401 images; unmatched CSV rows: 0; frame number absent from CSV: 19
+session_20261212_161259: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161259/d405.db3
+session_20261212_161259: processing 125 d405 images
+session_20261212_161259: d405 matched 39/125 images; unmatched CSV rows: 113; ambiguous frame number: 52, frame number absent from CSV: 34
+session_20261212_161259: 27 samples, 1 outside telemetry coverage
+session_20261212_161259: skipped 11 unpaired d405 frames
+[38/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154239
+session_20261212_154239: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154239/d435.db3
+session_20261212_154239: processing 224 d435 images
+session_20261212_154239: d435 matched 221/224 images; unmatched CSV rows: 0; frame number absent from CSV: 3
+session_20261212_154239: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154239/d405.db3
+session_20261212_154239: processing 180 d405 images
+session_20261212_154239: d405 matched 179/180 images; unmatched CSV rows: 0; frame number absent from CSV: 1
+session_20261212_154239: 177 samples, 0 outside telemetry coverage
+session_20261212_154239: skipped 2 unpaired d405 frames
+[39/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155454
+session_20261212_155454: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155454/d435.db3
+session_20261212_155454: processing 284 d435 images
+session_20261212_155454: d435 matched 266/284 images; unmatched CSV rows: 0; frame number absent from CSV: 18
+session_20261212_155454: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155454/d405.db3
+session_20261212_155454: processing 69 d405 images
+session_20261212_155454: d405 matched 18/69 images; unmatched CSV rows: 68; frame number absent from CSV: 19, ambiguous frame number: 32
+session_20261212_155454: 16 samples, 0 outside telemetry coverage
+session_20261212_155454: skipped 2 unpaired d405 frames
+[40/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154631
+session_20261212_154631: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154631/d435.db3
+session_20261212_154631: processing 193 d435 images
+session_20261212_154631: d435 matched 176/193 images; unmatched CSV rows: 0; frame number absent from CSV: 17
+session_20261212_154631: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154631/d405.db3
+session_20261212_154631: processing 51 d405 images
+session_20261212_154631: d405 matched 11/51 images; unmatched CSV rows: 54; ambiguous frame number: 23, frame number absent from CSV: 17
+session_20261212_154631: 10 samples, 0 outside telemetry coverage
+session_20261212_154631: skipped 1 unpaired d405 frames
+[41/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155620
+session_20261212_155620: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155620/d435.db3
+session_20261212_155620: processing 253 d435 images
+session_20261212_155620: d435 matched 237/253 images; unmatched CSV rows: 0; frame number absent from CSV: 16
+session_20261212_155620: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155620/d405.db3
+session_20261212_155620: processing 73 d405 images
+session_20261212_155620: d405 matched 22/73 images; unmatched CSV rows: 71; ambiguous frame number: 33, frame number absent from CSV: 18
+session_20261212_155620: 16 samples, 0 outside telemetry coverage
+session_20261212_155620: skipped 6 unpaired d405 frames
+[42/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155637
+session_20261212_155637: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155637/d435.db3
+session_20261212_155637: processing 254 d435 images
+session_20261212_155637: d435 matched 229/254 images; unmatched CSV rows: 0; frame number absent from CSV: 25
+session_20261212_155637: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155637/d405.db3
+session_20261212_155637: processing 76 d405 images
+session_20261212_155637: d405 matched 27/76 images; unmatched CSV rows: 53; ambiguous frame number: 26, frame number absent from CSV: 23
+session_20261212_155637: 24 samples, 0 outside telemetry coverage
+session_20261212_155637: skipped 3 unpaired d405 frames
+[43/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154456
+session_20261212_154456: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154456/d435.db3
+session_20261212_154456: processing 253 d435 images
+session_20261212_154456: d435 matched 244/253 images; unmatched CSV rows: 0; frame number absent from CSV: 9
+session_20261212_154456: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154456/d405.db3
+session_20261212_154456: processing 69 d405 images
+session_20261212_154456: d405 matched 18/69 images; unmatched CSV rows: 62; frame number absent from CSV: 22, ambiguous frame number: 29
+session_20261212_154456: 17 samples, 0 outside telemetry coverage
+session_20261212_154456: skipped 1 unpaired d405 frames
+[44/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160624
+session_20261212_160624: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160624/d435.db3
+session_20261212_160624: processing 224 d435 images
+session_20261212_160624: d435 matched 210/224 images; unmatched CSV rows: 0; frame number absent from CSV: 14
+session_20261212_160624: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160624/d405.db3
+session_20261212_160624: processing 72 d405 images
+session_20261212_160624: d405 matched 21/72 images; unmatched CSV rows: 58; ambiguous frame number: 29, frame number absent from CSV: 22
+session_20261212_160624: 15 samples, 0 outside telemetry coverage
+session_20261212_160624: skipped 6 unpaired d405 frames
+[45/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160413
+session_20261212_160413: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160413/d435.db3
+session_20261212_160413: processing 284 d435 images
+session_20261212_160413: d435 matched 272/284 images; unmatched CSV rows: 0; frame number absent from CSV: 12
+session_20261212_160413: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160413/d405.db3
+session_20261212_160413: processing 122 d405 images
+session_20261212_160413: d405 matched 80/122 images; unmatched CSV rows: 56; frame number absent from CSV: 15, ambiguous frame number: 27
+session_20261212_160413: 74 samples, 0 outside telemetry coverage
+session_20261212_160413: skipped 6 unpaired d405 frames
+[46/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161041
+session_20261212_161041: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161041/d435.db3
+session_20261212_161041: processing 314 d435 images
+session_20261212_161041: d435 matched 305/314 images; unmatched CSV rows: 0; frame number absent from CSV: 9
+session_20261212_161041: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161041/d405.db3
+session_20261212_161041: processing 184 d405 images
+session_20261212_161041: d405 matched 143/184 images; unmatched CSV rows: 44; frame number absent from CSV: 19, ambiguous frame number: 22
+session_20261212_161041: 139 samples, 0 outside telemetry coverage
+session_20261212_161041: skipped 4 unpaired d405 frames
+[47/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154131
+session_20261212_154131: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154131/d435.db3
+session_20261212_154131: processing 193 d435 images
+session_20261212_154131: d435 matched 180/193 images; unmatched CSV rows: 0; frame number absent from CSV: 13
+session_20261212_154131: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154131/d405.db3
+session_20261212_154131: processing 59 d405 images
+session_20261212_154131: d405 matched 28/59 images; unmatched CSV rows: 30; frame number absent from CSV: 16, ambiguous frame number: 15
+session_20261212_154131: 22 samples, 0 outside telemetry coverage
+session_20261212_154131: skipped 6 unpaired d405 frames
+[48/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155417
+session_20261212_155417: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155417/d435.db3
+session_20261212_155417: processing 194 d435 images
+session_20261212_155417: d435 matched 183/194 images; unmatched CSV rows: 0; frame number absent from CSV: 11
+session_20261212_155417: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155417/d405.db3
+session_20261212_155417: processing 44 d405 images
+session_20261212_155417: d405 matched 13/44 images; unmatched CSV rows: 51; ambiguous frame number: 23, frame number absent from CSV: 8
+session_20261212_155417: 11 samples, 0 outside telemetry coverage
+session_20261212_155417: skipped 2 unpaired d405 frames
+[49/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161152
+session_20261212_161152: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161152/d435.db3
+session_20261212_161152: processing 284 d435 images
+session_20261212_161152: d435 matched 257/284 images; unmatched CSV rows: 0; frame number absent from CSV: 27
+session_20261212_161152: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161152/d405.db3
+session_20261212_161152: processing 82 d405 images
+session_20261212_161152: d405 matched 29/82 images; unmatched CSV rows: 76; ambiguous frame number: 34, frame number absent from CSV: 19
+session_20261212_161152: 25 samples, 0 outside telemetry coverage
+session_20261212_161152: skipped 4 unpaired d405 frames
+[50/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155946
+session_20261212_155946: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155946/d435.db3
+session_20261212_155946: processing 282 d435 images
+session_20261212_155946: d435 matched 267/282 images; unmatched CSV rows: 0; frame number absent from CSV: 15
+session_20261212_155946: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155946/d405.db3
+session_20261212_155946: processing 72 d405 images
+session_20261212_155946: d405 matched 24/72 images; unmatched CSV rows: 72; ambiguous frame number: 34, frame number absent from CSV: 14
+session_20261212_155946: 19 samples, 0 outside telemetry coverage
+session_20261212_155946: skipped 5 unpaired d405 frames
+[51/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_153735
+session_20261212_153735: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_153735/d435.db3
+session_20261212_153735: processing 252 d435 images
+session_20261212_153735: d435 matched 249/252 images; unmatched CSV rows: 0; frame number absent from CSV: 3
+session_20261212_153735: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_153735/d405.db3
+session_20261212_153735: processing 217 d405 images
+session_20261212_153735: d405 matched 214/217 images; unmatched CSV rows: 4; ambiguous frame number: 2, frame number absent from CSV: 1
+session_20261212_153735: 211 samples, 0 outside telemetry coverage
+session_20261212_153735: skipped 3 unpaired d405 frames
+[52/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154423
+session_20261212_154423: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154423/d435.db3
+session_20261212_154423: processing 223 d435 images
+session_20261212_154423: d435 matched 217/223 images; unmatched CSV rows: 0; frame number absent from CSV: 6
+session_20261212_154423: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154423/d405.db3
+session_20261212_154423: processing 86 d405 images
+session_20261212_154423: d405 matched 32/86 images; unmatched CSV rows: 54; ambiguous frame number: 27, frame number absent from CSV: 27
+session_20261212_154423: 29 samples, 0 outside telemetry coverage
+session_20261212_154423: skipped 3 unpaired d405 frames
+[53/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155533
+session_20261212_155533: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155533/d435.db3
+session_20261212_155533: processing 283 d435 images
+session_20261212_155533: d435 matched 270/283 images; unmatched CSV rows: 0; frame number absent from CSV: 13
+session_20261212_155533: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155533/d405.db3
+session_20261212_155533: processing 74 d405 images
+session_20261212_155533: d405 matched 12/74 images; unmatched CSV rows: 78; ambiguous frame number: 37, frame number absent from CSV: 25
+session_20261212_155533: 10 samples, 0 outside telemetry coverage
+session_20261212_155533: skipped 2 unpaired d405 frames
+[54/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160320
+session_20261212_160320: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160320/d435.db3
+session_20261212_160320: processing 252 d435 images
+session_20261212_160320: d435 matched 236/252 images; unmatched CSV rows: 0; frame number absent from CSV: 16
+session_20261212_160320: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160320/d405.db3
+session_20261212_160320: processing 59 d405 images
+session_20261212_160320: d405 matched 16/59 images; unmatched CSV rows: 69; ambiguous frame number: 33, frame number absent from CSV: 10
+session_20261212_160320: 8 samples, 0 outside telemetry coverage
+session_20261212_160320: skipped 8 unpaired d405 frames
+[55/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160808
+session_20261212_160808: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160808/d435.db3
+session_20261212_160808: processing 284 d435 images
+session_20261212_160808: d435 matched 268/284 images; unmatched CSV rows: 0; frame number absent from CSV: 16
+session_20261212_160808: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160808/d405.db3
+session_20261212_160808: processing 119 d405 images
+session_20261212_160808: d405 matched 44/119 images; unmatched CSV rows: 72; ambiguous frame number: 35, frame number absent from CSV: 40
+session_20261212_160808: 37 samples, 0 outside telemetry coverage
+session_20261212_160808: skipped 7 unpaired d405 frames
+[56/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154616
+session_20261212_154616: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154616/d435.db3
+session_20261212_154616: processing 222 d435 images
+session_20261212_154616: d435 matched 211/222 images; unmatched CSV rows: 0; frame number absent from CSV: 11
+session_20261212_154616: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154616/d405.db3
+session_20261212_154616: processing 116 d405 images
+session_20261212_154616: d405 matched 91/116 images; unmatched CSV rows: 21; ambiguous frame number: 10, frame number absent from CSV: 15
+session_20261212_154616: 86 samples, 0 outside telemetry coverage
+session_20261212_154616: skipped 5 unpaired d405 frames
+[57/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160430
+session_20261212_160430: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160430/d435.db3
+session_20261212_160430: processing 223 d435 images
+session_20261212_160430: d435 matched 212/223 images; unmatched CSV rows: 0; frame number absent from CSV: 11
+session_20261212_160430: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160430/d405.db3
+session_20261212_160430: processing 71 d405 images
+session_20261212_160430: d405 matched 22/71 images; unmatched CSV rows: 60; frame number absent from CSV: 22, ambiguous frame number: 27
+session_20261212_160430: 16 samples, 0 outside telemetry coverage
+session_20261212_160430: skipped 6 unpaired d405 frames
+[58/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154650
+session_20261212_154650: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154650/d435.db3
+session_20261212_154650: processing 193 d435 images
+session_20261212_154650: d435 matched 179/193 images; unmatched CSV rows: 0; frame number absent from CSV: 14
+session_20261212_154650: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154650/d405.db3
+session_20261212_154650: processing 52 d405 images
+session_20261212_154650: d405 matched 15/52 images; unmatched CSV rows: 46; ambiguous frame number: 22, frame number absent from CSV: 15
+session_20261212_154650: 13 samples, 0 outside telemetry coverage
+session_20261212_154650: skipped 2 unpaired d405 frames
+[59/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154107
+session_20261212_154107: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154107/d435.db3
+session_20261212_154107: processing 253 d435 images
+session_20261212_154107: d435 matched 251/253 images; unmatched CSV rows: 0; frame number absent from CSV: 2
+session_20261212_154107: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154107/d405.db3
+session_20261212_154107: processing 185 d405 images
+session_20261212_154107: d405 matched 160/185 images; unmatched CSV rows: 24; ambiguous frame number: 12, frame number absent from CSV: 13
+session_20261212_154107: 158 samples, 0 outside telemetry coverage
+session_20261212_154107: skipped 2 unpaired d405 frames
+[60/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154120
+session_20261212_154120: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154120/d435.db3
+session_20261212_154120: processing 163 d435 images
+session_20261212_154120: d435 matched 151/163 images; unmatched CSV rows: 0; frame number absent from CSV: 12
+session_20261212_154120: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154120/d405.db3
+session_20261212_154120: processing 37 d405 images
+session_20261212_154120: d405 matched 15/37 images; unmatched CSV rows: 30; ambiguous frame number: 15, frame number absent from CSV: 7
+session_20261212_154120: 12 samples, 0 outside telemetry coverage
+session_20261212_154120: skipped 3 unpaired d405 frames
+[61/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154543
+session_20261212_154543: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154543/d435.db3
+session_20261212_154543: processing 194 d435 images
+session_20261212_154543: d435 matched 178/194 images; unmatched CSV rows: 0; frame number absent from CSV: 16
+session_20261212_154543: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154543/d405.db3
+session_20261212_154543: processing 43 d405 images
+session_20261212_154543: d405 matched 10/43 images; unmatched CSV rows: 51; ambiguous frame number: 25, frame number absent from CSV: 8
+session_20261212_154543: 6 samples, 0 outside telemetry coverage
+session_20261212_154543: skipped 4 unpaired d405 frames
+[62/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160023
+session_20261212_160023: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160023/d435.db3
+session_20261212_160023: processing 283 d435 images
+session_20261212_160023: d435 matched 264/283 images; unmatched CSV rows: 0; frame number absent from CSV: 19
+session_20261212_160023: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160023/d405.db3
+session_20261212_160023: processing 105 d405 images
+session_20261212_160023: d405 matched 61/105 images; unmatched CSV rows: 46; ambiguous frame number: 23, frame number absent from CSV: 21
+session_20261212_160023: 53 samples, 0 outside telemetry coverage
+session_20261212_160023: skipped 8 unpaired d405 frames
+[63/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160503
+session_20261212_160503: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160503/d435.db3
+session_20261212_160503: processing 224 d435 images
+session_20261212_160503: d435 matched 223/224 images; unmatched CSV rows: 0; frame number absent from CSV: 1
+session_20261212_160503: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160503/d405.db3
+session_20261212_160503: processing 184 d405 images
+session_20261212_160503: d405 matched 184/184 images; unmatched CSV rows: 0
+session_20261212_160503: 184 samples, 0 outside telemetry coverage
+session_20261212_160503: skipped 0 unpaired d405 frames
+[64/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161804
+session_20261212_161804: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161804/d435.db3
+session_20261212_161804: processing 224 d435 images
+session_20261212_161804: d435 matched 208/224 images; unmatched CSV rows: 0; frame number absent from CSV: 16
+session_20261212_161804: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161804/d405.db3
+session_20261212_161804: processing 63 d405 images
+session_20261212_161804: d405 matched 23/63 images; unmatched CSV rows: 57; ambiguous frame number: 28, frame number absent from CSV: 12
+session_20261212_161804: 20 samples, 0 outside telemetry coverage
+session_20261212_161804: skipped 3 unpaired d405 frames
+[65/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154513
+session_20261212_154513: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154513/d435.db3
+session_20261212_154513: processing 224 d435 images
+session_20261212_154513: d435 matched 210/224 images; unmatched CSV rows: 0; frame number absent from CSV: 14
+session_20261212_154513: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154513/d405.db3
+session_20261212_154513: processing 54 d405 images
+session_20261212_154513: d405 matched 13/54 images; unmatched CSV rows: 59; ambiguous frame number: 29, frame number absent from CSV: 12
+session_20261212_154513: 11 samples, 0 outside telemetry coverage
+session_20261212_154513: skipped 2 unpaired d405 frames
+[66/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160921
+session_20261212_160921: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160921/d435.db3
+session_20261212_160921: processing 224 d435 images
+session_20261212_160921: d435 matched 223/224 images; unmatched CSV rows: 0; frame number absent from CSV: 1
+session_20261212_160921: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160921/d405.db3
+session_20261212_160921: processing 195 d405 images
+session_20261212_160921: d405 matched 195/195 images; unmatched CSV rows: 0
+session_20261212_160921: 195 samples, 0 outside telemetry coverage
+session_20261212_160921: skipped 0 unpaired d405 frames
+[67/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155847
+session_20261212_155847: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155847/d435.db3
+session_20261212_155847: processing 254 d435 images
+session_20261212_155847: d435 matched 235/254 images; unmatched CSV rows: 0; frame number absent from CSV: 19
+session_20261212_155847: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155847/d405.db3
+session_20261212_155847: processing 76 d405 images
+session_20261212_155847: d405 matched 29/76 images; unmatched CSV rows: 67; ambiguous frame number: 32, frame number absent from CSV: 15
+session_20261212_155847: 22 samples, 0 outside telemetry coverage
+session_20261212_155847: skipped 7 unpaired d405 frames
+[68/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161332
+session_20261212_161332: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161332/d435.db3
+session_20261212_161332: processing 193 d435 images
+session_20261212_161332: d435 matched 182/193 images; unmatched CSV rows: 0; frame number absent from CSV: 11
+session_20261212_161332: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161332/d405.db3
+session_20261212_161332: processing 55 d405 images
+session_20261212_161332: d405 matched 15/55 images; unmatched CSV rows: 54; frame number absent from CSV: 14, ambiguous frame number: 26
+session_20261212_161332: 13 samples, 0 outside telemetry coverage
+session_20261212_161332: skipped 2 unpaired d405 frames
+[69/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154528
+session_20261212_154528: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154528/d435.db3
+session_20261212_154528: processing 193 d435 images
+session_20261212_154528: d435 matched 182/193 images; unmatched CSV rows: 0; frame number absent from CSV: 11
+session_20261212_154528: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154528/d405.db3
+session_20261212_154528: processing 97 d405 images
+session_20261212_154528: d405 matched 61/97 images; unmatched CSV rows: 38; ambiguous frame number: 19, frame number absent from CSV: 17
+session_20261212_154528: 55 samples, 0 outside telemetry coverage
+session_20261212_154528: skipped 6 unpaired d405 frames
+[70/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_153601
+session_20261212_153601: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_153601/d435.db3
+session_20261212_153601: processing 193 d435 images
+session_20261212_153601: d435 matched 191/193 images; unmatched CSV rows: 0; frame number absent from CSV: 2
+session_20261212_153601: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_153601/d405.db3
+session_20261212_153601: processing 172 d405 images
+session_20261212_153601: d405 matched 172/172 images; unmatched CSV rows: 0
+session_20261212_153601: 170 samples, 0 outside telemetry coverage
+session_20261212_153601: skipped 2 unpaired d405 frames
+[71/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161712
+session_20261212_161712: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161712/d435.db3
+session_20261212_161712: processing 283 d435 images
+session_20261212_161712: d435 matched 263/283 images; unmatched CSV rows: 0; frame number absent from CSV: 20
+session_20261212_161712: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161712/d405.db3
+session_20261212_161712: processing 78 d405 images
+session_20261212_161712: d405 matched 24/78 images; unmatched CSV rows: 77; frame number absent from CSV: 17, ambiguous frame number: 37
+session_20261212_161712: 20 samples, 0 outside telemetry coverage
+session_20261212_161712: skipped 4 unpaired d405 frames
+[72/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160357
+session_20261212_160357: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160357/d435.db3
+session_20261212_160357: processing 223 d435 images
+session_20261212_160357: d435 matched 216/223 images; unmatched CSV rows: 0; frame number absent from CSV: 7
+session_20261212_160357: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160357/d405.db3
+session_20261212_160357: processing 67 d405 images
+session_20261212_160357: d405 matched 6/67 images; unmatched CSV rows: 73; ambiguous frame number: 36, frame number absent from CSV: 25
+session_20261212_160357: 4 samples, 0 outside telemetry coverage
+session_20261212_160357: skipped 2 unpaired d405 frames
+[73/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161552
+session_20261212_161552: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161552/d435.db3
+session_20261212_161552: processing 284 d435 images
+session_20261212_161552: d435 matched 271/284 images; unmatched CSV rows: 0; frame number absent from CSV: 13
+session_20261212_161552: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161552/d405.db3
+session_20261212_161552: processing 144 d405 images
+session_20261212_161552: d405 matched 107/144 images; unmatched CSV rows: 58; ambiguous frame number: 27, frame number absent from CSV: 10
+session_20261212_161552: 103 samples, 0 outside telemetry coverage
+session_20261212_161552: skipped 4 unpaired d405 frames
+[74/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160225
+session_20261212_160225: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160225/d435.db3
+session_20261212_160225: processing 223 d435 images
+session_20261212_160225: d435 matched 214/223 images; unmatched CSV rows: 0; frame number absent from CSV: 9
+session_20261212_160225: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160225/d405.db3
+session_20261212_160225: processing 59 d405 images
+session_20261212_160225: d405 matched 15/59 images; unmatched CSV rows: 55; frame number absent from CSV: 17, ambiguous frame number: 27
+session_20261212_160225: 12 samples, 0 outside telemetry coverage
+session_20261212_160225: skipped 3 unpaired d405 frames
+[75/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161448
+session_20261212_161448: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161448/d435.db3
+session_20261212_161448: processing 314 d435 images
+session_20261212_161448: d435 matched 291/314 images; unmatched CSV rows: 0; frame number absent from CSV: 23
+session_20261212_161448: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161448/d405.db3
+session_20261212_161448: processing 103 d405 images
+session_20261212_161448: d405 matched 41/103 images; unmatched CSV rows: 68; frame number absent from CSV: 28, ambiguous frame number: 34
+session_20261212_161448: 39 samples, 0 outside telemetry coverage
+session_20261212_161448: skipped 2 unpaired d405 frames
+[76/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154710
+session_20261212_154710: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154710/d435.db3
+session_20261212_154710: processing 253 d435 images
+session_20261212_154710: d435 matched 233/253 images; unmatched CSV rows: 0; frame number absent from CSV: 20
+session_20261212_154710: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154710/d405.db3
+session_20261212_154710: processing 71 d405 images
+session_20261212_154710: d405 matched 17/71 images; unmatched CSV rows: 76; ambiguous frame number: 37, frame number absent from CSV: 17
+session_20261212_154710: 14 samples, 0 outside telemetry coverage
+session_20261212_154710: skipped 3 unpaired d405 frames
+[77/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160937
+session_20261212_160937: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160937/d435.db3
+session_20261212_160937: processing 254 d435 images
+session_20261212_160937: d435 matched 243/254 images; unmatched CSV rows: 0; frame number absent from CSV: 11
+session_20261212_160937: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160937/d405.db3
+session_20261212_160937: processing 64 d405 images
+session_20261212_160937: d405 matched 20/64 images; unmatched CSV rows: 62; ambiguous frame number: 31, frame number absent from CSV: 13
+session_20261212_160937: 13 samples, 0 outside telemetry coverage
+session_20261212_160937: skipped 7 unpaired d405 frames
+[78/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161241
+session_20261212_161241: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161241/d435.db3
+session_20261212_161241: processing 374 d435 images
+session_20261212_161241: d435 matched 366/374 images; unmatched CSV rows: 0; frame number absent from CSV: 8
+session_20261212_161241: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161241/d405.db3
+session_20261212_161241: processing 259 d405 images
+session_20261212_161241: d405 matched 233/259 images; unmatched CSV rows: 35; ambiguous frame number: 17, frame number absent from CSV: 9
+session_20261212_161241: 228 samples, 0 outside telemetry coverage
+session_20261212_161241: skipped 5 unpaired d405 frames
+[79/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161102
+session_20261212_161102: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161102/d435.db3
+session_20261212_161102: processing 253 d435 images
+session_20261212_161102: d435 matched 240/253 images; unmatched CSV rows: 0; frame number absent from CSV: 13
+session_20261212_161102: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161102/d405.db3
+session_20261212_161102: processing 68 d405 images
+session_20261212_161102: d405 matched 18/68 images; unmatched CSV rows: 74; ambiguous frame number: 33, frame number absent from CSV: 17
+session_20261212_161102: 16 samples, 0 outside telemetry coverage
+session_20261212_161102: skipped 2 unpaired d405 frames
+[80/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160605
+session_20261212_160605: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160605/d435.db3
+session_20261212_160605: processing 251 d435 images
+session_20261212_160605: d435 matched 245/251 images; unmatched CSV rows: 0; frame number absent from CSV: 6
+session_20261212_160605: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160605/d405.db3
+session_20261212_160605: processing 202 d405 images
+session_20261212_160605: d405 matched 185/202 images; unmatched CSV rows: 14; ambiguous frame number: 7, frame number absent from CSV: 10
+session_20261212_160605: 181 samples, 0 outside telemetry coverage
+session_20261212_160605: skipped 4 unpaired d405 frames
+[81/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155220
+session_20261212_155220: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155220/d435.db3
+session_20261212_155220: processing 251 d435 images
+session_20261212_155220: d435 matched 231/251 images; unmatched CSV rows: 2; frame number absent from CSV: 19, ambiguous frame number: 1
+session_20261212_155220: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155220/d405.db3
+session_20261212_155220: processing 68 d405 images
+session_20261212_155220: d405 matched 20/68 images; unmatched CSV rows: 67; ambiguous frame number: 32, frame number absent from CSV: 16
+session_20261212_155220: 18 samples, 0 outside telemetry coverage
+session_20261212_155220: skipped 2 unpaired d405 frames
+[82/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155145
+session_20261212_155145: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155145/d435.db3
+session_20261212_155145: processing 254 d435 images
+session_20261212_155145: d435 matched 236/254 images; unmatched CSV rows: 0; frame number absent from CSV: 18
+session_20261212_155145: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155145/d405.db3
+session_20261212_155145: processing 81 d405 images
+session_20261212_155145: d405 matched 29/81 images; unmatched CSV rows: 64; ambiguous frame number: 32, frame number absent from CSV: 20
+session_20261212_155145: 20 samples, 0 outside telemetry coverage
+session_20261212_155145: skipped 9 unpaired d405 frames
+[83/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161426
+session_20261212_161426: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161426/d435.db3
+session_20261212_161426: processing 284 d435 images
+session_20261212_161426: d435 matched 269/284 images; unmatched CSV rows: 0; frame number absent from CSV: 15
+session_20261212_161426: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161426/d405.db3
+session_20261212_161426: processing 85 d405 images
+session_20261212_161426: d405 matched 43/85 images; unmatched CSV rows: 68; frame number absent from CSV: 14, ambiguous frame number: 28
+session_20261212_161426: 34 samples, 0 outside telemetry coverage
+session_20261212_161426: skipped 9 unpaired d405 frames
+[84/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161729
+session_20261212_161729: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161729/d435.db3
+session_20261212_161729: processing 314 d435 images
+session_20261212_161729: d435 matched 296/314 images; unmatched CSV rows: 0; frame number absent from CSV: 18
+session_20261212_161729: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161729/d405.db3
+session_20261212_161729: processing 79 d405 images
+session_20261212_161729: d405 matched 13/79 images; unmatched CSV rows: 87; ambiguous frame number: 41, frame number absent from CSV: 25
+session_20261212_161729: 9 samples, 0 outside telemetry coverage
+session_20261212_161729: skipped 4 unpaired d405 frames
+[85/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154044
+session_20261212_154044: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154044/d435.db3
+session_20261212_154044: processing 194 d435 images
+session_20261212_154044: d435 matched 184/194 images; unmatched CSV rows: 0; frame number absent from CSV: 10
+session_20261212_154044: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154044/d405.db3
+session_20261212_154044: processing 51 d405 images
+session_20261212_154044: d405 matched 15/51 images; unmatched CSV rows: 49; ambiguous frame number: 24, frame number absent from CSV: 12
+session_20261212_154044: 12 samples, 0 outside telemetry coverage
+session_20261212_154044: skipped 3 unpaired d405 frames
+[86/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160241
+session_20261212_160241: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160241/d435.db3
+session_20261212_160241: processing 224 d435 images
+session_20261212_160241: d435 matched 207/224 images; unmatched CSV rows: 0; frame number absent from CSV: 17
+session_20261212_160241: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160241/d405.db3
+session_20261212_160241: processing 66 d405 images
+session_20261212_160241: d405 matched 22/66 images; unmatched CSV rows: 60; ambiguous frame number: 28, frame number absent from CSV: 16
+session_20261212_160241: 16 samples, 0 outside telemetry coverage
+session_20261212_160241: skipped 6 unpaired d405 frames
+[87/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161027
+session_20261212_161027: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161027/d435.db3
+session_20261212_161027: processing 224 d435 images
+session_20261212_161027: d435 matched 214/224 images; unmatched CSV rows: 0; frame number absent from CSV: 10
+session_20261212_161027: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161027/d405.db3
+session_20261212_161027: processing 68 d405 images
+session_20261212_161027: d405 matched 25/68 images; unmatched CSV rows: 63; frame number absent from CSV: 20, ambiguous frame number: 23
+session_20261212_161027: 20 samples, 0 outside telemetry coverage
+session_20261212_161027: skipped 5 unpaired d405 frames
+[88/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154225
+session_20261212_154225: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154225/d435.db3
+session_20261212_154225: processing 194 d435 images
+session_20261212_154225: d435 matched 179/194 images; unmatched CSV rows: 0; frame number absent from CSV: 15
+session_20261212_154225: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154225/d405.db3
+session_20261212_154225: processing 49 d405 images
+session_20261212_154225: d405 matched 17/49 images; unmatched CSV rows: 48; ambiguous frame number: 24, frame number absent from CSV: 8
+session_20261212_154225: 10 samples, 0 outside telemetry coverage
+session_20261212_154225: skipped 7 unpaired d405 frames
+[89/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160907
+session_20261212_160907: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160907/d435.db3
+session_20261212_160907: processing 224 d435 images
+session_20261212_160907: d435 matched 211/224 images; unmatched CSV rows: 0; frame number absent from CSV: 13
+session_20261212_160907: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_160907/d405.db3
+session_20261212_160907: processing 60 d405 images
+session_20261212_160907: d405 matched 16/60 images; unmatched CSV rows: 52; ambiguous frame number: 25, frame number absent from CSV: 19
+session_20261212_160907: 14 samples, 0 outside telemetry coverage
+session_20261212_160907: skipped 2 unpaired d405 frames
+[90/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161410
+session_20261212_161410: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161410/d435.db3
+session_20261212_161410: processing 284 d435 images
+session_20261212_161410: d435 matched 260/284 images; unmatched CSV rows: 0; frame number absent from CSV: 24
+session_20261212_161410: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161410/d405.db3
+session_20261212_161410: processing 91 d405 images
+session_20261212_161410: d405 matched 24/91 images; unmatched CSV rows: 94; frame number absent from CSV: 21, ambiguous frame number: 46
+session_20261212_161410: 18 samples, 0 outside telemetry coverage
+session_20261212_161410: skipped 6 unpaired d405 frames
+[91/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154253
+session_20261212_154253: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154253/d435.db3
+session_20261212_154253: processing 193 d435 images
+session_20261212_154253: d435 matched 187/193 images; unmatched CSV rows: 0; frame number absent from CSV: 6
+session_20261212_154253: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154253/d405.db3
+session_20261212_154253: processing 84 d405 images
+session_20261212_154253: d405 matched 41/84 images; unmatched CSV rows: 34; ambiguous frame number: 17, frame number absent from CSV: 26
+session_20261212_154253: 37 samples, 0 outside telemetry coverage
+session_20261212_154253: skipped 4 unpaired d405 frames
+[92/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154439
+session_20261212_154439: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154439/d435.db3
+session_20261212_154439: processing 163 d435 images
+session_20261212_154439: d435 matched 155/163 images; unmatched CSV rows: 0; frame number absent from CSV: 8
+session_20261212_154439: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154439/d405.db3
+session_20261212_154439: processing 41 d405 images
+session_20261212_154439: d405 matched 14/41 images; unmatched CSV rows: 38; ambiguous frame number: 19, frame number absent from CSV: 8
+session_20261212_154439: 12 samples, 0 outside telemetry coverage
+session_20261212_154439: skipped 2 unpaired d405 frames
+[93/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155202
+session_20261212_155202: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155202/d435.db3
+session_20261212_155202: processing 253 d435 images
+session_20261212_155202: d435 matched 246/253 images; unmatched CSV rows: 0; frame number absent from CSV: 7
+session_20261212_155202: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155202/d405.db3
+session_20261212_155202: processing 74 d405 images
+session_20261212_155202: d405 matched 11/74 images; unmatched CSV rows: 82; frame number absent from CSV: 22, ambiguous frame number: 41
+session_20261212_155202: 10 samples, 0 outside telemetry coverage
+session_20261212_155202: skipped 1 unpaired d405 frames
+[94/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155306
+session_20261212_155306: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155306/d435.db3
+session_20261212_155306: processing 224 d435 images
+session_20261212_155306: d435 matched 213/224 images; unmatched CSV rows: 0; frame number absent from CSV: 11
+session_20261212_155306: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155306/d405.db3
+session_20261212_155306: processing 55 d405 images
+session_20261212_155306: d405 matched 17/55 images; unmatched CSV rows: 53; ambiguous frame number: 25, frame number absent from CSV: 13
+session_20261212_155306: 16 samples, 0 outside telemetry coverage
+session_20261212_155306: skipped 1 unpaired d405 frames
+[95/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155434
+session_20261212_155434: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155434/d435.db3
+session_20261212_155434: processing 284 d435 images
+session_20261212_155434: d435 matched 281/284 images; unmatched CSV rows: 0; frame number absent from CSV: 3
+session_20261212_155434: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_155434/d405.db3
+session_20261212_155434: processing 242 d405 images
+session_20261212_155434: d405 matched 242/242 images; unmatched CSV rows: 0
+session_20261212_155434: 240 samples, 0 outside telemetry coverage
+session_20261212_155434: skipped 2 unpaired d405 frames
+[96/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161623
+session_20261212_161623: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161623/d435.db3
+session_20261212_161623: processing 254 d435 images
+session_20261212_161623: d435 matched 247/254 images; unmatched CSV rows: 0; frame number absent from CSV: 7
+session_20261212_161623: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161623/d405.db3
+session_20261212_161623: processing 222 d405 images
+session_20261212_161623: d405 matched 210/222 images; unmatched CSV rows: 4; frame number absent from CSV: 10, ambiguous frame number: 2
+session_20261212_161623: 205 samples, 0 outside telemetry coverage
+session_20261212_161623: skipped 5 unpaired d405 frames
+[97/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154029
+session_20261212_154029: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154029/d435.db3
+session_20261212_154029: processing 223 d435 images
+session_20261212_154029: d435 matched 213/223 images; unmatched CSV rows: 0; frame number absent from CSV: 10
+session_20261212_154029: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154029/d405.db3
+session_20261212_154029: processing 82 d405 images
+session_20261212_154029: d405 matched 46/82 images; unmatched CSV rows: 46; ambiguous frame number: 23, frame number absent from CSV: 13
+session_20261212_154029: 38 samples, 0 outside telemetry coverage
+session_20261212_154029: skipped 8 unpaired d405 frames
+[98/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154308
+session_20261212_154308: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154308/d435.db3
+session_20261212_154308: processing 223 d435 images
+session_20261212_154308: d435 matched 216/223 images; unmatched CSV rows: 0; frame number absent from CSV: 7
+session_20261212_154308: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_154308/d405.db3
+session_20261212_154308: processing 61 d405 images
+session_20261212_154308: d405 matched 17/61 images; unmatched CSV rows: 55; ambiguous frame number: 25, frame number absent from CSV: 19
+session_20261212_154308: 12 samples, 0 outside telemetry coverage
+session_20261212_154308: skipped 5 unpaired d405 frames
+[99/99] Reading /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161207
+session_20261212_161207: reading d435 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161207/d435.db3
+session_20261212_161207: processing 314 d435 images
+session_20261212_161207: d435 matched 293/314 images; unmatched CSV rows: 0; frame number absent from CSV: 21
+session_20261212_161207: reading d405 metadata from /home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam/session_20261212_161207/d405.db3
+session_20261212_161207: processing 103 d405 images
+session_20261212_161207: d405 matched 40/103 images; unmatched CSV rows: 85; frame number absent from CSV: 27, ambiguous frame number: 36
+session_20261212_161207: 35 samples, 0 outside telemetry coverage
+session_20261212_161207: skipped 5 unpaired d405 frames
+Writing split indexes
+Computing training action statistics
+Prepared 79 train, 10 val, 10 test sessions; images in /home/a-shangin/vla/OpenVla/study_20261214/data/study-source-paired, indexes in /home/a-shangin/vla/OpenVla/study_20261214/results/study-source-paired; skipped 0

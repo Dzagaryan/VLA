@@ -1,0 +1,15 @@
+{
+  "dataset": 2,
+  "train_scenes": 300,
+  "val_scenes": 30,
+  "train_samples": 5280,
+  "val_samples": 528,
+  "original": "/home/a-shangin/vla/OpenVla/study_20261214/runs/study-paired-both/checkpoint-263",
+  "original_sha256": "d3e85d7f1dba182cce8726981c08160f2ccbbbd51150cfdd98160dd9c5b6618b",
+  "steps": 600,
+  "selected_step": 600,
+  "adapted_sha256": "521aa0ff357afe1f537e6b257c645d211c5ee4fe99dec68f0fd44d8e77e7f423",
+  "original_val_ce": 3.798473014976039,
+  "adapted_val_ce": 0.9780580681381803,
+  "seed": 4131
+}

@@ -1,0 +1,63 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PiPER · Дообученная OpenVLA без регрессии</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#122b3b;background:#f4f7f8;font:16px/1.5 "Segoe UI",Arial,sans-serif}
+header{background:#102333;color:#f5fbff;padding:42px 0 34px}main,header>div{width:min(94%,1370px);margin:auto}
+small{font-size:13px;font-weight:700;letter-spacing:2px;color:#08795f}header small{color:#71dfbd}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(34px,4vw,55px);letter-spacing:-.04em;margin:8px 0 12px;line-height:1.15}
+header p{max-width:895px;color:#d0dee7;font-size:17px}
+nav{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 0}a{color:#07567d;text-decoration:none;font-weight:600}a:hover{text-decoration:underline}
+nav a{border:1px solid #608093;border-radius:8px;padding:8px 15px;color:#fff;font-size:15px}nav a:first-child{color:#103044;background:#71dfbd;border-color:#71dfbd}
+section{padding:34px 0 45px;border-bottom:1px solid #c5d5dc}h2{font-size:30px;letter-spacing:-.025em}section p,footer{color:#405e6c}
+h3{margin:26px 0 12px;font-size:18px}article{border-radius:11px;overflow:hidden;background:white;box-shadow:0 2px 6px #19344a12}
+video{display:block;width:100%;aspect-ratio:16/9;background:#102333}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+article>div{padding:11px 15px 3px;display:flex;align-items:center;justify-content:space-between;gap:5px}
+article>div:last-child{padding:2px 15px 15px;color:#4b6677;font-size:14px}
+em{font-style:normal;color:#a23c18;font-weight:600}em.c0{color:#067257}code{font:14px "Segoe UI",sans-serif}footer{padding:25px 0 60px}
+@media(max-width:850px){.grid{grid-template-columns:1fr}header{padding-top:25px}main,header>div{width:91%}h2{font-size:24px}article>div{flex-wrap:wrap}}
+
+button{border:0;border-radius:8px;padding:9px 16px;font:inherit;font-weight:600;background:#71dfbd;color:#102333;cursor:pointer}
+article:has(video:playing){outline:3px solid #08795f}small{letter-spacing:1px}
+</style>
+<header><div><small>LIBERO &nbsp; / &nbsp; PiPER &nbsp; / &nbsp; OPENVLA-7B + LoRA</small>
+<h1>OpenVLA без регрессии</h1>
+<p>Девять записей с нашими дообученными адаптерами. Каждые 100 мс модель получает изображение и инструкцию, затем задаёт движение суставов и раскрытие захвата. Все девять попыток закончились промахом.</p>
+<nav><button type="button" id="playlist">▶ Смотреть все 9 подряд</button><a href="#d1">Набор 01</a><a href="#d2">Набор 02</a><a href="#d3">Набор 03</a><a href="trials/episodes.csv">Все 150 попыток · CSV</a></nav></div></header>
+<main><section id="d1"><small>НАБОР 01 &nbsp; / &nbsp; old-wrist · шаг 572</small>
+    <h2>Рыба · камера на захвате</h2><p>0 попаданий из 50 · Среднее расстояние до центра тарелки 382,3 мм</p>
+    <div class="grid" style="margin-top:19px"><article><video controls playsinline preload="none" poster="movies/d1_020.jpg" src="movies/d1_020.mp4" aria-label="Рыба d1_020"></video>
+        <div><strong>Рыба · № 20</strong><em>348,2 мм</em></div>
+        <div><code>d1_020</code><a href="movies/d1_020.mp4" download>Скачать MP4 ↓</a></div></article><article><video controls playsinline preload="none" poster="movies/d1_026.jpg" src="movies/d1_026.mp4" aria-label="Рыба d1_026"></video>
+        <div><strong>Рыба · № 26</strong><em>314,7 мм</em></div>
+        <div><code>d1_026</code><a href="movies/d1_026.mp4" download>Скачать MP4 ↓</a></div></article><article><video controls playsinline preload="none" poster="movies/d1_034.jpg" src="movies/d1_034.mp4" aria-label="Рыба d1_034"></video>
+        <div><strong>Рыба · № 34</strong><em>336,0 мм</em></div>
+        <div><code>d1_034</code><a href="movies/d1_034.mp4" download>Скачать MP4 ↓</a></div></article></div></section><section id="d2"><small>НАБОР 02 &nbsp; / &nbsp; paired-both · шаг 263</small>
+    <h2>Рыба · две камеры</h2><p>0 попаданий из 50 · Среднее расстояние до центра тарелки 369,7 мм</p>
+    <div class="grid" style="margin-top:19px"><article><video controls playsinline preload="none" poster="movies/d2_001.jpg" src="movies/d2_001.mp4" aria-label="Рыба d2_001"></video>
+        <div><strong>Рыба · № 1</strong><em>370,8 мм</em></div>
+        <div><code>d2_001</code><a href="movies/d2_001.mp4" download>Скачать MP4 ↓</a></div></article><article><video controls playsinline preload="none" poster="movies/d2_034.jpg" src="movies/d2_034.mp4" aria-label="Рыба d2_034"></video>
+        <div><strong>Рыба · № 34</strong><em>314,9 мм</em></div>
+        <div><code>d2_034</code><a href="movies/d2_034.mp4" download>Скачать MP4 ↓</a></div></article><article><video controls playsinline preload="none" poster="movies/d2_048.jpg" src="movies/d2_048.mp4" aria-label="Рыба d2_048"></video>
+        <div><strong>Рыба · № 48</strong><em>321,9 мм</em></div>
+        <div><code>d2_048</code><a href="movies/d2_048.mp4" download>Скачать MP4 ↓</a></div></article></div></section><section id="d3"><small>НАБОР 03 &nbsp; / &nbsp; all-objects · шаг 282</small>
+    <h2>Три предмета · две камеры</h2><p>0 попаданий из 50 · Среднее расстояние до центра тарелки 357,2 мм</p>
+    <div class="grid" style="margin-top:19px"><article><video controls playsinline preload="none" poster="movies/d3_016.jpg" src="movies/d3_016.mp4" aria-label="Рыба d3_016"></video>
+        <div><strong>Рыба · № 16</strong><em>360,1 мм</em></div>
+        <div><code>d3_016</code><a href="movies/d3_016.mp4" download>Скачать MP4 ↓</a></div></article><article><video controls playsinline preload="none" poster="movies/d3_044.jpg" src="movies/d3_044.mp4" aria-label="Свинка d3_044"></video>
+        <div><strong>Свинка · № 44</strong><em>541,4 мм</em></div>
+        <div><code>d3_044</code><a href="movies/d3_044.mp4" download>Скачать MP4 ↓</a></div></article><article><video controls playsinline preload="none" poster="movies/d3_006.jpg" src="movies/d3_006.mp4" aria-label="Кукуруза d3_006"></video>
+        <div><strong>Кукуруза · № 6</strong><em>389,0 мм</em></div>
+        <div><code>d3_006</code><a href="movies/d3_006.mp4" download>Скачать MP4 ↓</a></div></article></div></section>
+<footer>Под роликами указано конечное расстояние от центра предмета до креста. Порог попадания меньше 8,5 мм. На схеме синяя линия показывает захват, оранжевая — предмет. &nbsp; <a href="trials/summary.csv">Сводка CSV</a> · <a href="adapters.csv">Адаптеры</a></footer>
+</main><script>
+const clips=Array.from(document.querySelectorAll('video')),button=document.querySelector('#playlist');
+let playlist=false;
+function toggle(value){playlist=value;button.textContent=value?'Остановить показ':'▶ Смотреть все 9 подряд'}
+function show(v){v.currentTime=0;v.scrollIntoView({block:'center'});v.play().catch(()=>toggle(false))}
+button.onclick=()=>{toggle(!playlist);if(playlist)show(clips[0]);else clips.forEach(c=>c.pause())};
+clips.forEach((v,i)=>{
+  v.onplay=()=>clips.forEach(c=>{if(c!==v)c.pause()});
+  v.onended=()=>{if(!playlist)return;if(i+1<clips.length)show(clips[i+1]);else toggle(false)};
+});
+</script></html>

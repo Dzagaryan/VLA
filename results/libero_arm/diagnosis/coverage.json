@@ -1,0 +1,92 @@
+{
+  "../trials": [
+    50,
+    50,
+    50
+  ],
+  "../trials-ep1": [
+    50,
+    50,
+    50
+  ],
+  "../trials-ep2": [
+    50,
+    50,
+    50
+  ],
+  "../trials-ep3": [
+    50,
+    50,
+    50
+  ],
+  "../adapted": [
+    50,
+    50,
+    50
+  ],
+  "../adapted-base": [
+    50,
+    50,
+    50
+  ],
+  "simple-selected": [
+    50,
+    50,
+    50
+  ],
+  "simple-sim-lora": [
+    50,
+    50,
+    50
+  ],
+  "original-sim-lora": [
+    50,
+    50,
+    50
+  ],
+  "pixels": [
+    50,
+    50,
+    50
+  ],
+  "oracle": [
+    50,
+    50,
+    50
+  ],
+  "oracle-quantized": [
+    50,
+    50,
+    50
+  ],
+  "chunk-h1-r1-state0": [
+    50,
+    50,
+    50
+  ],
+  "chunk-h1-r1-state1": [
+    50,
+    50,
+    50
+  ],
+  "chunk-h10-r1-state0": [
+    50,
+    50,
+    50
+  ],
+  "chunk-h10-r1-state1": [
+    50,
+    50,
+    50
+  ],
+  "chunk-h10-r10-state0": [
+    50,
+    50,
+    50
+  ],
+  "chunk-h10-r10-state1": [
+    50,
+    50,
+    50
+  ]
+}

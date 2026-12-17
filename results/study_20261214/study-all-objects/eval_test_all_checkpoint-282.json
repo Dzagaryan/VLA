@@ -1,0 +1,227 @@
+{
+  "split": "test",
+  "frames": 463,
+  "sessions": 9,
+  "by_object": {
+    "corn": {
+      "frames": 96,
+      "sessions": 3,
+      "model_mae": [
+        0.008677323312347199,
+        0.011059921611166318,
+        0.009269456633237475,
+        0.009307883478934336,
+        0.011270437807036023,
+        0.013121347329915545,
+        8218.25083333334
+      ],
+      "train_median_mae": [
+        0.015524703696489556,
+        0.020021108181939955,
+        0.00968257763569938,
+        0.00842739501530679,
+        0.01022944746799093,
+        0.014226978675579609,
+        18401.979166666668
+      ]
+    },
+    "fish": {
+      "frames": 277,
+      "sessions": 3,
+      "model_mae": [
+        0.012439445457815992,
+        0.016076987007144897,
+        0.006765704984614868,
+        0.013024964532163627,
+        0.020269659994412065,
+        0.01904624469153468,
+        7761.082791817085
+      ],
+      "train_median_mae": [
+        0.02181245710369694,
+        0.027784507542777295,
+        0.007316269004497241,
+        0.012360081517932114,
+        0.01770816099735546,
+        0.02186210762537822,
+        23523.285198555957
+      ]
+    },
+    "pig": {
+      "frames": 90,
+      "sessions": 3,
+      "model_mae": [
+        0.014478736165132688,
+        0.02014820289836686,
+        0.007449135912432961,
+        0.01796513661330077,
+        0.013802551321853151,
+        0.037987128585865365,
+        11072.562666666669
+      ],
+      "train_median_mae": [
+        0.019757902834465588,
+        0.02294002591179614,
+        0.006000054117411618,
+        0.01645496418780254,
+        0.011863002925805456,
+        0.01851193167401408,
+        27522.444444444445
+      ]
+    }
+  },
+  "by_session": {
+    "fish/session_20261212_164124": {
+      "object": "fish",
+      "frames": 14,
+      "frame_hash": "e76abbaa06f3b6b90d608c45118857d37fd20ba13cedfb95dd0b4e7f1040ac20",
+      "joint_mae_rad": 0.017627491697775027,
+      "median_joint_mae_rad": 0.018472232359440937,
+      "grip_mae_raw": 22708.026666666665,
+      "median_grip_mae_raw": 24490.0
+    },
+    "fish/session_20261212_164016": {
+      "object": "fish",
+      "frames": 15,
+      "frame_hash": "13345063ac0bbcecf7aeef2cfdf35330e6f7744cefd865ece9818cbd28db9b85",
+      "joint_mae_rad": 0.016280084204451713,
+      "median_joint_mae_rad": 0.02008796398856496,
+      "grip_mae_raw": 8383.865777777777,
+      "median_grip_mae_raw": 25909.333333333332
+    },
+    "fish/session_20261212_163839": {
+      "object": "fish",
+      "frames": 248,
+      "frame_hash": "07a48496936655346f7194c688424ff93232b559ea81515d80e6cbdccba773aa",
+      "joint_mae_rad": 0.014331758041623193,
+      "median_joint_mae_rad": 0.01800409168892449,
+      "grip_mae_raw": 6879.635376344087,
+      "median_grip_mae_raw": 23324.395161290322
+    },
+    "pig/session_20261212_165326": {
+      "object": "pig",
+      "frames": 60,
+      "frame_hash": "a06f02d9203e6872150ce62b475f864b0b99f8f5e47dfa43e7c695b9ae80d0ab",
+      "joint_mae_rad": 0.019325812721028374,
+      "median_joint_mae_rad": 0.015647797890123275,
+      "grip_mae_raw": 12852.843111111111,
+      "median_grip_mae_raw": 29295.0
+    },
+    "pig/session_20261212_165156": {
+      "object": "pig",
+      "frames": 15,
+      "frame_hash": "a39b8131085f2d77c8ff01806334acc2c10e8cd448587a6ad438dc13aaa00f21",
+      "joint_mae_rad": 0.021322713510862477,
+      "median_joint_mae_rad": 0.017675725036836353,
+      "grip_mae_raw": 8048.674666666667,
+      "median_grip_mae_raw": 22885.333333333332
+    },
+    "pig/session_20261212_165033": {
+      "object": "pig",
+      "frames": 15,
+      "frame_hash": "0c234c86c183cc1c433a666ce2538d261579bcb80c7662add9c75b65c3b9d03c",
+      "joint_mae_rad": 0.013204927101975844,
+      "median_joint_mae_rad": 0.015260965053965972,
+      "grip_mae_raw": 6975.328888888888,
+      "median_grip_mae_raw": 25069.333333333332
+    },
+    "corn/session_20261212_163318": {
+      "object": "corn",
+      "frames": 27,
+      "frame_hash": "e6358f8a8e32c8abab19c8238cb7156022ba9b671a5ea12317f4c53cb3e54dac",
+      "joint_mae_rad": 0.014599967233521001,
+      "median_joint_mae_rad": 0.013482452998909036,
+      "grip_mae_raw": 10755.61234567901,
+      "median_grip_mae_raw": 15519.25925925926
+    },
+    "corn/session_20261212_163202": {
+      "object": "corn",
+      "frames": 44,
+      "frame_hash": "f1c275fa6bf655a8ec23836d6e801e4261e8f463ed2278e35cf6ae5c9300a7f1",
+      "joint_mae_rad": 0.007759574970293885,
+      "median_joint_mae_rad": 0.012348336679772911,
+      "grip_mae_raw": 6975.992121212121,
+      "median_grip_mae_raw": 18390.909090909092
+    },
+    "corn/session_20261212_163104": {
+      "object": "corn",
+      "frames": 25,
+      "frame_hash": "d5481111e17e27a2369ba9ef748fcf88266b51a58dd8ec21855632ca33761b9e",
+      "joint_mae_rad": 0.010707260350567677,
+      "median_joint_mae_rad": 0.013697693035501899,
+      "grip_mae_raw": 7664.27573333333,
+      "median_grip_mae_raw": 21534.8
+    }
+  },
+  "horizon_ms": 100,
+  "axes": [
+    "delta_j1_rad",
+    "delta_j2_rad",
+    "delta_j3_rad",
+    "delta_j4_rad",
+    "delta_j5_rad",
+    "delta_j6_rad",
+    "future_grip_pos_raw"
+  ],
+  "model_mae": [
+    0.01205580061482137,
+    0.015828112605840428,
+    0.007417689740060628,
+    0.013214544891110375,
+    0.017146625198476022,
+    0.021499569537699544,
+    8499.573765298775
+  ],
+  "train_median_mae": [
+    0.020109359455051753,
+    0.025233125932780143,
+    0.007551055805269807,
+    0.012340646390580726,
+    0.015021291180382479,
+    0.019627791826666702,
+    23238.79049676026
+  ],
+  "model_relative": {
+    "mean_frame_relative_error_pct": 95.49564380126574,
+    "frames_with_motion": 462,
+    "stationary_frames": 1,
+    "mean_relative_error_pct_per_joint": [
+      84.95746195141501,
+      81.63688710150066,
+      99.98188990614759,
+      133.9709984725325,
+      248.3233748567753,
+      146.22766661436435
+    ],
+    "nonzero_frames_per_joint": [
+      284,
+      405,
+      155,
+      337,
+      365,
+      339
+    ]
+  },
+  "train_median_relative": {
+    "mean_frame_relative_error_pct": 107.25341529584655,
+    "frames_with_motion": 462,
+    "stationary_frames": 1,
+    "mean_relative_error_pct_per_joint": [
+      100.0,
+      148.02944567528246,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ],
+    "nonzero_frames_per_joint": [
+      284,
+      405,
+      155,
+      337,
+      365,
+      339
+    ]
+  },
+  "weights": "checkpoint-282"
+}

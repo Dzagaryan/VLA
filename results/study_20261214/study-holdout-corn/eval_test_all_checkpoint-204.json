@@ -1,0 +1,129 @@
+{
+  "split": "test",
+  "frames": 96,
+  "sessions": 3,
+  "by_object": {
+    "corn": {
+      "frames": 96,
+      "sessions": 3,
+      "model_mae": [
+        0.011965284339034446,
+        0.017140185842122898,
+        0.011768549528160059,
+        0.01526046817697975,
+        0.013530003112819064,
+        0.020272644819848997,
+        14517.837009803921
+      ],
+      "train_median_mae": [
+        0.015524703696489556,
+        0.02003019843846075,
+        0.00968257763569938,
+        0.00842739501530679,
+        0.01022944746799093,
+        0.014226978675579609,
+        26991.5625
+      ]
+    }
+  },
+  "by_session": {
+    "corn/session_20261212_163318": {
+      "object": "corn",
+      "frames": 27,
+      "frame_hash": "e6358f8a8e32c8abab19c8238cb7156022ba9b671a5ea12317f4c53cb3e54dac",
+      "joint_mae_rad": 0.017896339065142316,
+      "median_joint_mae_rad": 0.013589650690621036,
+      "grip_mae_raw": 16150.616557734207,
+      "median_grip_mae_raw": 14557.407407407407
+    },
+    "corn/session_20261212_163202": {
+      "object": "corn",
+      "frames": 44,
+      "frame_hash": "f1c275fa6bf655a8ec23836d6e801e4261e8f463ed2278e35cf6ae5c9300a7f1",
+      "joint_mae_rad": 0.013636448783902784,
+      "median_joint_mae_rad": 0.012363938865510436,
+      "grip_mae_raw": 13887.8128342246,
+      "median_grip_mae_raw": 35251.36363636364
+    },
+    "corn/session_20261212_163104": {
+      "object": "corn",
+      "frames": 25,
+      "frame_hash": "d5481111e17e27a2369ba9ef748fcf88266b51a58dd8ec21855632ca33761b9e",
+      "joint_mae_rad": 0.014231570874115125,
+      "median_joint_mae_rad": 0.01356027744572821,
+      "grip_mae_raw": 13863.277647058827,
+      "median_grip_mae_raw": 25883.2
+    }
+  },
+  "horizon_ms": 100,
+  "axes": [
+    "delta_j1_rad",
+    "delta_j2_rad",
+    "delta_j3_rad",
+    "delta_j4_rad",
+    "delta_j5_rad",
+    "delta_j6_rad",
+    "future_grip_pos_raw"
+  ],
+  "model_mae": [
+    0.011965284339034446,
+    0.017140185842122898,
+    0.011768549528160059,
+    0.01526046817697975,
+    0.013530003112819064,
+    0.020272644819848997,
+    14517.837009803921
+  ],
+  "train_median_mae": [
+    0.015524703696489556,
+    0.02003019843846075,
+    0.00968257763569938,
+    0.00842739501530679,
+    0.01022944746799093,
+    0.014226978675579609,
+    26991.5625
+  ],
+  "model_relative": {
+    "mean_frame_relative_error_pct": 114.25482510663714,
+    "frames_with_motion": 96,
+    "stationary_frames": 0,
+    "mean_relative_error_pct_per_joint": [
+      86.16881325273688,
+      108.05817144896534,
+      93.52136814733808,
+      338.95885151098594,
+      119.3274422140264,
+      224.19158124820768
+    ],
+    "nonzero_frames_per_joint": [
+      58,
+      77,
+      41,
+      68,
+      64,
+      66
+    ]
+  },
+  "train_median_relative": {
+    "mean_frame_relative_error_pct": 109.15669281496533,
+    "frames_with_motion": 96,
+    "stationary_frames": 0,
+    "mean_relative_error_pct_per_joint": [
+      100.0,
+      113.97629549590829,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ],
+    "nonzero_frames_per_joint": [
+      58,
+      77,
+      41,
+      68,
+      64,
+      66
+    ]
+  },
+  "weights": "checkpoint-204"
+}

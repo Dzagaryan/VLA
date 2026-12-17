@@ -1,0 +1,48 @@
+{
+  "adapter": "/home/a-shangin/vla/OpenVla/study_20261214/runs/study-old-wrist/checkpoint-572",
+  "sha256": "52680a8caf168deba14e9e2a60b2a95125f218c195c408d6edeae4dd079dbe46",
+  "revision": "47a0ec7fc4ec123775a391911046cf33cf9ed83f",
+  "schema": {
+    "camera": "d405",
+    "horizon_ms": 100,
+    "max_age_ms": 20,
+    "action": [
+      "delta_j1_rad",
+      "delta_j2_rad",
+      "delta_j3_rad",
+      "delta_j4_rad",
+      "delta_j5_rad",
+      "delta_j6_rad",
+      "future_grip_pos_raw"
+    ],
+    "observation": "single",
+    "sources": {
+      "old": "/home/a-shangin/vla/data_vla/fish_anton_artem",
+      "paired": "/home/a-shangin/vla/data_vla/fish_2_cam/fish_2_cam"
+    }
+  },
+  "stats": {
+    "q01": [
+      -0.09746965740687533,
+      -0.05792189282008541,
+      -0.07986487030785892,
+      -0.055995747457584476,
+      -0.06624501895699597,
+      -0.09667448539966672,
+      -560.0
+    ],
+    "q99": [
+      0.07451997400655146,
+      0.06248139095799534,
+      0.05405145067086273,
+      0.06501211837338712,
+      0.07393075085107814,
+      0.07828220574215043,
+      66150.0
+    ]
+  },
+  "steps": 80,
+  "model_hash": "b7d1f54fc235c74279a48a86fbc7a77d30873e499d37e5eefb1eee75bb89f9b9",
+  "inference_hash": "fe03a4c8797aa91dc2601cb44cf22598cfd20c5ed155dc3fe1d0462c74394f0c",
+  "design_hash": "f5e9a74b63f0b4dd42317d860b6644292e7c5df36530f35ee6bbac576ce23af4"
+}

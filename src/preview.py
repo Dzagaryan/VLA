@@ -1,6 +1,8 @@
 """Print OpenVLA predictions for a D405 RGB stream or saved image."""
 import argparse
+import io
 import json
+import sys
 from pathlib import Path
 from time import perf_counter
 
@@ -17,6 +19,7 @@ def main():
     source = parser.add_mutually_exclusive_group(required=True)
     source.add_argument("--device", help="Linux V4L2 path for the D405 color stream")
     source.add_argument("--image", type=Path, help="Single color image from the robot camera")
+    source.add_argument("--stdin-jpeg", action="store_true", help="One live JPEG over an SSH pipe")
     parser.add_argument("--task", default="pick up the toy and place it in a different location")
     args = parser.parse_args()
     predict = load_predictor(args.run, args.run / "adapter")
@@ -28,6 +31,17 @@ def main():
             raise ValueError(f"Invalid action: {action}")
         print(json.dumps(dict(delta_j_rad=action[:6].tolist(), future_grip_pos_raw=float(action[6]),
                               inference_ms=round(1000 * (perf_counter() - start)))), flush=True)
+
+    if args.stdin_jpeg:
+        print("READY_FOR_JPEG", flush=True)
+        data = sys.stdin.buffer.read(4_000_001)
+        if len(data) > 4_000_000:
+            parser.error("JPEG exceeds 4 MB")
+        with Image.open(io.BytesIO(data)) as image:
+            if image.format != "JPEG" or image.size != (1280, 720):
+                parser.error("Expected a 1280x720 D405 JPEG")
+            show(image.convert("RGB"))
+        return
 
     if args.image:
         with Image.open(args.image) as image:

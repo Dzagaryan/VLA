@@ -1,0 +1,78 @@
+study-paired-both 1 train 1.935 2.272 1.45 2.087
+study-paired-both 1 val 3.379 3.286 1.45 3.236
+study-paired-both 1 test 3.357 3.462 1.45 3.38
+study-paired-both 1 test_other 3.455 3.479 1.45 3.287
+study-paired-both 2 train 1.278 1.49 1.8 1.616
+study-paired-both 2 val 3.773 3.608 1.8 3.331
+study-paired-both 2 test 4.08 3.919 1.8 3.665
+study-paired-both 2 test_other 3.86 3.889 1.8 3.374
+study-paired-both 3 train 0.828 0.964 2.6 1.404
+study-paired-both 3 val 4.956 4.757 2.6 3.5
+study-paired-both 3 test 5.193 5.154 2.6 3.934
+study-paired-both 3 test_other 5.102 5.144 2.6 3.536
+control-lr5e5 1 train 2.457 2.849 1.3 2.533
+control-lr5e5 1 val 3.339 3.298 1.3 3.272
+control-lr5e5 1 test 3.504 3.437 1.3 3.5
+control-lr5e5 1 test_other 3.418 3.425 1.3 3.329
+control-lr5e5 2 train 2.035 2.429 1.45 2.213
+control-lr5e5 2 val 3.405 3.352 1.45 3.29
+control-lr5e5 2 test 3.692 3.56 1.45 3.617
+control-lr5e5 2 test_other 3.509 3.535 1.45 3.363
+control-lr5e5 3 train 1.909 2.298 1.6 2.127
+control-lr5e5 3 val 3.545 3.502 1.6 3.325
+control-lr5e5 3 test 3.77 3.687 1.6 3.631
+control-lr5e5 3 test_other 3.65 3.671 1.6 3.379
+control-mask 1 train 2.075 2.302 1.3 2.153
+control-mask 1 val 3.306 3.219 1.3 3.202
+control-mask 1 test 3.443 3.437 1.3 3.439
+control-mask 1 test_other 3.423 3.436 1.3 3.28
+control-mask 2 train 1.495 1.541 1.8 1.788
+control-mask 2 val 3.734 3.6 1.8 3.346
+control-mask 2 test 3.972 3.892 1.8 3.71
+control-mask 2 test_other 3.839 3.876 1.8 3.374
+control-mask 3 train 1.157 1.031 2.6 1.585
+control-mask 3 val 4.944 4.812 2.6 3.508
+control-mask 3 test 5.047 5.233 2.6 3.996
+control-mask 3 test_other 5.217 5.263 2.6 3.553
+study-paired-both 1 val 11.36 8642
+study-paired-both 1 test 17.51 13744
+study-paired-both 1 test_other 15.47 9511
+study-paired-both 2 val 9.99 9351
+study-paired-both 2 test 16.38 12727
+study-paired-both 2 test_other 14.21 8376
+study-paired-both 3 val 10.52 7445
+study-paired-both 3 test 16.35 12566
+study-paired-both 3 test_other 14.23 8328
+control-lr5e5 1 val 13.96 12019
+control-lr5e5 1 test 22.04 14002
+control-lr5e5 1 test_other 18.32 9792
+control-lr5e5 2 val 12.73 9985
+control-lr5e5 2 test 20.5 12747
+control-lr5e5 2 test_other 17.12 8398
+control-lr5e5 3 val 12.53 9675
+control-lr5e5 3 test 19.82 13730
+control-lr5e5 3 test_other 16.55 9512
+control-mask 1 val 11.87 8725
+control-mask 1 test 16.7 12573
+control-mask 1 test_other 15.61 8803
+control-mask 2 val 10.71 9228
+control-mask 2 test 16.05 11580
+control-mask 2 test_other 14.6 8050
+control-mask 3 val 10.54 8682
+control-mask 3 test 15.47 10128
+control-mask 3 test_other 13.7 7154
+study-paired-wrist 1 val 13.72 10969
+study-paired-wrist 1 test 19.27 12961
+study-paired-wrist 1 test_other 16.67 8858
+study-paired-wrist 2 val 13.29 9935
+study-paired-wrist 2 test 20.59 15031
+study-paired-wrist 2 test_other 17.06 11215
+study-paired-wrist 3 val 13.34 10283
+study-paired-wrist 3 test 19.39 13251
+study-paired-wrist 3 test_other 16.84 9312
+Traceback (most recent call last):
+  File "/home/a-shangin/vla/OpenVla/study_20261214/diagnostics/summarize.py", line 7, in <module>
+    data=csv_rows('tokens.csv')
+  File "/home/a-shangin/vla/OpenVla/study_20261214/src/verify_series.py", line 11, in csv_rows
+    with file.open() as fp: return list(csv.DictReader(fp))
+AttributeError: 'str' object has no attribute 'open'

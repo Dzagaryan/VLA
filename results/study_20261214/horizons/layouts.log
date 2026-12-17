@@ -1,0 +1,18 @@
+Layout groups 21 [18 18 18 18 17]
+layouts
+fold 0 train/test 4615 1150 elapsed 13.1
+fold 1 train/test 4327 1438 elapsed 19.0
+fold 2 train/test 4928 837 elapsed 25.6
+fold 3 train/test 4251 1514 elapsed 31.2
+fold 4 train/test 4939 826 elapsed 37.5
+held
+fold 0 train/test 3714 2051 elapsed 11.9
+fold 1 train/test 3423 2342 elapsed 16.9
+fold 2 train/test 4393 1372 elapsed 22.7
+chronology
+fold 0 train/test 4429 1336 elapsed 12.6
+fold 1 train/test 4602 1163 elapsed 18.6
+fold 2 train/test 4826 939 elapsed 24.9
+fold 3 train/test 4193 1572 elapsed 30.5
+fold 4 train/test 5010 755 elapsed 37.1
+LAYOUTS_COMPLETE

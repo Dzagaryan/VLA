@@ -1,0 +1,31 @@
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /home/a-shangin/miniconda3/envs/turbovla/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+MODEL paired-both selected d3e85d7f1dba182cce8726981c08160f2ccbbbd51150cfdd98160dd9c5b6618b
+/home/a-shangin/vla/OpenVla/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+<frozen importlib._bootstrap>:283: DeprecationWarning: the load_module() method is deprecated and slated for removal in Python 3.12; use exec_module() instead
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  6.64it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  9.44it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  9.05it/s]
+ENCODE 2 pick up the fish from its plate and place it on the plate marked with a cross 0 5808
+ENCODE 2 pick up the fish from its plate and place it on the plate marked with a cross 960 5808
+ENCODE 2 pick up the fish from its plate and place it on the plate marked with a cross 1920 5808
+ENCODE 2 pick up the fish from its plate and place it on the plate marked with a cross 2880 5808
+ENCODE 2 pick up the fish from its plate and place it on the plate marked with a cross 3840 5808
+ENCODE 2 pick up the fish from its plate and place it on the plate marked with a cross 4800 5808
+ENCODE 2 pick up the fish from its plate and place it on the plate marked with a cross 5760 5808
+EVAL 2 chunk-h1-r1-state0 25
+EVAL 2 chunk-h1-r1-state0 25
+EVAL 2 chunk-h10-r10-state0 25
+EVAL 2 chunk-h10-r10-state0 25
+EVAL 2 chunk-h10-r1-state0 25
+EVAL 2 chunk-h10-r1-state0 25
+EVAL 2 chunk-h1-r1-state1 25
+EVAL 2 chunk-h1-r1-state1 25
+EVAL 2 chunk-h10-r10-state1 25
+EVAL 2 chunk-h10-r10-state1 25
+EVAL 2 chunk-h10-r1-state1 25
+EVAL 2 chunk-h10-r1-state1 25
+CHUNKS_COMPLETE 2

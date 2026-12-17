@@ -1,0 +1,58 @@
+﻿experiment,contrast,dataset,reference,variant,n,delta_mean_mm,low_mm,high_mm,delta_success_pp,low_pp,high_pp
+1,epoch comparison on original scenes,1,../trials-ep1,../trials-ep2,50,-7.747040399408433e-07,-2.5039502270658433e-06,1.7983801740228954e-07,0.0,0.0,0.0
+1,epoch comparison on original scenes,2,../trials-ep1,../trials-ep2,50,-2.407165733529837e-05,-7.201398070967001e-05,-1.5310657431655283e-08,0.0,0.0,0.0
+1,epoch comparison on original scenes,3,../trials-ep1,../trials-ep2,50,-3.1813129908186966e-09,-2.7846815044085813e-08,2.5544699383317492e-08,0.0,0.0,0.0
+1,epoch comparison on original scenes,1,../trials-ep1,../trials-ep3,50,-1.064358139046817e-06,-3.193066519372678e-06,-1.2616396816156382e-13,0.0,0.0,0.0
+1,epoch comparison on original scenes,2,../trials-ep1,../trials-ep3,50,-0.48510977174301045,-1.4545639512163695,-3.2511545668967316e-09,0.0,0.0,0.0
+1,epoch comparison on original scenes,3,../trials-ep1,../trials-ep3,50,-4.430570925251232e-08,-1.0365280930102473e-07,-1.360641050496276e-09,0.0,0.0,0.0
+1,validation-selected reference,1,../trials,../trials-ep2,50,-7.747040399408433e-07,-2.503953318381491e-06,1.798381005073679e-07,0.0,0.0,0.0
+1,validation-selected reference,2,../trials,../trials-ep2,50,-2.407165733529837e-05,-7.196655313154565e-05,-1.5232274108711863e-08,0.0,0.0,0.0
+1,validation-selected reference,3,../trials,../trials-ep2,50,-3.1813129908186966e-09,-2.8667800421544596e-08,2.554543250710139e-08,0.0,0.0,0.0
+1,validation-selected reference,1,../trials,../trials-ep3,50,-1.064358139046817e-06,-3.123712997620487e-06,-1.0345502232667059e-13,0.0,0.0,0.0
+1,validation-selected reference,2,../trials,../trials-ep3,50,-0.48510977174301045,-1.4545639562765904,-3.4876871382039213e-09,0.0,0.0,0.0
+1,validation-selected reference,3,../trials,../trials-ep3,50,-4.430570925251232e-08,-1.0551999601204897e-07,-1.4095511886580426e-09,0.0,0.0,0.0
+2,"same simplified scenes, token policy vs regression",1,simple-selected,../adapted,50,-219.89493359955446,-231.59212424472773,-206.9269639948394,4.0,0.0,10.0
+2,"same simplified scenes, token policy vs regression",2,simple-selected,../adapted,50,-227.79682779941825,-238.78279592812223,-213.9645966340802,4.0,0.0,10.0
+2,"same simplified scenes, token policy vs regression",3,simple-selected,../adapted,50,-240.41073368933553,-248.05307220768034,-232.2302620961543,28.0,16.0,40.0
+3,retrain only original LoRA,1,simple-selected,simple-sim-lora,50,-15.661228739757911,-34.52283338688775,-0.030989054321876004,0.0,0.0,0.0
+3,retrain only original LoRA,2,simple-selected,simple-sim-lora,50,-3.801738574251948,-16.062177713756654,5.72743954751343,0.0,0.0,0.0
+3,retrain only original LoRA,3,simple-selected,simple-sim-lora,50,-7.505995598570129,-17.9975024262348,-1.464635942529635,0.0,0.0,0.0
+3,retrain only original LoRA,1,../trials,original-sim-lora,50,-0.9948186105170214,-3.8878325592128062,0.8542144489897096,0.0,0.0,0.0
+3,retrain only original LoRA,2,../trials,original-sim-lora,50,-3.2050411102854883,-11.875238473086462,4.761410471125926,0.0,0.0,0.0
+3,retrain only original LoRA,3,../trials,original-sim-lora,50,0.020958720785873197,-6.419715775507484e-08,0.06287624837525597,0.0,0.0,0.0
+4,"predict ten execute ten, no joint state",1,chunk-h1-r1-state0,chunk-h10-r10-state0,50,-22.34969732710998,-41.697612230841315,-3.9861868686693835,0.0,0.0,0.0
+4,"predict ten execute ten, no joint state",2,chunk-h1-r1-state0,chunk-h10-r10-state0,50,-69.17165729734803,-93.37452571489453,-44.50450643363158,2.0,0.0,6.0
+4,"predict ten execute ten, no joint state",3,chunk-h1-r1-state0,chunk-h10-r10-state0,50,-121.43172131262345,-149.06176334581593,-91.10107404005058,2.0,0.0,6.0
+4,"predict ten execute ten, with joint state",1,chunk-h1-r1-state1,chunk-h10-r10-state1,50,-165.3303709787258,-206.8328753234914,-123.37273870626784,2.0,0.0,6.0
+4,"predict ten execute ten, with joint state",2,chunk-h1-r1-state1,chunk-h10-r10-state1,50,-366.61990543001485,-432.3382462239614,-304.5362740027806,0.0,0.0,0.0
+4,"predict ten execute ten, with joint state",3,chunk-h1-r1-state1,chunk-h10-r10-state1,50,-246.43241610216447,-276.86567836416464,-216.01208565199767,2.0,0.0,6.0
+4,"predict ten execute first, no joint state",1,chunk-h1-r1-state0,chunk-h10-r1-state0,50,3.8851931852327737,-10.599799527091605,18.126724216781547,0.0,0.0,0.0
+4,"predict ten execute first, no joint state",2,chunk-h1-r1-state0,chunk-h10-r1-state0,50,6.957900081946096,-5.891341609649095,21.917285011388504,0.0,0.0,0.0
+4,"predict ten execute first, no joint state",3,chunk-h1-r1-state0,chunk-h10-r1-state0,50,-12.87320571049765,-34.41739252616996,7.991973582157376,0.0,0.0,0.0
+4,"predict ten execute first, with joint state",1,chunk-h1-r1-state1,chunk-h10-r1-state1,50,-50.162729899172724,-99.03784445125856,2.663870836009427,0.0,0.0,0.0
+4,"predict ten execute first, with joint state",2,chunk-h1-r1-state1,chunk-h10-r1-state1,50,-169.02761275846495,-239.3894666236583,-100.5634846727864,0.0,0.0,0.0
+4,"predict ten execute first, with joint state",3,chunk-h1-r1-state1,chunk-h10-r1-state1,50,-90.52248180013744,-129.10221143015605,-51.43115209545587,0.0,0.0,0.0
+4,"same ten-step head, no joint state",1,chunk-h10-r1-state0,chunk-h10-r10-state0,50,-26.234890512342755,-42.45129288183835,-9.734435045883789,0.0,0.0,0.0
+4,"same ten-step head, no joint state",2,chunk-h10-r1-state0,chunk-h10-r10-state0,50,-76.12955737929414,-102.01785309933503,-51.59118887097508,2.0,0.0,6.0
+4,"same ten-step head, no joint state",3,chunk-h10-r1-state0,chunk-h10-r10-state0,50,-108.5585156021258,-142.03184152434935,-73.67190384703619,2.0,0.0,6.0
+4,"same ten-step head, with joint state",1,chunk-h10-r1-state1,chunk-h10-r10-state1,50,-115.16764107955305,-169.35722624588442,-65.26193547972726,2.0,0.0,6.0
+4,"same ten-step head, with joint state",2,chunk-h10-r1-state1,chunk-h10-r10-state1,50,-197.59229267154976,-234.6620534461974,-161.92913951960674,0.0,0.0,0.0
+4,"same ten-step head, with joint state",3,chunk-h10-r1-state1,chunk-h10-r10-state1,50,-155.909934302027,-190.85768307271516,-121.05018669646851,2.0,0.0,6.0
+5,joint state for one step,1,chunk-h1-r1-state0,chunk-h1-r1-state1,50,87.07414676011986,51.15371398949499,121.42793998880252,0.0,0.0,0.0
+5,joint state for one step,2,chunk-h1-r1-state0,chunk-h1-r1-state1,50,248.48247160086498,189.8595793196276,310.44432513967087,0.0,0.0,0.0
+5,joint state for one step,3,chunk-h1-r1-state0,chunk-h1-r1-state1,50,81.98551101583418,52.79807140355807,112.31067988841335,0.0,0.0,0.0
+5,joint state for ten steps,1,chunk-h10-r10-state0,chunk-h10-r10-state1,50,-55.90652689149596,-80.672523499078,-31.693376045617633,2.0,0.0,6.0
+5,joint state for ten steps,2,chunk-h10-r10-state0,chunk-h10-r10-state1,50,-48.9657765318017,-80.43083330420619,-16.01802494726878,-2.0,-6.0,0.0
+5,joint state for ten steps,3,chunk-h10-r10-state0,chunk-h10-r10-state1,50,-43.01518377370683,-74.8189330654293,-11.493548027901745,0.0,-6.0,6.0
+5,"joint state, predict ten execute first",1,chunk-h10-r1-state0,chunk-h10-r1-state1,50,33.026223675714334,-13.213379268294489,86.37838380618274,0.0,0.0,0.0
+5,"joint state, predict ten execute first",2,chunk-h10-r1-state0,chunk-h10-r1-state1,50,72.49695876045395,35.22928063548796,109.36208282429095,0.0,0.0,0.0
+5,"joint state, predict ten execute first",3,chunk-h10-r1-state0,chunk-h10-r1-state1,50,4.336234926194382,-29.674852169427727,42.18256522292134,0.0,0.0,0.0
+6,same regression on untuned vs tuned backbone,1,../adapted-base,../adapted,50,-4.440109935654542,-17.716665237218734,8.973453210745824,-4.0,-12.0,4.0
+6,same regression on untuned vs tuned backbone,2,../adapted-base,../adapted,50,-5.097919466737312,-15.422619829906447,5.112337052555383,-2.0,-10.0,6.0
+6,same regression on untuned vs tuned backbone,3,../adapted-base,../adapted,50,6.021534616369685,-0.7123850777108159,12.699861535583402,-2.0,-16.0,12.0
+6,"fixed regression, pixel features vs tuned backbone",1,pixels,../adapted,50,15.131936483011293,0.1686544058612127,29.872291728556853,0.0,-8.0,8.0
+6,"fixed regression, pixel features vs tuned backbone",2,pixels,../adapted,50,7.4744535556536436,-6.232975129383986,20.74027266839035,-4.0,-14.0,6.0
+6,"fixed regression, pixel features vs tuned backbone",3,pixels,../adapted,50,7.190985736254667,-3.3350661640493535,16.93314262886646,2.0,-14.0,18.0
+control,"same expert plan, action quantization",1,oracle,oracle-quantized,50,1.3211867622040603,-2.040772884245963,4.700828934520155,-8.0,-22.0,6.0
+control,"same expert plan, action quantization",2,oracle,oracle-quantized,50,1.5837411182082348,-2.527556035169591,5.6423315317859295,-6.0,-20.0,10.0
+control,"same expert plan, action quantization",3,oracle,oracle-quantized,50,5.725602953896527,-0.23808184718909076,13.457792562071395,-12.0,-30.0,6.0
